@@ -1,6 +1,10 @@
 $ErrorActionPreference = 'Stop'
 
-$repoRoot = Split-Path $PSScriptRoot -Parent
+# Use the bucket repository root when this test is run from a shared workflow-data checkout.
+$repoRoot = $env:KIROBUCKET_REPO_ROOT
+if ([string]::IsNullOrWhiteSpace($repoRoot) -or -not (Test-Path -LiteralPath (Join-Path $repoRoot 'bucket\mumuplayer.json') -PathType Leaf)) {
+    $repoRoot = Split-Path $PSScriptRoot -Parent
+}
 $manifestPath = Join-Path $repoRoot 'bucket\mumuplayer.json'
 $manifest = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json -ErrorAction Stop
 $scriptText = @($manifest.pre_install) -join [Environment]::NewLine
