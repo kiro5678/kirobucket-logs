@@ -60,8 +60,8 @@ The extraction workflow separately validates the Setup download hash, Scoop's ou
 
 ## Files
 
-- Manifest: [bucket/orfeo.json](../../bucket/orfeo.json)
-- Extraction workflow: [orfeo-scoop-extraction-experiments.yml](../../.github/workflows/orfeo-scoop-extraction-experiments.yml)
-- Full Scoop lifecycle workflow: [orfeo-scoop-lifecycle-test.yml](../../.github/workflows/orfeo-scoop-lifecycle-test.yml)
-- Portable TEMP diagnostic: [orfeo-portable-temp-test.yml](../../.github/workflows/orfeo-portable-temp-test.yml)
-- Inventory: [docs/manifest-portability.md](../../docs/manifest-portability.md)
+- Manifest: [bucket/orfeo.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json)
+- Extraction workflow: [orfeo-scoop-extraction-experiments.yml](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-extraction-experiments.yml)
+- Full Scoop lifecycle workflow: [orfeo-scoop-lifecycle-test.yml](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-lifecycle-test.yml)
+- Portable TEMP diagnostic: [orfeo-portable-temp-test.yml](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-portable-temp-test.yml)
+- Inventory: [docs/manifest-portability.md](../docs/manifest-portability.md)

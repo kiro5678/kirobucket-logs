@@ -100,7 +100,7 @@ The remaining 41 names do not currently qualify for a new active manifest based 
 | Media | [Haruhikage](https://github.com/yxxbc/haruhikage-app) | The checked Windows release metadata contains updater files, but no Windows executable or archive asset. |
 | Game | [lom-dx2metal](https://github.com/li-yifei/lom-dx2metal) | This converts Direct3D 11 game assets for Apple's Metal player; the checked project has no Windows release package. |
 
-Open Aria Exporter is now available as [`open-aria-exporter`](../bucket/open-aria-exporter.json), using the published Windows amd64 release and its GitHub SHA-256 digest. Its license is recorded as `Unknown`; the manifest links directly to the upstream installer and does not rehost it.
+Open Aria Exporter is now available as [`open-aria-exporter`](https://github.com/kiro5678/kirobucket/blob/master/bucket/open-aria-exporter.json), using the published Windows amd64 release and its GitHub SHA-256 digest. Its license is recorded as `Unknown`; the manifest links directly to the upstream installer and does not rehost it.
 
 No JSON placeholders were created. A candidate can move into `bucket/` only after a current official Windows artifact, version mapping, architecture, SHA-256, package type, executable paths and install/uninstall behavior are established. Record a missing or unclear license as `Unknown`; public availability does not make a package open source. Beta packages, where deliberately accepted, must be named and tracked as beta manifests rather than presented as stable releases.
 
@@ -134,22 +134,22 @@ These projects are Android-first releases for Scoop purposes unless their upstre
 
 ### Candidates already represented by an existing manifest or bucket
 
-- [Skwir](https://github.com/skwir-org/skwir): already represented by [skwir.json](../bucket/skwir.json).
-- [S.A.K. Utility](https://sakutility.com/): the official site points to the same v0.9.3 project already represented by [sak-utility.json](../bucket/sak-utility.json).
-- [Nexonic Download Manager](https://shahrukhalid.github.io/nexonic-download-manager/): already represented by [nexonic-download-manager.json](../bucket/nexonic-download-manager.json).
-- [Wireless Device Battery Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): already represented by [wireless-battery.json](../bucket/wireless-battery.json).
-- [Stream Goat](https://github.com/sherazi5110/stream-goat): already represented by [stream-goat.json](../bucket/stream-goat.json).
-- [Huedra](https://github.com/apixelsnet/huedra): already represented by [huedra-apixelsnet.json](../bucket/huedra-apixelsnet.json).
-- [NixanDeck](https://github.com/nurikhsanuddin/nixandeck): now represented by [nixandeck.json](../bucket/nixandeck.json); the MSIX payload is extracted with Scoop's `Expand-ZipArchive` and runs unpackaged from the Scoop version directory.
-- [DiskWatch](https://github.com/matthart1983/diskwatch): already represented by [diskwatch.json](../bucket/diskwatch.json).
-- [DropTidy](https://github.com/ahmeto55/DropTidy): already represented by [droptidy.json](../bucket/droptidy.json).
+- [Skwir](https://github.com/skwir-org/skwir): already represented by [skwir.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/skwir.json).
+- [S.A.K. Utility](https://sakutility.com/): the official site points to the same v0.9.3 project already represented by [sak-utility.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/sak-utility.json).
+- [Nexonic Download Manager](https://shahrukhalid.github.io/nexonic-download-manager/): already represented by [nexonic-download-manager.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/nexonic-download-manager.json).
+- [Wireless Device Battery Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): already represented by [wireless-battery.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/wireless-battery.json).
+- [Stream Goat](https://github.com/sherazi5110/stream-goat): already represented by [stream-goat.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/stream-goat.json).
+- [Huedra](https://github.com/apixelsnet/huedra): already represented by [huedra-apixelsnet.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/huedra-apixelsnet.json).
+- [NixanDeck](https://github.com/nurikhsanuddin/nixandeck): now represented by [nixandeck.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/nixandeck.json); the MSIX payload is extracted with Scoop's `Expand-ZipArchive` and runs unpackaged from the Scoop version directory.
+- [DiskWatch](https://github.com/matthart1983/diskwatch): already represented by [diskwatch.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/diskwatch.json).
+- [DropTidy](https://github.com/ahmeto55/DropTidy): already represented by [droptidy.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/droptidy.json).
 - [Parabolic](https://github.com/NickvisionApps/Parabolic): already present in the official Scoop Extras bucket as `parabolic.json`.
 
 ### Candidates withheld because no suitable portable Windows package was confirmed
 
 - [alter-zero](https://github.com/linuztx/alter-zero): the checked release publishes macOS and Linux archives, with no Windows asset.
 
-- [Magpie Search](https://magpiesearch.app/): this candidate is now represented by [magpie-search.json](../bucket/magpie-search.json). The supplied 3.3.1 MSI was downloadable and its ProductVersion was verified from MSI metadata; see the successful [package inspection run](https://github.com/kiro5678/kirobucket/actions/runs/44442611954). The public download page still reports 3.2.4, so the manifest's checkver uses a no-downgrade floor until the upstream page catches up.
+- [Magpie Search](https://magpiesearch.app/): this candidate is now represented by [magpie-search.json](https://github.com/kiro5678/kirobucket/blob/master/bucket/magpie-search.json). The supplied 3.3.1 MSI was downloadable and its ProductVersion was verified from MSI metadata; see the successful [package inspection run](https://github.com/kiro5678/kirobucket/actions/runs/44442611954). The public download page still reports 3.2.4, so the manifest's checkver uses a no-downgrade floor until the upstream page catches up.
 - [BentoPDF](https://github.com/alam00000/bentopdf): the main project is a web toolkit, not a native Windows desktop application. The PDFium viewer repository is an engine component.
 - [BentoPDF Hyper Compress](https://github.com/alam00000/bentopdf-hyper-compress): the Windows archive provides worker/render executables, qpdf and a Node add-on, but no standalone `hyper.exe` CLI entry point suitable for a Scoop app manifest.
 
@@ -194,7 +194,7 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 
 ## Reclassified candidates
 
-- **Couch Launcher** was removed from this unavailable list after the publisher's direct Windows Setup 1.0.0 URL and SHA-256 were verified, and the payload was extracted with Scoop's Inno Setup helper. It is now represented by [`bucket/couch-launcher.json`](../bucket/couch-launcher.json). See the [installer probe log](https://github.com/kiro5678/kirobucket-logs/blob/main/manifests/couch-launcher-1.0.0-installer-probe.md) and portability inventory.
+- **Couch Launcher** was removed from this unavailable list after the publisher's direct Windows Setup 1.0.0 URL and SHA-256 were verified, and the payload was extracted with Scoop's Inno Setup helper. It is now represented by [`bucket/couch-launcher.json`](https://github.com/kiro5678/kirobucket/blob/master/bucket/couch-launcher.json). See the [installer probe log](https://github.com/kiro5678/kirobucket-logs/blob/main/manifests/couch-launcher-1.0.0-installer-probe.md) and portability inventory.
 
 ## Additional candidates reviewed (checked 2026-12-10)
 

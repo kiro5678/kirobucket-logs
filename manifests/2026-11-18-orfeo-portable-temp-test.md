@@ -43,6 +43,6 @@ The workflow forcibly stopped the app processes and removed its isolated test di
 
 ## Reproducibility
 
-Workflow: [orfeo-portable-temp-test.yml](../../.github/workflows/orfeo-portable-temp-test.yml)
+Workflow: [orfeo-portable-temp-test.yml](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-portable-temp-test.yml)
 
 The workflow runs on changes to itself or `bucket/orfeo.json`, and it can also be started manually with `workflow_dispatch`.
