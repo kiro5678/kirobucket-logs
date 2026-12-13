@@ -16,6 +16,13 @@ Unified support repository for [kirobucket](https://github.com/kiro5678/kirobuck
 
 New persistent reports are stored under `manifests/runs/<run-id>/` on this repository's `main` branch. Each run uses its own directory so reports are not overwritten. Short-lived diagnostics remain in GitHub Actions Artifacts.
 
-## Repository layout
+## Source of truth and automation
 
-The `main` branch is the single canonical branch for documentation, tests, and reports. KiroBucket workflows read and update this branch.
+The `main` branch is the single canonical branch for documentation, tests, and reports.
+
+- Edit and maintain documentation only in this repository's `docs/` directory.
+- KiroBucket uses the manifests in `kirobucket/bucket/` as input and publishes generated manifest views back into this repository's `docs/`.
+- The primary bucket repository does not maintain a second `docs/` directory.
+- Changes under `docs/` request a manifest-view refresh in `kirobucket`; generated-view commits are excluded from redispatch to prevent a loop.
+
+The refresh workflow requires the `KIROBUCKET_LOGS_TOKEN` Actions secret in this repository. It must be allowed to dispatch workflows in `kirobucket`.
