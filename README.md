@@ -26,3 +26,10 @@ The `main` branch is the single canonical branch for documentation, tests, and r
 - Changes under `docs/` request a manifest-view refresh in `kirobucket`; generated-view commits are excluded from redispatch to prevent a loop.
 
 The refresh workflow requires the `KIROBUCKET_LOGS_TOKEN` Actions secret in this repository. It must be allowed to dispatch workflows in `kirobucket`.
+
+## Manifests
+
+- [Complete manifest inventory](docs/manifests.md)
+- [Functional categories](docs/categories.md)
+- [Portability inventory](docs/manifest-portability.md)
+- [Manifest review](docs/manifest-review.md)
