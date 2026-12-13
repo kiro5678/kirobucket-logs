@@ -1,18 +1,21 @@
-# KiroBucket Archive
+# KiroBucket Support Archive
 
-Public support repository for [kirobucket](https://github.com/kiro5678/kirobucket).
+Unified support repository for [kirobucket](https://github.com/kiro5678/kirobucket).
 
-## Branches
+## Contents
 
-| Branch | Purpose |
-| --- | --- |
-| [`workflow-data`](https://github.com/kiro5678/kirobucket-logs/tree/workflow-data) | Canonical documentation and regression tests checked out by KiroBucket CI. |
-| [`logs`](https://github.com/kiro5678/kirobucket-logs/tree/logs) | Persistent technical reports and workflow-generated records. |
+- [`docs/`](docs/) — canonical project documentation, manifest inventories, authoring guidance, and reference catalogs.
+- [`tests/`](tests/) — regression tests and experimental Scoop manifest fixtures.
+- [`manifests/`](manifests/) — historical investigation reports and workflow-generated technical reports.
 
-## Start here
+## Report archive
 
-- [Manifest report index](https://github.com/kiro5678/kirobucket-logs/blob/logs/manifests/README.md)
-- [Historical inspection reports](https://github.com/kiro5678/kirobucket-logs/tree/logs/manifests)
-- [Documentation and tests](https://github.com/kiro5678/kirobucket-logs/tree/workflow-data)
+- [Manifest report index](manifests/README.md)
+- [Historical and manually curated reports](manifests/)
+- [Workflow run reports](manifests/runs/)
 
-New persistent reports are stored as individual files under `manifests/runs/<run-id>/` on the `logs` branch. Short-lived diagnostics remain in GitHub Actions Artifacts.
+New persistent reports are stored under `manifests/runs/<run-id>/` on this repository's `main` branch. Each run uses its own directory so reports are not overwritten. Short-lived diagnostics remain in GitHub Actions Artifacts.
+
+## Repository layout
+
+The `main` branch is the single canonical branch for documentation, tests, and reports. KiroBucket workflows read and update this branch.
