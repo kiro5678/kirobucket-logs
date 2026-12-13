@@ -23,6 +23,8 @@ All 16 historical reports were copied without content changes and verified by ma
 - [couch-launcher-1.0.0-installer-probe.md](couch-launcher-1.0.0-installer-probe.md)
 - [orbit-0.0.18-installer-probe.md](orbit-0.0.18-installer-probe.md)
 
+- [official-manifest-import-2026-10-30.txt](official-manifest-import-2026-10-30.txt) — complete 2026-10-30 import inventory from Scoop Main and Extras (4,090 imported manifests).
+
 ## New workflow runs
 
 New persistent inspection reports should be stored in unique paths under:
