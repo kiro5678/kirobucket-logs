@@ -12,15 +12,20 @@ permissions:
 
 jobs:
   dispatch:
-    if: ${{ github.event.head_commit.message != 'docs: update manifest views' }}
     runs-on: ubuntu-latest
     steps:
       - name: Dispatch manifest documentation refresh
         env:
           TOKEN: ${{ secrets.KIROBUCKET_LOGS_TOKEN }}
+          HEAD_COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         shell: bash
         run: |
           set -euo pipefail
+          if [[ "${HEAD_COMMIT_MESSAGE}" == "docs: update manifest views" ]]; then
+            echo "Generated manifest-view commit detected; no redispatch is needed."
+            exit 0
+          fi
+
           if [[ -z "${TOKEN}" ]]; then
             echo "::error::Add KIROBUCKET_LOGS_TOKEN to kirobucket-logs repository Actions secrets."
             exit 1
