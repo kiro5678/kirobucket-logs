@@ -12,7 +12,7 @@
 - No `.portable` or `portable.dat` marker was present. The Scoop classification describes extraction-only installation into Scoop's managed directory; it does not assert that the upstream Setup is a portable release.
 - The publisher documents account/settings data under `%AppData%\\net.ankergames.launcher` and lets users choose a separate games folder. The application was not launched, so GUI behavior, first-run setup, and the in-app updater were not tested. Use `scoop update anker-launcher` to update this extraction-only installation.
 - Scope: the workflow downloads the exact official Windows file, verifies the publisher hash, checks the archive, extracts the package, inspects the NuSpec and executable metadata, and reproduces Scoop's filtered `lib/app` extraction. It does not claim runtime feature verification.
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/anker-launcher.json), [installer inspection workflow](../.github/workflows/anker-launcher-installer-inspection.yml), [inspection run](https://github.com/kiro5678/kirobucket/actions/runs/48469304330), and [official download page](https://ankergames.net/launcher).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/anker-launcher.json), [installer inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/anker-launcher-installer-inspection.yml), [inspection run](https://github.com/kiro5678/kirobucket/actions/runs/48469304330), and [official download page](https://ankergames.net/launcher).
 
 
 ### Lightspark 0.10.0 — CPack NSIS installer
@@ -35,7 +35,7 @@
 - The real Scoop lifecycle workflow passed on a disposable Windows runner: download and SHA-256 validation, explicit NSIS extraction, required application files, Start Menu shortcut, LocalAppData Junction target, Checkver plus JSON-provided update hash, uninstall with persisted marker retained, and reinstall with the marker reattached through the Junction.
 - The package is not Authenticode-signed. The publisher's API-provided SHA-256 is used as the integrity check. The publisher's manifest metadata did not provide a verifiable license declaration, so the Scoop manifest records `Unknown`.
 - Scope: the workflow verifies Scoop install, extraction, shortcut, Checkver, uninstall, persistence, and reinstall. It does not claim interactive verification of microphone, dictation, sign-in, AI, or cross-device features.
-- Evidence: [OpenActi manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/openacti.json), [Windows Scoop lifecycle workflow](../.github/workflows/test-openacti-scoop-install.yml), [successful lifecycle run](https://github.com/kiro5678/kirobucket/actions/runs/47381795460), [official desktop page](https://openacti.com/desktop/), and [official Windows stable update metadata](https://api.openacti.com/api/v5/desktop/updates/download?platform=WINDOWS&arch=x86_64&channel=stable&redirect=false).
+- Evidence: [OpenActi manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/openacti.json), [Windows Scoop lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/test-openacti-scoop-install.yml), [successful lifecycle run](https://github.com/kiro5678/kirobucket/actions/runs/47381795460), [official desktop page](https://openacti.com/desktop/), and [official Windows stable update metadata](https://api.openacti.com/api/v5/desktop/updates/download?platform=WINDOWS&arch=x86_64&channel=stable&redirect=false).
 
 
 ### Clickity 1.0.5 — Inno Setup payload extraction
@@ -59,7 +59,7 @@
 - MSI administrative extraction confirms the application under `PFiles64/Dainvo/Dainvo PDF`, including `dainvo-pdf.exe` and `dainvo-pdf-cli.exe`, both reporting version 0.2.3. The package also contains the PDFium XFA helper and offline OCR resources.
 - The manifest uses Scoop's MSI archive extraction (`#/dl.msi`) and does not run the vendor installer or Windows Installer registration routine. A dedicated Windows workflow verifies the feed, embedded MSI, direct MSI digest, extraction directory, executable versions, and declared bin/shortcut targets.
 - The package inspection did not execute the application or verify interactive GUI functionality or runtime data locations.
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/dainvo-pdf.json), [Windows MSI extraction workflow](../.github/workflows/dainvo-pdf-installer-inspection.yml), and the official [release feed](https://download.dainvo.com/pdf/manifest.json).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/dainvo-pdf.json), [Windows MSI extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/dainvo-pdf-installer-inspection.yml), and the official [release feed](https://download.dainvo.com/pdf/manifest.json).
 
 ### Orfeo 1.7.3 — Scoop-managed Setup payload extraction
 
@@ -81,9 +81,9 @@
 
 - Scope: this was a real Scoop CLI lifecycle on a disposable Windows GitHub Actions runner using PowerShell 7, not on the user's physical machine. It verifies install, shim/shortcut creation, launch path, uninstall, reinstallation, and persisted-data retention. It does not exhaustively test interactive GUI features or every application function.
 
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json), [Scoop extraction workflow](../.github/workflows/orfeo-scoop-extraction-experiments.yml), [full Scoop lifecycle workflow](../.github/workflows/orfeo-scoop-lifecycle-test.yml), and [Portable TEMP diagnostic](../.github/workflows/orfeo-portable-temp-test.yml).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json), [Scoop extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-extraction-experiments.yml), [full Scoop lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-lifecycle-test.yml), and [Portable TEMP diagnostic](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-portable-temp-test.yml).
 
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json), [Scoop extraction workflow](../.github/workflows/orfeo-scoop-extraction-experiments.yml), and [Portable TEMP diagnostic](../.github/workflows/orfeo-portable-temp-test.yml).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json), [Scoop extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-extraction-experiments.yml), and [Portable TEMP diagnostic](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-portable-temp-test.yml).
 
 
 
@@ -107,7 +107,7 @@
 
 - Scope: the workflow tests Scoop's package lifecycle on a disposable GitHub Actions Windows runner. It does not claim to qualify every GUI feature or replace testing on a clean physical Windows installation.
 
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/hearth.json), [lifecycle workflow](../.github/workflows/hearth-scoop-lifecycle-test.yml), [upstream release](https://github.com/rheme18/Hearth/releases/tag/0.4.3), [portable packaging script](https://github.com/rheme18/Hearth/blob/main/make_portable.py), [application data-path logic](https://github.com/rheme18/Hearth/blob/main/main.py), and [Inno Setup definition](https://github.com/rheme18/Hearth/blob/main/installer/Hearth.iss).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/hearth.json), [lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/hearth-scoop-lifecycle-test.yml), [upstream release](https://github.com/rheme18/Hearth/releases/tag/0.4.3), [portable packaging script](https://github.com/rheme18/Hearth/blob/main/make_portable.py), [application data-path logic](https://github.com/rheme18/Hearth/blob/main/main.py), and [Inno Setup definition](https://github.com/rheme18/Hearth/blob/main/installer/Hearth.iss).
 
 
 
@@ -192,7 +192,7 @@
 
 - The dedicated Windows Scoop lifecycle test [run 44640680454](https://github.com/kiro5678/kirobucket/actions/runs/44640680454) passed: forced checkver, Zebar dependency installation, Stellaria ZIP hash and extraction, expected files and shortcut, the four junction targets, no automatic shell activation, Scoop uninstall, cleanup of owned junctions, and preservation of Zebar. The workflow did not launch the GUI or test interactive shell features.
 
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellaria.json), [lifecycle workflow](../.github/workflows/stellaria-manifest-test.yml), and [portable package inspection workflow](../.github/workflows/portable-candidate-inspection.yml).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellaria.json), [lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/stellaria-manifest-test.yml), and [portable package inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/portable-candidate-inspection.yml).
 
 
 
@@ -204,7 +204,7 @@
 
 - The separate archive inspection run [44594437529](https://github.com/kiro5678/kirobucket/actions/runs/44594437529) checked the official release digests, ZIP integrity and extracted file layouts. The tests ran on disposable GitHub-hosted Windows runners, not on the user's computer.
 
-- Evidence: [Framecalm](https://github.com/kiro5678/kirobucket/blob/master/bucket/framecalm.json), [Tasket++](https://github.com/kiro5678/kirobucket/blob/master/bucket/tasketpp.json), [BatteryHub](https://github.com/kiro5678/kirobucket/blob/master/bucket/batteryhub.json), [Mole](https://github.com/kiro5678/kirobucket/blob/master/bucket/mole.json), [lifecycle workflow](../.github/workflows/portable-scoop-lifecycle-test.yml), and [package inspection workflow](../.github/workflows/portable-candidate-inspection.yml).
+- Evidence: [Framecalm](https://github.com/kiro5678/kirobucket/blob/master/bucket/framecalm.json), [Tasket++](https://github.com/kiro5678/kirobucket/blob/master/bucket/tasketpp.json), [BatteryHub](https://github.com/kiro5678/kirobucket/blob/master/bucket/batteryhub.json), [Mole](https://github.com/kiro5678/kirobucket/blob/master/bucket/mole.json), [lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/portable-scoop-lifecycle-test.yml), and [package inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/portable-candidate-inspection.yml).
 
 
 
@@ -238,7 +238,7 @@
 
 - [`updainium`](https://github.com/kiro5678/kirobucket/blob/master/bucket/updainium.json) — **Portable (MSI administrative extraction)**: the official v1.5.0 MSI was extracted using the same `msiexec /a` method used by Scoop's `Expand-MsiArchive`. The package contains `PFiles/Updainium/updaitium.exe`; the manifest's `extract_dir` selects that directory so the actual executable is placed at the Scoop app root. No MSI installation or registration step is run.
 
-- The dedicated [candidate extraction workflow](../.github/workflows/scoop-candidates-extraction-test.yml), run [44743988037](https://github.com/kiro5678/kirobucket/actions/runs/44743988037), passed on a disposable Windows runner. It verified SHA-256 for all four official assets, extracted the ZIP and both NSIS layers, located each real application executable (not an uninstaller), and completed MSI administrative extraction. It did not execute any downloaded program or test interactive GUI behaviour.
+- The dedicated [candidate extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/scoop-candidates-extraction-test.yml), run [44743988037](https://github.com/kiro5678/kirobucket/actions/runs/44743988037), passed on a disposable Windows runner. It verified SHA-256 for all four official assets, extracted the ZIP and both NSIS layers, located each real application executable (not an uninstaller), and completed MSI administrative extraction. It did not execute any downloaded program or test interactive GUI behaviour.
 
 - Maktabati was not added as a Scoop manifest: the supplied project is a browser-based web application with a development/build workflow, not a published Windows desktop application or distributable Windows package.
 
@@ -287,7 +287,7 @@
 - The upstream Inno definition installs per-user under `%LOCALAPPDATA%\Programs\Isle` and creates an HKCU uninstall registration. The official silent setup also writes an Isle startup value under HKCU Run. The manifest runs the publisher's Inno setup rather than extracting `{app}` so these registration routines are preserved; this is intentionally classified as Nonportable.
 - A disposable Windows runner verified silent installation: exit code 0, `isle.exe` and `unins000.exe` present, display version `1.8.3`, and HKCU Run value present. The vendor Inno uninstaller was then run silently and returned exit code 0; the install directory, uninstall registration, and startup value were removed.
 - Scope: the workflow verified download digest, file metadata, install path, per-user registration, and silent cleanup. The application GUI was not launched, so interactive features and first-run behavior are not claimed as tested.
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/isle.json), [install/uninstall workflow](../.github/workflows/isle-inno-install-test.yml), [successful test run](https://github.com/kiro5678/kirobucket/actions/runs/49058102651), [official v1.8.3 release](https://github.com/zickrian/isle/releases/tag/v1.8.3), and [upstream Inno Setup definition](https://github.com/zickrian/isle/blob/main/packaging/windows/isle.iss).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/isle.json), [install/uninstall workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/isle-inno-install-test.yml), [successful test run](https://github.com/kiro5678/kirobucket/actions/runs/49058102651), [official v1.8.3 release](https://github.com/zickrian/isle/releases/tag/v1.8.3), and [upstream Inno Setup definition](https://github.com/zickrian/isle/blob/main/packaging/windows/isle.iss).
 <!-- KIROBUCKET-PORTABILITY-SUMMARY-START -->
 | Classification | Manifests | Meaning |
 | --- | ---: | --- |
@@ -710,7 +710,7 @@ KeyDepot and Repo Hopper remain under Review in [Manifest Review](manifest-revie
 - The publisher's installation documentation says to extract the complete ZIP and keep `WinMacMenu.exe`, `config.ini`, and the matching `winui3` helper directory together. The manifest therefore uses direct archive extraction without a guessed `extract_dir`.
 - `config.ini` is persisted through Scoop so custom menu configuration survives updates and uninstall. The application can optionally register a current-user Run entry when the user enables Start on login; this is an application setting, not part of Scoop installation.
 - The upstream repository does not declare a license in its repository metadata or root contents; the manifest records the license as Unknown rather than inventing an SPDX identifier.
-- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/winmac-menu.json), [lifecycle workflow](../.github/workflows/winmac-menu-scoop-test.yml), [upstream releases](https://github.com/Asteski/WinMac-Menu/releases), and [upstream installation guide](https://github.com/Asteski/WinMac-Menu/wiki/Installation).
+- Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/winmac-menu.json), [lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/winmac-menu-scoop-test.yml), [upstream releases](https://github.com/Asteski/WinMac-Menu/releases), and [upstream installation guide](https://github.com/Asteski/WinMac-Menu/wiki/Installation).
 
 
 ## Requested desktop applications — November 28, 2026
@@ -742,13 +742,13 @@ KeyDepot and Repo Hopper remain under Review in [Manifest Review](manifest-revie
 - `RELEASE.json` declares a separate portable EXE, but that file is absent from the ZIP and its declared direct URL returned HTTP 404. The bundled Electron Builder configuration declares a `portable` target with `useZip: true`; that launcher extracts its runtime files to a temporary directory. The Scoop manifest uses the NSIS payload instead, so it does not invoke that portable launcher.
 - `checkver` and `autoupdate` are omitted. The download button resolves to the current 0.1.5 ZIP, but the HTML returned to Scoop's PowerShell checkver request did not expose a stable versioned asset pattern, and no machine-readable release/hash endpoint was verified. Keep the manifest pinned to the inspected archive; verify the next ZIP and its SHA-256 manually before changing the version.
 - The package archive and nested payload were statically inspected, but the application has not been launched. Its user-data location is unconfirmed, so no persistence mapping is claimed. The publisher does not declare a license in the inspected package metadata; the manifest records `Unknown`.
-- Evidence: [official download page](https://kostricani.com/screenshot-tool/), [Electron Builder portable options](https://www.electron.build/docs/api/app-builder-lib.interface.portableoptions/), [package inspection workflow](../.github/workflows/ytm-rs-kostricani-package-inspection.yml), and [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-capture.json).
+- Evidence: [official download page](https://kostricani.com/screenshot-tool/), [Electron Builder portable options](https://www.electron.build/docs/api/app-builder-lib.interface.portableoptions/), [package inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/ytm-rs-kostricani-package-inspection.yml), and [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-capture.json).
 
 
 ### Scope of the inspection workflow
 
 - The package-inspection workflow only downloads the official assets, calculates SHA-256, lists/extracts their archive layers, and records file-version/signature metadata. It does not execute downloaded programs. A passing extraction workflow is not a substitute for a Scoop CLI lifecycle test or an interactive Windows application test.
-- Evidence: [package inspection workflow](../.github/workflows/ytm-rs-kostricani-package-inspection.yml), [ytm-rs manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytm-rs.json), [Orbit manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json), and [HDD Rescue manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-hdd-rescue.json).
+- Evidence: [package inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/ytm-rs-kostricani-package-inspection.yml), [ytm-rs manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytm-rs.json), [Orbit manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json), and [HDD Rescue manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-hdd-rescue.json).
 
 ### DesktopMagic 1.4.0.0 - Inno Setup payload extraction
 
@@ -803,7 +803,7 @@ KeyDepot and Repo Hopper remain under Review in [Manifest Review](manifest-revie
 
 - Updated the existing `bucket/odd-snap.json` instead of creating a duplicate. The publisher provides x64, x86 and ARM64 portable ZIPs and publishes SHA-256 digests for each architecture.
 - Updated the existing archive-verification workflow from its stale v0.9.0 download to the current v0.10.2 x64 portable ZIP. The Scoop lifecycle test verifies its executable and that persisted settings/screenshots survive uninstall.
-- Evidence: [upstream v0.10.2 release](https://github.com/jasperdevs/odd-snap/releases/tag/v0.10.2), [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/odd-snap.json), and [Scoop test workflow](../.github/workflows/test-odd-snap-batterytray.yml).
+- Evidence: [upstream v0.10.2 release](https://github.com/jasperdevs/odd-snap/releases/tag/v0.10.2), [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/odd-snap.json), and [Scoop test workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/test-odd-snap-batterytray.yml).
 
 
 ### Sculta 0.4.6 — Official npm WebAssembly package
@@ -874,7 +874,7 @@ KeyDepot and Repo Hopper remain under Review in [Manifest Review](manifest-revie
 
 ### Validation scope
 
-- The new [Windows validation workflow](../.github/workflows/portable-desktop-manifests.yml) checks manifest JSON and SHA-256 formatting, runs Scoop `checkver`, installs all four packages, checks their expected executable paths and Start Menu shortcut targets, and uninstalls them.
+- The new [Windows validation workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/portable-desktop-manifests.yml) checks manifest JSON and SHA-256 formatting, runs Scoop `checkver`, installs all four packages, checks their expected executable paths and Start Menu shortcut targets, and uninstalls them.
 - The workflow does not launch the GUI apps or trigger Mimvox's first-run model downloads. Runtime behavior beyond package extraction and Scoop lifecycle remains untested until those separate checks are performed.
 
 
