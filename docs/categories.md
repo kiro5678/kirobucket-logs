@@ -12,7 +12,7 @@
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 19 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 61 | [View](#developer-technical-tools) |
+| Developer & Technical Tools | 64 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
 | Download Managers | 27 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
@@ -28,19 +28,19 @@
 | Keyboard & Language | 20 | [View](#keyboard-language) |
 | Media & Audio/Video | 63 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
-| Network & DNS | 50 | [View](#network-dns) |
+| Network & DNS | 51 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 58 | [View](#notch) |
 | Notes & Knowledge | 28 | [View](#notes-knowledge) |
 | Other Utilities | 139 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
-| Productivity & Launchers | 35 | [View](#productivity-launchers) |
+| Productivity & Launchers | 36 | [View](#productivity-launchers) |
 | Security | 47 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 35 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 82 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 83 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
 | Text Utilities | 13 | [View](#text-utilities) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1408**
+**Total unique categorized manifests: 1414**
 
 ## Android & Device Tools
 
@@ -283,6 +283,9 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [zafuse](https://github.com/kiro5678/kirobucket/blob/master/bucket/zafuse.json) | 26.12 | 731.5 KiB | 2026-10-10 | INI file analysis tool for finding inconsistencies across configuration files. | [Homepage](https://github.com/turkaysoft/zafuse) |
 | [zinc-zerebos](https://github.com/kiro5678/kirobucket/blob/master/bucket/zinc-zerebos.json) | 0.1.0 | 52.6 MiB | 2026-12-08 | Native Windows terminal with workspaces, split panes, tabs, shell integration and command notifications. | [Homepage](https://github.com/zerebos/zinc) |
 | [browserbench-lab](https://github.com/kiro5678/kirobucket/blob/master/bucket/browserbench-lab.json) | 1.0.2 | 10.8 MiB | 2026-12-11 | Windows browser benchmarking utility with multi-tab stress tests and performance charts. | [Homepage](https://github.com/ecfc2015/BrowserBench-Lab) |
+| [rustgrid](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustgrid.json) | 0.1.24 | 64bit: 9.9 MiB / arm64: 8.3 MiB | 2026-12-13 | Native SQL, Redis and MongoDB database management tool built in Rust. | [Homepage](https://github.com/yisier/rustgrid) |
+| [shob](https://github.com/kiro5678/kirobucket/blob/master/bucket/shob.json) | 0.0.10 | 64bit: 46.1 MiB / arm64: 42.9 MiB | 2026-12-13 | GPU-accelerated native workspace for coding agents and terminals. | [Homepage](https://github.com/olovalabs/shob) |
+| [intelligent-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/intelligent-terminal.json) | 0.3.3301.0 | 64bit: 79.0 MiB | 2026-12-01 | Windows Terminal fork with native AI agent integration. | [Homepage](https://github.com/microsoft/intelligent-terminal) |
 
 ## Disk Monitor
 
@@ -819,6 +822,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [vovsoft-website-spell-checker](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-website-spell-checker.json) | 1.5 | 16.7 MiB | 2026-08-13 | Portable edition of Vovsoft Website Spell Checker. | [Homepage](https://vovsoft.com/software/website-spell-checker/) |
 | [vovsoft-website-watcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-website-watcher.json) | 2.3 | 5.3 MiB | 2026-08-13 | Portable edition of Vovsoft Website Watcher. | [Homepage](https://vovsoft.com/software/website-watcher/) |
 | [softwareok-win-ping](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-win-ping.json) | 2.88 | 64bit: 144.0 KiB | 2026-03-18 | Run ping tests against network hosts. | [Homepage](https://www.softwareok.com/?Download=WinPing) |
+| [bettbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/bettbox.json) | 1.20.4 | 64bit: 48.3 MiB | 2026-12-09 | Cross-platform Mihomo proxy client with network diagnostics and traffic rules. | [Homepage](https://github.com/appshubcc/Bettbox) |
 
 ## Network Security
 
@@ -1201,6 +1205,7 @@ Software that requires a paid license or subscription for its intended use.
 | [winpinmenu](https://github.com/kiro5678/kirobucket/blob/master/bucket/winpinmenu.json) | 0.1.1 | 64bit: 334.2 KiB / 32bit: 282.0 KiB / arm64: 313.3 KiB | 2024-12-12 | Portable menu for pinning folders and Quick Launch-style menus to the Windows taskbar. | [Homepage](https://github.com/hatelamers/WinPinMenu) |
 | [wox](https://github.com/kiro5678/kirobucket/blob/master/bucket/wox.json) | 2.4.8 | 64bit: 61.8 MiB | 2026-10-31 | A fully native, open-source launcher for Windows, macOS, and Linux. | [Homepage](https://github.com/Wox-launcher/Wox) |
 | [kostricani-orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json) | 0.3.0 | 96.0 MiB | — | Windows launcher for organizing application shortcuts and launching desktop programs. | [Homepage](https://kostricani.com/orbit/) |
+| [macro-deck](https://github.com/kiro5678/kirobucket/blob/master/bucket/macro-deck.json) | 3.1.2 | 64bit: 110.1 MiB | 2026-12-10 | Turns a Windows PC into a customizable remote macro pad. | [Homepage](https://github.com/Macro-Deck-App/Macro-Deck) |
 
 ## Security
 
@@ -1413,6 +1418,7 @@ Software that requires a paid license or subscription for its intended use.
 | [sysinternals](https://github.com/kiro5678/kirobucket/blob/master/bucket/sysinternals.json) | 2026.11.05 | — | 2026-11-05 | One Scoop app containing the Sysinternals Suite, Ctrl2Cap, RootkitRevealer, and 64-bit/ARM64 PortMon. | [Homepage](https://learn.microsoft.com/sysinternals/downloads/) |
 | [oo-deskinfo](https://github.com/kiro5678/kirobucket/blob/master/bucket/oo-deskinfo.json) | 2.0.1033 | 64bit: 76.3 MiB | 2026-01-28 | Portable desktop system information overlay and resource monitor. | [Homepage](https://www.oo-software.com/en/oodeskinfo) |
 | [win-compositor-guard](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-compositor-guard.json) | 1.1.2 | 511.0 KiB | 2026-12-08 | Windows compositor and input stability daemon that manages DWM scheduling, CPU affinity, and runaway threads. | [Homepage](https://github.com/LoreanXavier/WinCompositorGuard) |
+| [pchwmonitor](https://github.com/kiro5678/kirobucket/blob/master/bucket/pchwmonitor.json) | 1.6.4 | 64bit: 48.8 MiB | 2026-11-24 | Streams PC hardware and performance statistics to Android devices over local Wi-Fi. | [Homepage](https://github.com/Xeakaes/PcHWmonitor) |
 
 ## Text-to-Speech (TTS)
 
