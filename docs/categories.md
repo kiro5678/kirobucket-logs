@@ -26,7 +26,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 66 | [View](#images-photos) |
 | Keyboard & Language | 20 | [View](#keyboard-language) |
-| Media & Audio/Video | 65 | [View](#media-audio-video) |
+| Media & Audio/Video | 66 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 51 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1420**
+**Total unique categorized manifests: 1421**
 
 ## Android & Device Tools
 
@@ -725,6 +725,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [softwareok-mediaplayerok](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-mediaplayerok.json) | 1.01 | 64bit: 229.0 KiB | 2026-06-11 | Portable media player with playlists and automatic resume playback. | [Homepage](https://www.softwareok.com/?Download=MediaPlayerOK) |
 | [noorjahan-qbittorrent](https://github.com/kiro5678/kirobucket/blob/master/bucket/noorjahan-qbittorrent.json) | 1.3.1 | 1.9 MiB | 2026-11-22 | Light and dark qBittorrent 5.3 desktop themes and matching Web UI for Windows. | [Homepage](https://github.com/chiefhamim/noorjahan-qbittorrent) |
 | [nuvio-one-desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/nuvio-one-desktop.json) | 0.1.345 | 228.5 MiB | 2026-11-22 | Unofficial Windows desktop media center for movies, series, live TV, and music. | [Homepage](https://github.com/zoga2o3-ops/Nuvio-One-Desktop) |
+| [nuvio-desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/nuvio-desktop.json) | 0.1.44-beta | 64bit: 203.8 MiB | 2026-12-14 | Open-source desktop media library for movies, series, live TV, and music using user-provided sources. | [Homepage](https://github.com/NuvioMedia/NuvioDesktop) |
 | [moviebox-tui](https://github.com/kiro5678/kirobucket/blob/master/bucket/moviebox-tui.json) | 0.1.27 | 4.9 MiB | 2026-10-29 | Terminal client for watching and downloading movies, TV shows, anime, and live TV. | [Homepage](https://github.com/mesamirh/MovieBox-Tui) |
 | [ncspot](https://github.com/kiro5678/kirobucket/blob/master/bucket/ncspot.json) | 1.5.0 | 64bit: 5.8 MiB | 2026-10-01 | ncurses Spotify client written in Rust | [Homepage](https://github.com/hrkfdn/ncspot) |
 | [open-aria-exporter](https://github.com/kiro5678/kirobucket/blob/master/bucket/open-aria-exporter.json) | 0.1.11 | 64bit: 130.1 MiB | 2026-11-09 | Export Open Aria recordings from memory cards to side-by-side MP4 while preserving the original recording data. | [Homepage](https://github.com/Alpenl/openaria-bridge-sdk/tree/main/desktop/exporter) |
