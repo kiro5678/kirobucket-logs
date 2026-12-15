@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-15
+**Last checked:** 2026-12-16
 
 This page records software from repository research that does not currently have a suitable, version-pinned Windows download for a maintainable Scoop manifest. These are documentation-only entries: they are not active manifests and are not kept as placeholder JSON files in `bucket/` or `under review scoop bucket/`.
 
@@ -319,10 +319,9 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 ### OpenDive — sourabhsinha396
 
 - **Source:** [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive)
-- **Windows package:** the README documents an MSI, but the release workflow explicitly uploads Windows MSI and macOS DMG files to a private S3-compatible bucket. They are not published as GitHub release assets or public workflow artifacts.
-- **Version evidence:** the source workspace currently declares 0.1.2; the public GitHub Releases endpoint has no latest downloadable release.
-- **Decision:** do not create a Scoop manifest from a private installer endpoint or source version alone. Revisit when the publisher provides a public, stable Windows package URL and a verifiable SHA-256.
-
+- **Windows package:** the README documents an MSI, but the release workflow uploads Windows MSI and macOS DMG files to a private S3-compatible bucket. They are not published as GitHub release assets or public workflow artifacts; the website download uses a dynamic request rather than a stable versioned file URL.
+- **Version evidence:** source workspace version 0.1.2; the public GitHub Releases endpoint has no downloadable release assets.
+- **Decision:** do not create a Scoop manifest from the private installer endpoint or source version alone. Revisit when the publisher provides a public, stable Windows package URL and a verifiable SHA-256.
 ### RunCat 365 — runcat-dev
 
 - **Source:** [runcat-dev/RunCat365](https://github.com/runcat-dev/RunCat365)
@@ -330,9 +329,11 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 - **Legacy bucket entry:** [ScoopInstaller/Extras `runcat.json`](https://github.com/ScoopInstaller/Extras/blob/master/bucket/runcat.json) tracks the v2.0 ZIP from 2022. It has been imported into kirobucket as [`runcat`](https://github.com/kiro5678/kirobucket/blob/master/bucket/runcat.json), the last downloadable GitHub build.
 - **Decision:** the manifest intentionally stays pinned to v2.0. Current v3.6.0 is distributed through Microsoft Store and has no standalone release asset, so it cannot be represented as an updatable GitHub package.
 
-### Andesine — vriteio
 
-- **Source:** [vriteio/andesine](https://github.com/vriteio/andesine)
-- **Current product:** a content workspace with browser-based collaboration/publishing, a self-hosted Docker Compose deployment, and separate CLI, MCP server, SDK and converter packages.
-- **Windows package status:** the latest GitHub release v0.11.0 has no downloadable assets, and the repository does not publish a standalone Windows desktop application.
-- **Decision:** do not represent the Docker deployment or CLI packages as a Windows desktop manifest. Revisit if upstream publishes a supported Windows executable or installer with a versioned download and checksum.
+### Sponka — NeDDy3z
+
+- **Source:** [NeDDy3z/Sponka](https://github.com/NeDDy3z/Sponka)
+- **Platform:** Android handwriting-first notes, infinite canvas, e-reader and sketchbook application.
+- **Latest release checked:** v1.21.0 (2026-12-14); published assets are APK files only.
+- **Windows package status:** no Windows desktop target or Windows release package is published. The project roadmap mentions other platforms as future work, not a current supported Windows build.
+- **Decision:** Android-only at this release; do not create a Windows Scoop manifest. Reassess when an official Windows build and versioned package are published.
