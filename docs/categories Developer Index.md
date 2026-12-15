@@ -985,7 +985,7 @@ Neuber also lists Typograf, Visual TimeAnalyzer, and Learn to Type/TypingCenter.
 Thumbico's SHA-256 comes from the digest published with its official GitHub release. Other added downloads do not publish checksums on their official pages, so their manifests state that SHA-256 is not pinned. The Funk.eu manifests also need manual URL maintenance if the publisher changes a Download Monitor file ID.
 
 
-## Requested individual projects reviewed (checked 2026-12-15)
+## Requested individual projects reviewed (checked 2026-12-16)
 
 | Publisher / Project | Manifest or status | Notes |
 | --- | --- | --- |
@@ -994,5 +994,8 @@ Thumbico's SHA-256 comes from the digest published with its official GitHub rele
 | [shukiv / WhatsAppGo](https://github.com/shukiv/whatsappgo) | [Existing `whatsappgo`](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsappgo.json) | Already present in the bucket at v0.1.21; no duplicate created. |
 | [DayuanJiang / PecoFence](https://github.com/DayuanJiang/PecoFence) | [Existing `pecofence`](https://github.com/kiro5678/kirobucket/blob/master/bucket/pecofence.json) | Already present in the bucket at v0.5.6; no duplicate created. |
 | [runcat-dev / RunCat 365](https://github.com/runcat-dev/RunCat365) | [Legacy `runcat` v2.0](https://github.com/kiro5678/kirobucket/blob/master/bucket/runcat.json) | Imports the last downloadable GitHub build from Scoop Extras. Current v3.6.0 remains Microsoft Store-only. |
-| [sourabhsinha396 / OpenDive](https://github.com/sourabhsinha396/opendive) | No manifest added | The Windows MSI is published to a private installer bucket rather than a public, version-pinned release asset. |
-| [vriteio / Andesine](https://github.com/vriteio/andesine) | No manifest added | The repository publishes a self-hosted content workspace and CLI/tooling, not a standalone Windows desktop package. |
+| [sourabhsinha396 / OpenDive](https://github.com/sourabhsinha396/opendive) | No manifest added | The Windows MSI is sent to a private S3-compatible installer bucket; no stable public, version-pinned installer URL and checksum are available. |
+| [vriteio / Andesine](https://github.com/vriteio/andesine) | [`andesine`](https://github.com/kiro5678/kirobucket/blob/master/bucket/andesine.json) | Scoop installs the official npm CLI/MCP package in its app directory and uses the Scoop-managed Node.js dependency; this is command-line tooling, not the full web workspace. |
+| [longbridge / GPUI Kit](https://github.com/longbridge/gpui-kit) | [`gpui-shell`](https://github.com/kiro5678/kirobucket/blob/master/bucket/gpui-shell.json) | Packages the separately released Windows GPUI Shell runtime/CLI, not the GPUI Rust UI framework itself. |
+| [QuentinFuxa / WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit) | [`whisperlivekit`](https://github.com/kiro5678/kirobucket/blob/master/bucket/whisperlivekit.json) | Python CLI and streaming speech-to-text server; installed in a Scoop-managed Python 3.13 environment with CPU-only PyTorch and model storage persisted under Scoop. |
+| [NeDDy3z / Sponka](https://github.com/NeDDy3z/Sponka) | No manifest added | Android application; current official release provides APKs only and no Windows desktop package. |
