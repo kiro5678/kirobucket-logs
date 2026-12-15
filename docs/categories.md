@@ -2,7 +2,7 @@
 
 | Category | Manifests | Link |
 | --- | ---: | --- |
-| Android & Device Tools | 11 | [View](#android-device-tools) |
+| Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
 | Browsers & Communication | 18 | [View](#browsers-communication) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1421**
+**Total unique categorized manifests: 1422**
 
 ## Android & Device Tools
 
@@ -60,6 +60,7 @@
 | [scrcpyviewer](https://github.com/kiro5678/kirobucket/blob/master/bucket/scrcpyviewer.json) | 1.31.0 | 64bit: 182.2 MiB | 2026-12-07 | Windows desktop app for mirroring and controlling Android devices with logcat, file tools, screenshots, and network capture. | [Homepage](https://github.com/jakepurple13/ScrcpyViewerV2) |
 | [air-server-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/air-server-np.json) | 5.7.2 | 64bit: 19.8 MiB / 32bit: 20.4 MiB | 2025-07-28 | AirServer is the most advanced screen mirroring receiver for Mac and PC. | [Homepage](https://www.airserver.com) |
 | [android-dex](https://github.com/kiro5678/kirobucket/blob/master/bucket/android-dex.json) | 1.4 | 64bit: 220.4 MiB | 2026-10-31 | Android desktop experience for controlling and mirroring Android devices. | [Homepage](https://github.com/Shrey113/Android-Dex) |
+| [driverhub](https://github.com/kiro5678/kirobucket/blob/master/bucket/driverhub.json) | 1.5.0 | 64bit: 125.5 MiB | 2026-12-15 | Android USB driver installer, device monitor, and ADB/Fastboot tools for Windows. | [Homepage](https://github.com/aniketlab/DriverHub) |
 | [another](https://github.com/kiro5678/kirobucket/blob/master/bucket/another.json) | 0.4.4 | 64bit: 13.1 MiB | 2026-10-06 | A desktop app for mirroring and controlling Android devices over USB. | [Homepage](https://github.com/Zfinix/another) |
 | [imazing-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/imazing-np.json) | 3.6.5 | 206.2 MiB | 2026-09-23 | Manage your iPhone. Your way. | [Homepage](https://imazing.com/) |
 | [scrcpy](https://github.com/kiro5678/kirobucket/blob/master/bucket/scrcpy.json) | 5.0.1 | 64bit: 10.7 MiB / 32bit: 9.7 MiB | 2026-10-08 | Display and control Android devices from Windows. | [Homepage](https://github.com/Genymobile/scrcpy) |
