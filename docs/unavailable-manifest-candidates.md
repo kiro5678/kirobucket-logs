@@ -319,9 +319,9 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 ### OpenDive — sourabhsinha396
 
 - **Source:** [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive)
-- **Windows package:** the README documents an MSI, but the release workflow uploads Windows MSI and macOS DMG files to a private S3-compatible bucket. They are not published as GitHub release assets or public workflow artifacts; the website download uses a dynamic request rather than a stable versioned file URL.
-- **Version evidence:** source workspace version 0.1.2; the public GitHub Releases endpoint has no downloadable release assets.
-- **Decision:** do not create a Scoop manifest from the private installer endpoint or source version alone. Revisit when the publisher provides a public, stable Windows package URL and a verifiable SHA-256.
+- **Windows package:** the official website currently advertises Windows version 0.1.2 as an MSI ([version endpoint](https://opendive.chat/version), [Windows download page](https://opendive.chat/download/windows)). The supplied [file endpoint](https://opendive.chat/download/windows/file) is not a direct download URL: the [download page source](https://github.com/sourabhsinha396/opendive/blob/main/web/src/app/download/%5Bsystem%5D/page.tsx) submits a POST form, and the [file route](https://github.com/sourabhsinha396/opendive/blob/main/web/src/app/download/%5Bsystem%5D/file/route.ts) handles POST only. It may also require a Google reCAPTCHA token when the site has CAPTCHA keys configured.
+- **Distribution:** the POST route streams the selected MSI from the website server; the [release workflow](https://github.com/sourabhsinha396/opendive/blob/main/.github/workflows/release.yml) stores versioned Windows MSI and macOS DMG builds in a private S3-compatible bucket rather than publishing public GitHub release assets.
+- **Decision:** the new URL does not make the MSI Scoop-ready. Scoop's normal download step uses GET and needs a stable, version-specific asset plus a verifiable SHA-256; this endpoint is POST-only and the exact MSI cannot be retrieved through the supplied URL as a normal file download. Revisit when the publisher offers a public versioned GET URL or a supported Scoop-compatible download API, with a checksum for the exact MSI.
 ### RunCat 365 — runcat-dev
 
 - **Source:** [runcat-dev/RunCat365](https://github.com/runcat-dev/RunCat365)
