@@ -16,6 +16,7 @@
 | Funk.eu Suite | 7 | 1 | 27.10 MiB | [View](#funk-eu-suite) |
 | FuumiSoft | 4 | 0 | 362.50 MiB | [View](#fuumisoft) |
 | GRC Suite | 18 | 3 | 1.72 MiB | [View](#grc-suite) |
+| Kostricani | 3 | 2 | — | [View](#kostricani) |
 | MiTeC Suite | 22 | 13 | 153.90 MiB | [View](#mitec-suite) |
 | Neuber Suite | 2 | 6 | 4.90 MiB | [View](#neuber-suite) |
 | O&O Software GmbH | 11 | 0 | 943.90 MiB | [View](#oo-software-gmbh) |
@@ -27,7 +28,7 @@
 | ThioJoe Suite | 20 | — | 363.61 MiB | [View](#thiojoe-suite) |
 | Türkaysoft Suite | 8 | 0 | 7.05 MiB | [View](#turkaysoft-suite) |
 | Vovsoft Suite | 174 | 4 | 2,031.00 MiB | [View](#vovsoft-suite) |
-| **Total** | **767** | **80 identified** | **9,216.58 MiB** | — |
+| **Total** | **770** | **82 identified** | **9,216.58 MiB** | — |
 
 <a id="akiraeng"></a>
 ## AkiraEng
@@ -163,6 +164,18 @@ Carifred develops Windows utilities for system maintenance, security, troublesho
 | [grc-validrive](https://github.com/kiro5678/kirobucket/blob/master/bucket/grc-validrive.json) | 2023.10.06 | 96.4 KiB | 2023-10-06 | GRC ValiDrive: Spot-checks USB mass-storage drives to detect fraudulent capacity and failed read/write storage. | [Homepage](https://www.grc.com/validrive.htm) |
 | [grc-wizmo](https://github.com/kiro5678/kirobucket/blob/master/bucket/grc-wizmo.json) | 2008.06.25 | 48.4 KiB | 2008-06-25 | GRC Wizmo: Command-line Windows utility for display power, screen savers, audio control, shutdown, and other desktop commands. | [Homepage](https://www.grc.com/wizmo/wizmo.htm) |
 | **TOTAL DOWNLOAD SIZE** | — | **1.72 MiB** | — | — | — |
+
+<a id="kostricani"></a>
+## Kostricani
+
+| Manifest / Program | Version | Size | Program Update | Description | Homepage |
+| --- | --- | --- | --- | --- | --- |
+| [kostricani-capture](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-capture.json) | 0.1.5 | — | — | Windows screenshot capture and annotation tool. | [Homepage](https://kostricani.com/screenshot-tool/) |
+| [kostricani-orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json) | 0.3.0 | — | — | Windows desktop launcher for organizing and opening application shortcuts. | [Homepage](https://kostricani.com/orbit/) |
+| [kostricani-hdd-rescue](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-hdd-rescue.json) | 0.14.0 | — | — | Windows file recovery utility for scanning drives or folders and saving selected recovered files to another drive. | [Homepage](https://kostricani.com/hdd-rescue/) |
+| **TOTAL DOWNLOAD SIZE** | — | **—** | — | — | — |
+
+DeskPair and Tap22 are also listed as Windows desktop products by Kostricani but do not currently have manifests in this bucket. DeskPair shares a keyboard and mouse between Windows and macOS computers over a local network ([Homepage](https://kostricani.com/deskpair/)); Tap22 is an SSH and SFTP client for remote servers on Windows, macOS, and Linux ([Homepage](https://kostricani.com/tap22-desktop/)).
 
 <a id="mitec-suite"></a>
 ## MiTeC Suite
