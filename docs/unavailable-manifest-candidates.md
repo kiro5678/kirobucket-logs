@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-13
+**Last checked:** 2026-12-15
 
 This page records software from repository research that does not currently have a suitable, version-pinned Windows download for a maintainable Scoop manifest. These are documentation-only entries: they are not active manifests and are not kept as placeholder JSON files in `bucket/` or `under review scoop bucket/`.
 
@@ -289,3 +289,26 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 - **Platform:** unofficial Logitech G502 configuration utility for Linux, including DPI, buttons, profiles, macros and lighting.
 - **Windows package status:** no Windows application target or Windows release package is published.
 - **Decision:** Linux-only; do not create a Windows Scoop manifest.
+
+## Requested candidates reviewed (checked 2026-12-15)
+
+### Sonor — mauneven
+
+- **Source:** [mauneven/sonor](https://github.com/mauneven/sonor)
+- **Platform:** native Windows 11 YouTube Music desktop client using WinUI 3 and a Rust audio/API engine.
+- **Distribution status:** the upstream README points to Microsoft Store product ID `9NKGLJC028NH`. The repository includes source and build instructions but no versioned standalone Windows release asset with a publisher-provided SHA-256.
+- **Decision:** Windows software, but not currently a Scoop-ready standalone package. Do not create a manifest from the source tree or Store listing alone. Reassess if a stable portable ZIP, installer, or directly retrievable MSIX with verifiable version and integrity data is published.
+
+### Maglev — Kaos599
+
+- **Source:** [Kaos599/Maglev](https://github.com/Kaos599/Maglev)
+- **Platform:** Android application requiring Android 7.0 or later. Releases publish APK variants for ARM64, ARMv7, x86_64, and universal devices.
+- **Windows package status:** no Windows desktop target or Windows release asset is published.
+- **Decision:** Android-only; do not package the APK as a Windows Scoop application.
+
+### KaiHatch — Biplov13b
+
+- **Source:** [biplov13b/KaiHatch](https://github.com/biplov13b/KaiHatch)
+- **Platform:** Android archive manager built with Kotlin and Jetpack Compose; the application requires Android 7.0 or later and is distributed as an APK.
+- **Windows package status:** no Windows desktop target or Windows release asset is published.
+- **Decision:** Android-only; do not package the APK as a Windows Scoop application.
