@@ -227,6 +227,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | --- | --- | --- | --- | --- | --- |
 | [geetree](https://github.com/kiro5678/kirobucket/blob/master/bucket/geetree.json) | 0.9.2 | 64bit: 26.2 MiB | 2026-12-07 | GPU-rendered Git client optimized for very large repositories. | [Homepage](https://github.com/cmzy/geetree) |
 | [aio-proxy-cli](https://github.com/kiro5678/kirobucket/blob/master/bucket/aio-proxy-cli.json) | 0.42.5 | 64bit: 45.6 MiB | 2026-10-12 | Standalone CLI for a local AI gateway with protocol conversion, provider routing, and a web dashboard. | [Homepage](https://aioproxy.dev) |
+| [andesine](https://github.com/kiro5678/kirobucket/blob/master/bucket/andesine.json) | 0.21.0 | — | — | CLI and MCP tools for Andesine content workspaces. | [Homepage](https://github.com/vriteio/andesine) |
 | [atlas-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/atlas-terminal.json) | 0.2.47 | 64bit: 10.9 MiB | 2026-11-14 | GPU-accelerated native terminal for Windows with tabs, split panes, themes, and CLI tools. | [Homepage](https://github.com/akrram0/atlas-terminal) |
 | [axonhub](https://github.com/kiro5678/kirobucket/blob/master/bucket/axonhub.json) | 1.0.0-rc.4 | 64bit: 35.6 MiB / arm64: 30.5 MiB | 2026-11-12 | Native desktop control panel for the AxonHub AI gateway. | [Homepage](https://github.com/looplj/axonhub) |
 | [c2flux](https://github.com/kiro5678/kirobucket/blob/master/bucket/c2flux.json) | 1.4.1 | 3.8 MiB | 2026-10-29 | c2flux | [Homepage](https://github.com/UncleRiot/c2flux) |
@@ -235,6 +236,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [detect-it-easy](https://github.com/kiro5678/kirobucket/blob/master/bucket/detect-it-easy.json) | 3.10 | 64bit: 24.0 MiB / 32bit: 21.9 MiB | 2026-04-21 | Tool for identifying packers, protectors, compilers, and file formats | [Homepage](https://github.com/horsicq/Detect-It-Easy) |
 | [firelink](https://github.com/kiro5678/kirobucket/blob/master/bucket/firelink.json) | 1.5.0 | 176.2 MiB | 2026-10-20 | Firelink | [Homepage](https://github.com/nimbold/Firelink) |
 | [goshell](https://github.com/kiro5678/kirobucket/blob/master/bucket/goshell.json) | 0.3.0 | 64bit: 9.4 MiB / arm64: 7.8 MiB | 2026-11-11 | Native SSH, Docker, and Kubernetes terminal client. | [Homepage](https://github.com/tk103331/goshell) |
+| [gpui-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/gpui-shell.json) | 1.0.0 | — | — | Scriptable desktop runtime and command-line host for JavaScript applications built on GPUI. | [Homepage](https://github.com/longbridge/gpui-kit) |
 | [lopesoft-lopeedit](https://github.com/kiro5678/kirobucket/blob/master/bucket/lopesoft-lopeedit.json) | 5.8.1 | 4.7 MiB | 2020-04-09 | Tabbed programmer's editor and Notepad replacement with syntax highlighting. | [Homepage](https://www.lopesoft.com/index.php/en/products/lopeedit) |
 | [magpie-native-routing](https://github.com/kiro5678/kirobucket/blob/master/bucket/magpie-native-routing.json) | 0.1.0 | 64bit: 4.3 MiB / arm64: 3.7 MiB | 2026-10-19 | Native desktop monitor for Magpie Gateway routing, requests, and provider activity. | [Homepage](https://github.com/Fan-chou/magpie-native-routing) |
 | [makerom](https://github.com/kiro5678/kirobucket/blob/master/bucket/makerom.json) | 0.19.0 | 240.8 KiB | 2026-01-18 | A CLI tool to create CTR (Nintendo 3DS) ROM images. | [Homepage](https://github.com/3DSGuy/Project_CTR) |
@@ -1282,6 +1284,7 @@ Software that requires a paid license or subscription for its intended use.
 | [vovsoft-speech-to-text-converter](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-speech-to-text-converter.json) | 6.0 | 255.1 MiB | 2026-10-07 | Portable edition of Vovsoft Speech to Text Converter. | [Homepage](https://vovsoft.com/software/speech-to-text-converter/) |
 | [yogurt](https://github.com/kiro5678/kirobucket/blob/master/bucket/yogurt.json) | 0.3.59 | 64bit: 402.3 MiB | 2026-11-20 | Local-first AI desktop app for meeting transcription, notes, and summaries. | [Homepage](https://github.com/FrigadeHQ/yogurt) |
 | [scribe](https://github.com/kiro5678/kirobucket/blob/master/bucket/scribe.json) | 0.2.0 | 64bit: 12.6 MiB | 2026-11-21 | Local, offline, CPU-only speech-to-text terminal application powered by whisper.cpp. | [Homepage](https://github.com/programmersd21/scribe) |
+| [whisperlivekit](https://github.com/kiro5678/kirobucket/blob/master/bucket/whisperlivekit.json) | 0.2.28 | — | — | Self-hosted real-time speech-to-text server and transcription CLI with CPU inference support. | [Homepage](https://github.com/QuentinFuxa/WhisperLiveKit) |
 
 ## Storage & Disk Tools
 
