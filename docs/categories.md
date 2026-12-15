@@ -104,6 +104,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [duskbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/duskbox.json) | 0.6.0 | 64bit: 1.8 MiB | 2026-12-10 | Lightweight Windows desktop messenger for Facebook Messenger. | [Homepage](https://github.com/Kage-forge/DuskBox) |
 | [litechat](https://github.com/kiro5678/kirobucket/blob/master/bucket/litechat.json) | 0.2.0 | 342.3 KiB | 2026-11-19 | Lightweight Windows WhatsApp Web client with a system tray, notifications, and persistent sessions. | [Homepage](https://github.com/Casellus/LiteChat) |
+| [whatsappgo](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsappgo.json) | 0.1.21 | — | 2026-12-15 | Unofficial native WhatsApp desktop client for Windows, built with Qt 6 and a bundled Go backend. | [Homepage](https://github.com/shukiv/whatsappgo) |
 | [aurelitec-portmarks](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-portmarks.json) | 2.5.0.30 | 15.2 KiB | 2015-11-07 | Creates small portable HTML files for storing and opening individual bookmarks. | [Homepage](https://www.aurelitec.com/portmarks/) |
 | [belarc-advisor](https://github.com/kiro5678/kirobucket/blob/master/bucket/belarc-advisor.json) | 13.1 | 3.1 MiB | 2025-11-12 | Generate a local browser-based report of Windows hardware, installed software, network inventory, and security status. | [Homepage](https://www.belarc.com/products/belarc-advisor) |
 
