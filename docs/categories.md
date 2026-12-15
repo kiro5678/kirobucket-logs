@@ -10,7 +10,7 @@
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 7 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
-| Desktop Organizers & Fences | 19 | [View](#desktop-organizers-fences) |
+| Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
 | Developer & Technical Tools | 64 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
@@ -26,7 +26,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 66 | [View](#images-photos) |
 | Keyboard & Language | 20 | [View](#keyboard-language) |
-| Media & Audio/Video | 63 | [View](#media-audio-video) |
+| Media & Audio/Video | 64 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 51 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1414**
+**Total unique categorized manifests: 1416**
 
 ## Android & Device Tools
 
@@ -194,6 +194,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [DeskPods](https://github.com/kiro5678/kirobucket/blob/master/bucket/DeskPods.json) | 0.10.0-beta | 651.7 KiB | 2026-12-14 | Modern frosted-glass desktop folders for Windows 11. | [Homepage](https://github.com/MatanBoo/DeskPods) |
 | [coodesker](https://github.com/kiro5678/kirobucket/blob/master/bucket/coodesker.json) | 2.2.2.2 | 4.3 MiB | 2026-08-04 | Desktop organization tool for automatically organizing desktop icons and running tasks. | [Homepage](https://www.coodesker.com/) |
 | [coodesker-github](https://github.com/kiro5678/kirobucket/blob/master/bucket/coodesker-github.json) | 1.1.1.1 | 4.2 MiB | 2026-10-14 | Desktop organization tool for automatically organizing desktop icons into resizable boxes. | [Homepage](https://github.com/coodesker/coodesker-desktop) |
 | [cooldesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/cooldesk.json) | 2.0.22 | 11.4 MiB | 2026-11-17 | Desktop organization tool with customizable boxes, dock, workspaces, and application management. | [Homepage](https://cool-desk.com/) |
@@ -603,7 +604,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [ComfyUI](https://github.com/kiro5678/kirobucket/blob/master/bucket/ComfyUI.json) | 0.48.0 | 64bit: 1.4 GiB | 2026-12-09 | Local node-based AI workflow engine for image, video, audio and 3D generation. | [Homepage](https://github.com/Comfy-Org/ComfyUI) |
 | [imagestash](https://github.com/kiro5678/kirobucket/blob/master/bucket/imagestash.json) | 0.4.0 | 64bit: 72.8 MiB | 2026-12-08 | Local collection for organizing reaction images and GIFs with tags and hotkeys. | [Homepage](https://github.com/BrianWeiHaoMa/ImageStash) |
 | [odd-snap](https://github.com/kiro5678/kirobucket/blob/master/bucket/odd-snap.json) | 0.10.2 | 64bit: 82.8 MiB / 32bit: 77.1 MiB / arm64: 78.2 MiB | 2026-12-07 | Portable screenshot and screen-recording utility with annotation, OCR, stickers, and captions. | [Homepage](https://github.com/jasperdevs/odd-snap) |
-| [snowair](https://github.com/kiro5678/kirobucket/blob/master/bucket/snowair.json) | 0.1.32 | 64bit: 4.7 MiB | 2026-12-09 | Lightweight screenshot, annotation, recording and OCR tool with clipboard and image editing. | [Homepage](https://github.com/CM-idea/SnowAir) |
+| [snowair](https://github.com/kiro5678/kirobucket/blob/master/bucket/snowair.json) | 0.1.33 | 64bit: 5.0 MiB | 2026-12-14 | Lightweight screenshot, annotation, recording and OCR tool with clipboard and image editing. | [Homepage](https://github.com/CM-idea/SnowAir) |
 | [aurelitec-thumbico](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-thumbico.json) | 2.0.0 | 11.9 MiB | 2026-09-21 | View Windows-generated thumbnails and icons at selectable sizes, and export them to image formats. | [Homepage](https://www.aurelitec.com/thumbico/) |
 | [basic-stability-api-gui-thiojoe](https://github.com/kiro5678/kirobucket/blob/master/bucket/basic-stability-api-gui-thiojoe.json) | 1.0.0 | 360.4 KiB | 2024-04-20 | GUI client for generating and upscaling images through the Stability AI API. | [Homepage](https://github.com/ThioJoe/BasicStabilityAPI-GUI) |
 | [gmic-animator-thiojoe](https://github.com/kiro5678/kirobucket/blob/master/bucket/gmic-animator-thiojoe.json) | 1.0.0 | 85.7 MiB | 2024-05-21 | Windows GUI for animating G'MIC filter parameters and exporting frame sequences or GIFs. | [Homepage](https://github.com/ThioJoe/Gmic-Animation-Tools) |
@@ -700,6 +701,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [lighter](https://github.com/kiro5678/kirobucket/blob/master/bucket/lighter.json) | 1.0.2 | 64bit: 176.2 MiB / arm64: 134.0 MiB | 2026-12-15 | Compresses, converts, resizes, trims, splits, and combines 136 file types locally. | [Homepage](https://github.com/416rehman/Lighter) |
 | [synkopa](https://github.com/kiro5678/kirobucket/blob/master/bucket/synkopa.json) | 0.9.53 | 64bit: 109.8 MiB | 2026-12-10 | Open-source DAW with pattern-based editing, recording, and VST3 support. | [Homepage](https://github.com/miskibin/synkopa) |
 | [1by1-martin-pesch](https://github.com/kiro5678/kirobucket/blob/master/bucket/1by1-martin-pesch.json) | 2.17 | 355.3 KiB | 2026-08-21 | Lightweight directory-based audio player with gapless playback, resume, audio enhancing, and file management. | [Homepage](https://mpesch3.de/1by1.html) |
 | [allplayer](https://github.com/kiro5678/kirobucket/blob/master/bucket/allplayer.json) | 9.6 | 88.4 MiB | 2026-02-24 | Free multimedia player with built-in codecs and automatic subtitles. | [Homepage](https://allplayer.com/) |
