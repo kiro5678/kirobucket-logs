@@ -327,8 +327,8 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 
 - **Source:** [runcat-dev/RunCat365](https://github.com/runcat-dev/RunCat365)
 - **Current distribution:** the upstream README directs Windows users to Microsoft Store. Current release v3.6.0 (published 2026-12-14) has no downloadable assets.
-- **Legacy bucket entry:** [ScoopInstaller/Extras `runcat.json`](https://github.com/ScoopInstaller/Extras/blob/master/bucket/runcat.json) tracks the former repository's v2.0 ZIP from 2022 and notes that newer versions are Store-only. It is not a current v3.x package and was not copied into kirobucket.
-- **Decision:** no new manifest until the publisher offers a current version-pinned Windows installer or archive outside Microsoft Store.
+- **Legacy bucket entry:** [ScoopInstaller/Extras `runcat.json`](https://github.com/ScoopInstaller/Extras/blob/master/bucket/runcat.json) tracks the v2.0 ZIP from 2022. It has been imported into kirobucket as [`runcat`](https://github.com/kiro5678/kirobucket/blob/master/bucket/runcat.json), the last downloadable GitHub build.
+- **Decision:** the manifest intentionally stays pinned to v2.0. Current v3.6.0 is distributed through Microsoft Store and has no standalone release asset, so it cannot be represented as an updatable GitHub package.
 
 ### Andesine — vriteio
 
