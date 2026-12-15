@@ -174,6 +174,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [Dockly](https://github.com/kiro5678/kirobucket/blob/master/bucket/Dockly.json) | 1.0.0-beta | 1.1 MiB | 2026-12-14 | Native Windows edge dock and folder-synced launcher with custom HLSL effects and five themes. | [Homepage](https://github.com/abdalla-1000/Dockly) |
 | [aero-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/aero-dock.json) | 1.4.1 | 3.8 MiB | 2026-12-04 | A lightweight Windows dock with a portable mode. | [Homepage](https://github.com/TheAgencyMGE/aero-dock) |
 | [autumndeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/autumndeck.json) | 2.1.9 | 64bit: 5.3 MiB | 2026-12-05 | Native Windows taskbar styler, docks, desktop widgets and live wallpapers. | [Homepage](https://github.com/Shreyas123g/AutumnDeck) |
 | [cedro-modern-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/cedro-modern-dock.json) | 1.3.0 | 46.9 MiB | 2026-11-19 | Modern application dock for Windows. | [Homepage](https://github.com/Cedro-Software/cedro-modern-dock) |
@@ -225,6 +226,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [hui](https://github.com/kiro5678/kirobucket/blob/master/bucket/hui.json) | 0.7.0 | 6.6 MiB | 2026-12-15 | Cross-platform SSH desktop client with multi-host tabs, remote file editing, and tunnels. | [Homepage](https://github.com/p-arndt/hui) |
 | [geetree](https://github.com/kiro5678/kirobucket/blob/master/bucket/geetree.json) | 0.9.2 | 64bit: 26.2 MiB | 2026-12-07 | GPU-rendered Git client optimized for very large repositories. | [Homepage](https://github.com/cmzy/geetree) |
 | [aio-proxy-cli](https://github.com/kiro5678/kirobucket/blob/master/bucket/aio-proxy-cli.json) | 0.42.5 | 64bit: 45.6 MiB | 2026-10-12 | Standalone CLI for a local AI gateway with protocol conversion, provider routing, and a web dashboard. | [Homepage](https://aioproxy.dev) |
 | [andesine](https://github.com/kiro5678/kirobucket/blob/master/bucket/andesine.json) | 0.21.0 | — | — | CLI and MCP tools for Andesine content workspaces. | [Homepage](https://github.com/vriteio/andesine) |
@@ -503,6 +505,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [tidedrop](https://github.com/kiro5678/kirobucket/blob/master/bucket/tidedrop.json) | 1.1.0 | 8.6 MiB | 2026-12-14 | Windows 11 Quick Share companion for local file transfer between Android and Windows. | [Homepage](https://github.com/DRlFTER/tidedrop) |
 | [airdrop-bridge](https://github.com/kiro5678/kirobucket/blob/master/bucket/airdrop-bridge.json) | 1.0.0 | 5.3 MiB | 2026-11-22 | Local-network file and clipboard transfer from iPhone and iPad to Windows or Linux without a third-party iOS app. | [Homepage](https://github.com/jorjanion/AirDrop-Bridge) |
 | [warpinator](https://github.com/kiro5678/kirobucket/blob/master/bucket/warpinator.json) | 1.1 | 12.9 MiB | 2025-12-29 | Unofficial Windows implementation of Linux Mint's Warpinator for transferring files between Linux, Windows and Android devices. | [Homepage](https://github.com/slowscript/warpinator-windows) |
 | [crossbeam](https://github.com/kiro5678/kirobucket/blob/master/bucket/crossbeam.json) | 1.0.0 | 85.4 MiB | 2026-12-11 | Local Wi-Fi file, photo, and text transfer between Windows PCs and phones. | [Homepage](https://github.com/neel0012-r/CrossBeam) |
@@ -708,6 +711,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [XtraPlus-Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/XtraPlus-Desktop.json) | 0.2.11 | 120.8 MiB | 2026-12-15 | Windows Twitch desktop client with multi-stream playback, VOD enhancements, and a native Rust backend. | [Homepage](https://github.com/razeNFR/XtraPlus-Desktop) |
 | [soranix](https://github.com/kiro5678/kirobucket/blob/master/bucket/soranix.json) | 1.0.348 | — | 2026-12-15 | Classic-style desktop music player for streaming services, internet radio, network libraries, and local music. | [Homepage](https://github.com/mixooo/Soranix) |
 | [lighter](https://github.com/kiro5678/kirobucket/blob/master/bucket/lighter.json) | 1.0.2 | 64bit: 176.2 MiB / arm64: 134.0 MiB | 2026-12-15 | Compresses, converts, resizes, trims, splits, and combines 136 file types locally. | [Homepage](https://github.com/416rehman/Lighter) |
 | [synkopa](https://github.com/kiro5678/kirobucket/blob/master/bucket/synkopa.json) | 0.9.53 | 64bit: 109.8 MiB | 2026-12-10 | Open-source DAW with pattern-based editing, recording, and VST3 support. | [Homepage](https://github.com/miskibin/synkopa) |
@@ -859,7 +863,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
 | [pixelperch](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixelperch.json) | 1.2.8 | 1.8 MiB | 2026-12-12 | Windows 11 Dynamic Island and glass dock with music, calendar, clipboard, file shelf, and widgets. | [Homepage](https://github.com/Rover1218/PixelPerch) |
-| [wizzly](https://github.com/kiro5678/kirobucket/blob/master/bucket/wizzly.json) | 0.1.7 | 64bit: 7.2 MiB | 2026-12-10 | Windows dock, Dynamic Island notch, and Spotlight-style launcher. | [Homepage](https://github.com/loganmaxx/wizzly) |
+| [wizzly](https://github.com/kiro5678/kirobucket/blob/master/bucket/wizzly.json) | 0.1.8 | 64bit: 7.4 MiB | 2026-12-13 | Windows dock, Dynamic Island notch, and Spotlight-style launcher. | [Homepage](https://github.com/loganmaxx/wizzly) |
 | [astraeus](https://github.com/kiro5678/kirobucket/blob/master/bucket/astraeus.json) | 2.9.2 | 5.4 MiB | 2026-11-29 | Native Windows edge dashboard with music controls, synced lyrics, system stats, and quick controls. | [Homepage](https://github.com/Icetist/Astraeus) |
 | [bloom](https://github.com/kiro5678/kirobucket/blob/master/bucket/bloom.json) | 3.10.2 | 64bit: 14.1 MiB | 2026-11-11 | Windows notch and dock with media controls, quick settings, system status, and desktop productivity features. | [Homepage](https://github.com/SehajveerSingh2005/bloom) |
 | [brimdeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/brimdeck.json) | 1.4.0 | 151.3 MiB | 2026-12-06 | Windows 11 Dynamic Island for AI coding tool quotas, agent sessions, music controls, and system monitoring. | [Homepage](https://github.com/MoFeng2223/BrimDeck) |
