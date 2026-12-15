@@ -8,7 +8,7 @@
 | Browsers & Communication | 18 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 7 | [View](#cross-device-integration) |
+| Cross-Device Integration | 8 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
@@ -26,7 +26,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 66 | [View](#images-photos) |
 | Keyboard & Language | 20 | [View](#keyboard-language) |
-| Media & Audio/Video | 64 | [View](#media-audio-video) |
+| Media & Audio/Video | 65 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 51 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -38,12 +38,12 @@
 | Productivity & Launchers | 36 | [View](#productivity-launchers) |
 | Security | 47 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
-| Storage & Disk Tools | 35 | [View](#storage-disk-tools) |
+| Storage & Disk Tools | 36 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
 | System Monitoring & Hardware | 83 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
-| Text Utilities | 13 | [View](#text-utilities) |
+| Text Utilities | 14 | [View](#text-utilities) |
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1416**
+**Total unique categorized manifests: 1420**
 
 ## Android & Device Tools
 
@@ -157,6 +157,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [tailremote](https://github.com/kiro5678/kirobucket/blob/master/bucket/tailremote.json) | 2.1.0 | — | 2026-12-15 | Native low-latency Windows remote-desktop host accessible from browsers over Tailscale, LAN, or WireGuard. | [Homepage](https://github.com/LewisOrton/tailremote) |
 | [adb-device-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/adb-device-manager.json) | 1.8 | 64bit: 165.6 MiB | 2026-07-12 | Desktop Android device manager with ADB, screen mirroring, file transfer, notifications, and media controls. | [Homepage](https://github.com/Shrey113/Adb-Device-Manager-2) |
 | [deskdrop](https://github.com/kiro5678/kirobucket/blob/master/bucket/deskdrop.json) | 1.3.3 | 287.8 MiB | 2026-09-05 | Legacy Deskdrop 1.x build for local-first clipboard sharing, file transfers, remote folder browsing, and continuity camera. | [Homepage](https://github.com/ChinmayyK/Link-All) |
 | [healthfolio](https://github.com/kiro5678/kirobucket/blob/master/bucket/healthfolio.json) | 0.0.18 | 64bit: 12.2 MiB / arm64: 11.1 MiB | 2026-11-13 | Receives Apple Health data from the Healthfolio iPhone app and stores it in local SQLite without cloud or account. | [Homepage](https://healthfolio.herosizy.dev) |
@@ -285,7 +286,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [zinc-zerebos](https://github.com/kiro5678/kirobucket/blob/master/bucket/zinc-zerebos.json) | 0.1.0 | 52.6 MiB | 2026-12-08 | Native Windows terminal with workspaces, split panes, tabs, shell integration and command notifications. | [Homepage](https://github.com/zerebos/zinc) |
 | [browserbench-lab](https://github.com/kiro5678/kirobucket/blob/master/bucket/browserbench-lab.json) | 1.0.2 | 10.8 MiB | 2026-12-11 | Windows browser benchmarking utility with multi-tab stress tests and performance charts. | [Homepage](https://github.com/ecfc2015/BrowserBench-Lab) |
 | [rustgrid](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustgrid.json) | 0.1.24 | 64bit: 9.9 MiB / arm64: 8.3 MiB | 2026-12-13 | Native SQL, Redis and MongoDB database management tool built in Rust. | [Homepage](https://github.com/yisier/rustgrid) |
-| [shob](https://github.com/kiro5678/kirobucket/blob/master/bucket/shob.json) | 0.0.10 | 64bit: 46.1 MiB / arm64: 42.9 MiB | 2026-12-13 | GPU-accelerated native workspace for coding agents and terminals. | [Homepage](https://github.com/olovalabs/shob) |
+| [shob](https://github.com/kiro5678/kirobucket/blob/master/bucket/shob.json) | 0.0.12 | — | 2026-12-15 | GPU-accelerated native workspace for coding agents and terminals. | [Homepage](https://github.com/olovalabs/shob) |
 | [intelligent-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/intelligent-terminal.json) | 0.3.3301.0 | 64bit: 79.0 MiB | 2026-12-01 | Windows Terminal fork with native AI agent integration. | [Homepage](https://github.com/microsoft/intelligent-terminal) |
 
 ## Disk Monitor
@@ -701,6 +702,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [soranix](https://github.com/kiro5678/kirobucket/blob/master/bucket/soranix.json) | 1.0.348 | — | 2026-12-15 | Classic-style desktop music player for streaming services, internet radio, network libraries, and local music. | [Homepage](https://github.com/mixooo/Soranix) |
 | [lighter](https://github.com/kiro5678/kirobucket/blob/master/bucket/lighter.json) | 1.0.2 | 64bit: 176.2 MiB / arm64: 134.0 MiB | 2026-12-15 | Compresses, converts, resizes, trims, splits, and combines 136 file types locally. | [Homepage](https://github.com/416rehman/Lighter) |
 | [synkopa](https://github.com/kiro5678/kirobucket/blob/master/bucket/synkopa.json) | 0.9.53 | 64bit: 109.8 MiB | 2026-12-10 | Open-source DAW with pattern-based editing, recording, and VST3 support. | [Homepage](https://github.com/miskibin/synkopa) |
 | [1by1-martin-pesch](https://github.com/kiro5678/kirobucket/blob/master/bucket/1by1-martin-pesch.json) | 2.17 | 355.3 KiB | 2026-08-21 | Lightweight directory-based audio player with gapless playback, resume, audio enhancing, and file management. | [Homepage](https://mpesch3.de/1by1.html) |
@@ -1279,6 +1281,7 @@ Software that requires a paid license or subscription for its intended use.
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [roomy](https://github.com/kiro5678/kirobucket/blob/master/bucket/roomy.json) | 0.1.8 | — | 2026-12-15 | Windows disk-space analyzer and cleaner for temporary files, caches, large downloads, and unused data. | [Homepage](https://github.com/krezio/roomy) |
 | [installerclean](https://github.com/kiro5678/kirobucket/blob/master/bucket/installerclean.json) | 3.8.0 | 64bit: 5.7 MiB | 2026-11-23 | Safely removes orphaned Windows Installer files to reclaim disk space. | [Homepage](https://github.com/no-faff/InstallerClean) |
 | [Auslogics-disk-defrag](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-disk-defrag.json) | 12.3.0.1 | 25.6 MiB | 2026-08-03 | Auslogics Disk Defrag hard-drive defragmenter | [Homepage](https://www.auslogics.com/en/software/disk-defrag/) |
 | [Auslogics-disk-defrag-ultimate](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-disk-defrag-ultimate.json) | 4.13.0.3 | 15.8 MiB | 2025-11-27 | Disk defragmentation and optimization utility | [Homepage](https://www.auslogics.com/en/software/disk-defrag-ultimate/) |
@@ -1438,6 +1441,7 @@ Software that requires a paid license or subscription for its intended use.
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [iris-imaxisxd](https://github.com/kiro5678/kirobucket/blob/master/bucket/iris-imaxisxd.json) | 0.9.14 | — | 2026-12-15 | Offline local-AI grammar checker and tone rewriter that works inside Windows applications. | [Homepage](https://github.com/imaxisXD/iris) |
 | [softwareok-colorconsole](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-colorconsole.json) | 7.44 | 64bit: 407.5 KiB | 2026-03-21 | Portable enhanced Windows console. | [Homepage](https://www.softwareok.com/?Download=ColorConsole) |
 | [softwareok-get-window-text](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-get-window-text.json) | 5.31 | 64bit: 109.2 KiB | 2026-04-26 | Read text from Windows controls and windows. | [Homepage](https://www.softwareok.com/?Download=GetWindowText) |
 | [notepad3](https://github.com/kiro5678/kirobucket/blob/master/bucket/notepad3.json) | 7.26.602.1 | 64bit: 6.6 MiB / 32bit: 6.2 MiB | 2026-06-02 | Portable Scintilla-based text editor with syntax highlighting. | [Homepage](https://rizonesoft.com/downloads/notepad3/) |
