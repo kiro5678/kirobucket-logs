@@ -948,3 +948,67 @@ The Windows candidate-inspection run [49056902494](https://github.com/kiro5678/k
 - [nvdriver-windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/nvdriver-windows.json) — **Nonportable (staging-only ZIP):** Scoop extracts the release package but does not install the kernel-mode driver. Manual installation requires elevated DriverStore registration and Test Signing with Secure Boot disabled. The upstream uninstall script does not remove its test certificate from the machine trust stores; only RTX 5090 has live Windows verification.
 
 The existing [PixelPerch](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixelperch.json), [rustyfiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustyfiles.json), [orbit-file-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/orbit-file-manager.json), [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json), and [FolderPainter](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderpainter-sizwinz.json) manifests were already present, so no duplicates were created. Horizon One, Orion Emu and g502-hub do not publish Windows applications; current Ardia desktop releases are macOS-only while its Windows port is paused. These decisions are recorded in `docs/unavailable-manifest-candidates.md`.
+
+## Requested Windows application batch — December 15, 2026
+
+### New portable Scoop manifests
+
+#### Lighter 1.0.2 — official portable ZIP
+
+- The manifest uses the publisher's own Scoop manifest as its implementation reference and pins the official x64 and ARM64 portable ZIP assets. Both SHA-256 values are taken from the published release checksums.
+- The x64 package exposes `lighter.exe` as the command and `lighter-app.exe` as the Start Menu application. The ARM64 archive is also included. Scoop extracts the archive; no vendor setup is executed.
+- Lighter is a local file compressor and converter. Its supported workflows include images, video, audio, PDFs, Office documents, archives, and other file types. The original input files are retained by the application unless the user chooses otherwise.
+- The manifest validation and Windows extraction checks passed in [Requested portable app manifest tests](https://github.com/kiro5678/kirobucket/actions/runs/49539352275), [Test requested portable Scoop manifests](https://github.com/kiro5678/kirobucket/actions/runs/49539352323), and [Six Apps Scoop Validation](https://github.com/kiro5678/kirobucket/actions/runs/49539352287). These package checks do not claim exhaustive interactive testing of all conversion formats.
+
+#### Soranix 1.0.348 — MSI payload extraction
+
+- The manifest uses the official `Soranix-1.0.348.msi` and its published SHA-256. Scoop extracts the MSI payload into its managed application directory using the actual `Programs\\Soranix` payload subdirectory; the vendor MSI is not run.
+- The manifest creates the upstream `portable.txt` marker, persists the application's `data` directory, and creates a Start Menu shortcut for `Soranix.exe`. Checkver follows GitHub releases and autoupdate reads the release asset digest from the GitHub API.
+- The custom Windows test verified extraction, the executable path, the shortcut, the persisted directory, and uninstall behavior in [run 49539352275](https://github.com/kiro5678/kirobucket/actions/runs/49539352275). Streaming-service sign-in, playback, downloads, and other interactive features were not tested.
+
+#### Iris 0.9.14 — Inno Setup payload extraction
+
+- The manifest pins the official x64 and ARM64 Inno Setup assets and their release SHA-256 digests. Scoop's `innosetup: true` extracts the application payload without launching the vendor installer or executing its setup tasks.
+- The shortcut targets `iris.exe`. The Windows build is beta; AI models are downloaded separately to `%LOCALAPPDATA%\\Iris\\models` and are not part of the Scoop archive.
+- The manifest passed the requested format, archive, hash, and Windows extraction checks in [run 49539352275](https://github.com/kiro5678/kirobucket/actions/runs/49539352275), [run 49539352323](https://github.com/kiro5678/kirobucket/actions/runs/49539352323), and [run 49539352401](https://github.com/kiro5678/kirobucket/actions/runs/49539352401). The AI model download and text-editing runtime were not exercised.
+
+#### TailRemote 2.1.0 — official portable ZIP
+
+- The manifest uses the official Windows x64 ZIP and its published SHA-256. The actual archive root is `TailRemote`, which is the manifest's `extract_dir`; the shortcut points to `TailRemote.exe`.
+- The archive and shortcut paths passed the requested Windows validation in [run 49539352275](https://github.com/kiro5678/kirobucket/actions/runs/49539352275), [run 49539352323](https://github.com/kiro5678/kirobucket/actions/runs/49539352323), and [run 49539352401](https://github.com/kiro5678/kirobucket/actions/runs/49539352401). Remote sessions, browser clients, Tailscale connectivity, and optional virtual-display integration were not runtime-tested.
+
+### Existing manifest updates
+
+#### Shob 0.0.12
+
+- Updated the existing manifest from 0.0.10 to 0.0.12. The updated manifest includes separate official Windows x64 and ARM64 ZIP assets, architecture-specific extraction directories, and release SHA-256 values obtained from GitHub release metadata.
+- The existing manifest was updated rather than duplicated. Scoop validation and archive checks passed in [run 49539352287](https://github.com/kiro5678/kirobucket/actions/runs/49539352287), [run 49539352323](https://github.com/kiro5678/kirobucket/actions/runs/49539352323), and [run 49539352401](https://github.com/kiro5678/kirobucket/actions/runs/49539352401). Coding-agent integrations and interactive terminal workflows were not exercised.
+
+#### Roomy 0.1.8
+
+- Replaced the existing setup-based package with the publisher's `Roomy-portable.exe` release asset and its published SHA-256. The manifest uses the portable executable directly instead of running the per-user installer.
+- Roomy's .NET single-file bundle extraction is redirected to `$persist_dir\\.net` through `DOTNET_BUNDLE_EXTRACT_BASE_DIR`, preventing those runtime files from being extracted under the normal temporary bundle directory.
+- The dedicated Windows workflow passed the Scoop install, app launch/demo, uninstall, and persistence checks in [Roomy Scoop portable test run 49539352229](https://github.com/kiro5678/kirobucket/actions/runs/49539352229). This does not assert that every cleanup target or optional background reminder was exhaustively exercised.
+
+### Existing manifests retained and candidates not updated
+
+- [RustGrid](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustgrid.json) remains at 0.1.24 because it already matches the current upstream release. No duplicate manifest was added.
+- [Bloatynosy](https://github.com/kiro5678/kirobucket/blob/master/bucket/bloatynosy.json) remains unchanged because its existing manifest already matches the current upstream release.
+- [Orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/orbit.json) was not advanced to upstream 1.0.1: the published Windows Setup writes to `%LOCALAPPDATA%\\Programs\\Orbit RS`, creates per-user uninstall and Start Menu integration, and may install WebView2 outside Scoop. A Scoop-contained or portable update path was not verified.
+- Sonor has a native Windows 11 application but currently points users to Microsoft Store rather than publishing a standalone version-pinned Windows release asset with a verifiable digest. Maglev and KaiHatch publish Android APKs only. These decisions are recorded in [unavailable-manifest-candidates.md](unavailable-manifest-candidates.md).
+
+### Validation results
+
+All nine workflows associated with commit `4852f1d64886cad13e2ba0d67e5a019cf2f545ad` completed successfully:
+
+- [Requested portable app manifest tests](https://github.com/kiro5678/kirobucket/actions/runs/49539352275)
+- [Test requested portable Scoop manifests](https://github.com/kiro5678/kirobucket/actions/runs/49539352323)
+- [Six Apps Scoop Validation](https://github.com/kiro5678/kirobucket/actions/runs/49539352287)
+- [Roomy Scoop portable test](https://github.com/kiro5678/kirobucket/actions/runs/49539352229)
+- [Validate manifest archives](https://github.com/kiro5678/kirobucket/actions/runs/49539352401)
+- [Scoop Autoupdate Validation](https://github.com/kiro5678/kirobucket/actions/runs/49539352437)
+- [Validate GitHub Actions Workflows](https://github.com/kiro5678/kirobucket/actions/runs/49539352246)
+- [Lint Pull Request](https://github.com/kiro5678/kirobucket/actions/runs/49539352219)
+- [Pull Requests workflow](https://github.com/kiro5678/kirobucket/actions/runs/49539352307)
+
+The extraction and metadata workflows validate pinned downloads, Scoop manifest format, archive paths, shortcuts, and the tested persistence/uninstall paths. They do not represent an exhaustive manual GUI test of every application.
