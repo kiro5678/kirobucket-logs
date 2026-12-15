@@ -168,6 +168,7 @@
 | [nectarlink](https://github.com/kiro5678/kirobucket/blob/master/bucket/nectarlink.json) | 0.1.4 | — | 2026-10-17 | Local-first Android and Windows companion for notifications, calls, messages, clipboard, file transfer, screen mirroring, and phone apps. | [Homepage](https://github.com/thtbee/nectarlink) |
 
 | [bytedrop](https://github.com/kiro5678/kirobucket/blob/master/bucket/bytedrop.json) | 1.0.0 | 64bit: 27.7 MiB | 2026-11-14 | Browser-based file and clipboard transfer between a PC and phones or other devices over LAN, Mobile Hotspot, or a Cloudflare tunnel. | [Homepage](https://github.com/HusseinWalid48/ByteDrop) |
+| [airbridge](https://github.com/kiro5678/kirobucket/blob/master/bucket/airbridge.json) | 3.6.0 | 64bit: 174.3 MiB / arm64: 187.8 MiB | 2026-12-14 | Cross-device clipboard, file transfer, shared input, calls, notifications, and screen mirroring over a local network. | [Homepage](https://github.com/ShazanZaidii/AirBridge) |
 
 ## Desktop Docks
 
@@ -1175,6 +1176,7 @@ Software that requires a paid license or subscription for its intended use.
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | [orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/orbit.json) | 0.0.18 | 116 MiB | 2026-11-03 | AI text assistant with cursor-based actions and follow-up chat. | [Homepage](https://orbit-sandy-two-36.vercel.app) |
+| [mint](https://github.com/kiro5678/kirobucket/blob/master/bucket/mint.json) | 2.1 | 1.4 MiB | 2026-12-14 | Minimal Windows taskbar launcher with app groups, nested menus, search, favorites, and recent apps. | [Homepage](https://github.com/hellzerg/mint) |
 | --- | --- | --- | --- | --- | --- |
 | [appgroup](https://github.com/kiro5678/kirobucket/blob/master/bucket/appgroup.json) | 1.6.0 | 64bit: 31.1 MiB | 2026-10-26 | Organize, customize, and launch app groups from the Windows taskbar. | [Homepage](https://github.com/iandiv/AppGroup) |
 | [aurelitec-cinemadrape](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-cinemadrape.json) | 2.2.0 | 53.7 KiB | 2017-09-08 | Portable screen-dimming overlay that blacks out areas outside the active work region to reduce visual distractions. | [Homepage](https://www.aurelitec.com/cinemadrape/) |

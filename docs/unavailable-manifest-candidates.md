@@ -312,3 +312,27 @@ The Windows inspection workflow verified official release SHA-256 values and ext
 - **Platform:** Android archive manager built with Kotlin and Jetpack Compose; the application requires Android 7.0 or later and is distributed as an APK.
 - **Windows package status:** no Windows desktop target or Windows release asset is published.
 - **Decision:** Android-only; do not package the APK as a Windows Scoop application.
+
+
+## Requested GitHub projects reviewed (checked 2026-12-15)
+
+### OpenDive — sourabhsinha396
+
+- **Source:** [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive)
+- **Windows package:** the README documents an MSI, but the release workflow explicitly uploads Windows MSI and macOS DMG files to a private S3-compatible bucket. They are not published as GitHub release assets or public workflow artifacts.
+- **Version evidence:** the source workspace currently declares 0.1.2; the public GitHub Releases endpoint has no latest downloadable release.
+- **Decision:** do not create a Scoop manifest from a private installer endpoint or source version alone. Revisit when the publisher provides a public, stable Windows package URL and a verifiable SHA-256.
+
+### RunCat 365 — runcat-dev
+
+- **Source:** [runcat-dev/RunCat365](https://github.com/runcat-dev/RunCat365)
+- **Current distribution:** the upstream README directs Windows users to Microsoft Store. Current release v3.6.0 (published 2026-12-14) has no downloadable assets.
+- **Legacy bucket entry:** [ScoopInstaller/Extras `runcat.json`](https://github.com/ScoopInstaller/Extras/blob/master/bucket/runcat.json) tracks the former repository's v2.0 ZIP from 2022 and notes that newer versions are Store-only. It is not a current v3.x package and was not copied into kirobucket.
+- **Decision:** no new manifest until the publisher offers a current version-pinned Windows installer or archive outside Microsoft Store.
+
+### Andesine — vriteio
+
+- **Source:** [vriteio/andesine](https://github.com/vriteio/andesine)
+- **Current product:** a content workspace with browser-based collaboration/publishing, a self-hosted Docker Compose deployment, and separate CLI, MCP server, SDK and converter packages.
+- **Windows package status:** the latest GitHub release v0.11.0 has no downloadable assets, and the repository does not publish a standalone Windows desktop application.
+- **Decision:** do not represent the Docker deployment or CLI packages as a Windows desktop manifest. Revisit if upstream publishes a supported Windows executable or installer with a versioned download and checksum.

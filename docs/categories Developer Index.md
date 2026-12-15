@@ -983,3 +983,16 @@ Neuber also lists Typograf, Visual TimeAnalyzer, and Learn to Type/TypingCenter.
 ## Checksum and update limitations
 
 Thumbico's SHA-256 comes from the digest published with its official GitHub release. Other added downloads do not publish checksums on their official pages, so their manifests state that SHA-256 is not pinned. The Funk.eu manifests also need manual URL maintenance if the publisher changes a Download Monitor file ID.
+
+
+## Requested individual projects reviewed (checked 2026-12-15)
+
+| Publisher / Project | Manifest or status | Notes |
+| --- | --- | --- |
+| [hellzerg / Mint](https://github.com/hellzerg/mint) | [`mint`](https://github.com/kiro5678/kirobucket/blob/master/bucket/mint.json) | Windows taskbar launcher; direct EXE package, classified Nonportable because settings and optional startup registration are outside the Scoop app directory. |
+| [ShazanZaidii / AirBridge](https://github.com/ShazanZaidii/AirBridge) | [`airbridge`](https://github.com/kiro5678/kirobucket/blob/master/bucket/airbridge.json) | Cross-device Windows companion; upstream EXE self-installs under LocalAppData, so the manifest is Nonportable and cleans up its per-user integrations. |
+| [shukiv / WhatsAppGo](https://github.com/shukiv/whatsappgo) | [Existing `whatsappgo`](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsappgo.json) | Already present in the bucket at v0.1.21; no duplicate created. |
+| [DayuanJiang / PecoFence](https://github.com/DayuanJiang/PecoFence) | [Existing `pecofence`](https://github.com/kiro5678/kirobucket/blob/master/bucket/pecofence.json) | Already present in the bucket at v0.5.6; no duplicate created. |
+| [runcat-dev / RunCat 365](https://github.com/runcat-dev/RunCat365) | No current manifest added | Current distribution is Microsoft Store; the old Extras `runcat` manifest tracks the legacy v2.0 ZIP and was not copied as a current release. |
+| [sourabhsinha396 / OpenDive](https://github.com/sourabhsinha396/opendive) | No manifest added | The Windows MSI is published to a private installer bucket rather than a public, version-pinned release asset. |
+| [vriteio / Andesine](https://github.com/vriteio/andesine) | No manifest added | The repository publishes a self-hosted content workspace and CLI/tooling, not a standalone Windows desktop package. |
