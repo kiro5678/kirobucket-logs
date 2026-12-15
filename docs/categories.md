@@ -218,7 +218,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [iconic-windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconic-windows.json) | 1.0.0 | 64bit: 56.9 MiB | 2026-11-25 | Windows desktop icon manager with a frosted-glass panel for grouping apps, files, and folders. | [Homepage](https://github.com/brette912/iconic_windows) |
 | [maktaby](https://github.com/kiro5678/kirobucket/blob/master/bucket/maktaby.json) | 1.0.39 | — | — | Desktop organizer with file boxes, live wallpapers, and widgets for Windows. | [Homepage](https://github.com/ezhassen/Maktaby) |
 | [nofences](https://github.com/kiro5678/kirobucket/blob/master/bucket/nofences.json) | 1.8 | 55.0 KiB | 2022-05-17 | Open-source alternative to Fences for organizing the Windows desktop. | [Homepage](https://github.com/Twometer/NoFences) |
-| [pecofence](https://github.com/kiro5678/kirobucket/blob/master/bucket/pecofence.json) | 0.4.0 | 4.7 MiB | 2026-11-13 | Open-source desktop organizer with glass fences, live folders, tabs, and Peek search. | [Homepage](https://github.com/DayuanJiang/PecoFence) |
+| [pecofence](https://github.com/kiro5678/kirobucket/blob/master/bucket/pecofence.json) | 0.5.6 | 7.6 MiB | 2026-12-09 | Open-source desktop organizer with glass fences, live folders, tabs, Peek search, and automatic sorting rules. | [Homepage](https://github.com/DayuanJiang/PecoFence) |
 | [pickets](https://github.com/kiro5678/kirobucket/blob/master/bucket/pickets.json) | 1.0.2 | 72.0 MiB | 2026-10-03 | Lightweight desktop organizer for grouping Windows files, folders, and shortcuts into movable pickets. | [Homepage](https://github.com/Creeptones/Pickets) |
 
 ## Developer & Technical Tools
