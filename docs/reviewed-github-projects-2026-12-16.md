@@ -29,4 +29,6 @@ This note records submitted repositories that are not standalone Windows desktop
 
 ## Windows projects deferred
 
-Some submitted projects do target Windows but were not added in this batch. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were also left out rather than silently classified as portable; they require a separate installer-extraction or Nonportable review.
+FolderTintCM was subsequently added as `foldertintcm` in the Windows Scoop bucket as a Nonportable per-user MSI. Its WiX package installs Explorer context-menu registry entries under HKCU, so the Scoop manifest retains and invokes the MSI for installation and uninstallation instead of treating it as portable extraction.
+
+Other submitted Windows projects remain deferred. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were left out rather than silently classified as portable; they require a separate installer-extraction or Nonportable review.
