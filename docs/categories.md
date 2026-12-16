@@ -8,7 +8,7 @@
 | Browsers & Communication | 18 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 9 | [View](#cross-device-integration) |
+| Cross-Device Integration | 10 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
@@ -18,7 +18,7 @@
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
 | File Management | 79 | [View](#file-management) |
-| File Managers & Explorers | 17 | [View](#file-managers-explorers) |
+| File Managers & Explorers | 18 | [View](#file-managers-explorers) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
 | Forensics & Diagnostics | 38 | [View](#forensics-diagnostics) |
 | Game-Specific Tools | 6 | [View](#game-specific-tools) |
@@ -47,11 +47,11 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 103 | [View](#windows-customization) |
+| Windows Customization | 110 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1425**
+**Total unique categorized manifests: 1434**
 
 ## Android & Device Tools
 
@@ -169,6 +169,7 @@
 
 | [bytedrop](https://github.com/kiro5678/kirobucket/blob/master/bucket/bytedrop.json) | 1.0.0 | 64bit: 27.7 MiB | 2026-11-14 | Browser-based file and clipboard transfer between a PC and phones or other devices over LAN, Mobile Hotspot, or a Cloudflare tunnel. | [Homepage](https://github.com/HusseinWalid48/ByteDrop) |
 | [airbridge](https://github.com/kiro5678/kirobucket/blob/master/bucket/airbridge.json) | 3.6.0 | 64bit: 174.3 MiB / arm64: 187.8 MiB | 2026-12-14 | Cross-device clipboard, file transfer, shared input, calls, notifications, and screen mirroring over a local network. | [Homepage](https://github.com/ShazanZaidii/AirBridge) |
+| [sidelight](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidelight.json) | 1.0.2 | 64bit: 18.1 MiB | 2026-12-16 | Windows app for sideloading and renewing apps on iPhone, iPad, and Apple TV. | [Homepage](https://github.com/second-light/Sidelight) |
 
 ## Desktop Docks
 
@@ -501,6 +502,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 | [xyplorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/xyplorer.json) | 28.40.0600 | — | — | Portable file manager for Windows with tabbed browsing, powerful search, preview, and customization. | [Homepage](https://www.xyplorer.com/) |
 | [zexor](https://github.com/kiro5678/kirobucket/blob/master/bucket/zexor.json) | 1.16.0 | 63.9 MiB | 2026-10-04 | Visual Windows file manager with instant previews and the proprietary .zex container format. | [Homepage](https://github.com/metalbug/Zexor) |
 | [velofiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/velofiles.json) | 0.4.2 | 35.7 MiB | 2026-12-12 | Native Windows file explorer with tabs, dual panes, File Shelf, Git overlays, and search. | [Homepage](https://github.com/shixiaozhong/VeloFiles) |
+| [rclone-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json) | 5.5.1 | 64bit: 44.0 MiB | 2026-12-16 | Portable GUI for browsing, transferring, and syncing cloud storage through rclone. | [Homepage](https://jackpison.github.io/RcloneExplorer/) |
 ## Local File Sharing
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1621,6 +1623,13 @@ Software that requires a paid license or subscription for its intended use.
 | [wacos](https://github.com/kiro5678/kirobucket/blob/master/bucket/wacos.json) | 2026-11-26 | 64bit: 178.6 MiB | 2026-11-26 | Native macOS-style desktop shell and built-in apps for Windows 11. | [Homepage](https://github.com/renzyxx/WacOS) |
 | [ntlite](https://github.com/kiro5678/kirobucket/blob/master/bucket/ntlite.json) | 2026.11.13137 | — | 2026-11-21 | Windows image and live-install customization tool for integrating updates, drivers, presets and component changes. | [Homepage](https://www.ntlite.com/) |
 | [estudio-de-widgets](https://github.com/kiro5678/kirobucket/blob/master/bucket/estudio-de-widgets.json) | 0.1.0 | 20.7 MiB | 2026-12-07 | Visual editor for building and modifying Rainmeter desktop skins and widgets. | [Homepage](https://github.com/yisus1002/estudio-widgets) |
+| [folderheat](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderheat.json) | 1.0.0 | 64bit: 0.2 MiB | 2026-10-09 | Folder icons shift color based on how frequently they are opened. | [Homepage](https://github.com/iAlturki/FolderHeat) |
+| [folderhighlight](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhighlight.json) | 1.0 | 64bit: 0.4 MiB | 2026-10-13 | Portable utility to color and annotate Windows folders from Explorer's context menu. | [Homepage](https://github.com/L-at-nnes/FolderHighlight) |
+| [folder-colorizer](https://github.com/kiro5678/kirobucket/blob/master/bucket/folder-colorizer.json) | 2.0.0 | 64bit: 0.1 MiB | 2026-12-03 | Portable Windows utility for coloring folders from File Explorer or its own window. | [Homepage](https://github.com/abochaomer/folder-colorizer) |
+| [libens-iconchanger](https://github.com/kiro5678/kirobucket/blob/master/bucket/libens-iconchanger.json) | 1.4.1 | 64bit: 49.3 MiB | 2026-10-14 | Change Windows icons for file types, folders, drives, and system icons with backup and restore. | [Homepage](https://github.com/LIBENS-Lab/libens-iconchanger) |
+| [folder-icon-maker-mohammadjafari-dev](https://github.com/kiro5678/kirobucket/blob/master/bucket/folder-icon-maker-mohammadjafari-dev.json) | 2.3.0 | 64bit: 30.9 MiB | 2026-10-30 | Batch and single-folder icon generator for Windows folders. | [Homepage](https://github.com/mohammadjafari-dev/folder-icon-maker) |
+| [icon-picker](https://github.com/kiro5678/kirobucket/blob/master/bucket/icon-picker.json) | 0.4.0 | 64bit: 96.0 MiB | 2026-10-20 | Find suitable icons inside folders and apply them individually or in batches. | [Homepage](https://github.com/Fuzen777/IconPicker) |
+| [cromaleta](https://github.com/kiro5678/kirobucket/blob/master/bucket/cromaleta.json) | 0.4.0 | 64bit: 60.2 MiB | 2026-12-14 | Windows 11 folder icon designer with batch styling, previews, and rollback. | [Homepage](https://github.com/sleepyyhctrr/cromaleta) |
 ## Windows Privacy & Tweaks
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
