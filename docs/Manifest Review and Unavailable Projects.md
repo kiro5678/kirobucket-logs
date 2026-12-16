@@ -138,3 +138,34 @@ Projects with no currently published usable standalone Windows application packa
 | [VoxPlayer](https://github.com/VoxHash/VoxPlayer) | Windows ZIP is available only as a GitHub Actions artifact; published GitHub Release contains Android APKs, and PyPI provides a Python package | No permanent standalone Windows release asset with a stable download URL and digest is published. Do not create a Scoop manifest from the temporary CI artifact or the Python package. Reassess when a Windows binary is attached to a stable release. |
 | [Grid Desktop](https://github.com/pelach/grid-desktop) | GNOME Shell extension (GJS/Clutter) | Supports GNOME Shell 48–51 on Linux only; the repository does not publish a standalone Windows executable or Windows package. It is not applicable to the Windows Scoop bucket. |
 | [word-sys-pdf-editor](https://github.com/word-sys/word-sys-pdf-editor) | Latest v1.12.1 release publishes AppImage, DEB, and Linux archive packages only | The release assets contain no Windows package, and the official build workflow runs on Ubuntu with GTK 4 and libadwaita dependencies. It is not currently a Windows Scoop candidate. |
+
+
+## Batch reviewed on 2026-12-16
+
+### Windows applications added or updated
+
+| Project | Bucket entry | Package and verification notes |
+| --- | --- | --- |
+| [Phone Backup](https://github.com/mitunmanav/phone-backup) | [phone-backup](https://github.com/kiro5678/kirobucket/blob/master/bucket/phone-backup.json) | v2.1.0 is a compiled Rust Windows executable distributed directly, not an installer or self-extracting bundle. The Scoop manifest keeps the release executable under a stable filename and creates a Start Menu shortcut. |
+| [PCTX](https://github.com/DahSidiAbdallah/PCTX) | [PCTX](https://github.com/kiro5678/kirobucket/blob/master/bucket/PCTX.json) | v1.2.3 official Portable ZIP is a PyInstaller one-folder build (`PCTX.exe` plus `_internal`), not one-file extraction to Temp. The official build adds `portable.txt`; Scoop persists `PCTX.ini`. |
+| [CalcioM](https://github.com/FabianZettl/calciom) | [CalcioM](https://github.com/kiro5678/kirobucket/blob/master/bucket/CalcioM.json) | v1.7.0 official Windows ZIP contains a versioned root folder with `calciom.exe` and `assets`. The upstream README explicitly says Windows has not yet been tested on a real PC; the manifest retains that warning. |
+| [iActivator](https://github.com/mr1garik/iActivator) | [iActivator](https://github.com/kiro5678/kirobucket/blob/master/bucket/iActivator.json) | v3.1.0 Windows Portable ZIP comes from the project's Windows build, which creates a PyInstaller folder build rather than a one-file executable. Settings, history and reports are stored under `%APPDATA%\\iActivator`; Apple Devices or iTunes USB drivers are required. |
+| [AudioFork](https://github.com/VimukthiPramudantha/AudioFork) | [existing audiofork manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/audiofork.json) | Existing MSI-extraction manifest retained; corrected the description (audio routing, not audio playback) and the license to MIT. |
+
+### Existing matching manifests
+
+| Project | Existing manifest | Action |
+| --- | --- | --- |
+| [QLite](https://github.com/DavidMoffatt-web/qlite) | [qlite](https://github.com/kiro5678/kirobucket/blob/master/bucket/qlite.json) | v0.3.0 already exists and was not duplicated. Its category mapping was added to this catalogue. |
+
+### Deferred or excluded
+
+| Project | Decision |
+| --- | --- |
+| [Waraqa](https://github.com/ieasybooks/waraqa) | Python OCR library/CLI with no standalone Windows release executable or official Windows bundle. Not added as a misleading native application manifest. |
+| [Grape](https://grape.cool/download) | The official download page lists Windows Installer v0.47.0 only; no portable archive is offered. A Nonportable manifest is deferred until the direct Windows installer URL and installer engine are verified by the Windows installer-inspection workflow. |
+| [Flow for Android](https://github.com/Flow-Tube/Flow) | Android APK project; no Windows desktop package. |
+| [Flow Desktop](https://github.com/Flow-Tube/Flow-Desktop) | Separate desktop project, still under active development. Its current Beta release supplies Windows setup installers, while the portable ZIP is on the Nightly channel; deferred rather than tracking an unstable snapshot as a normal Scoop release. |
+| [Lust sources](https://gitlab.com/ProfoundBandit86/lust-sources) | No separately verifiable Windows desktop program or Windows release asset; treated as source/content data rather than a Windows application. |
+
+The new manifests and installer tests are submitted in the companion `kirobucket` pull request. Archive extraction, Scoop installation, executable paths and shortcut creation are considered verified only after that PR's Windows Actions job passes.
