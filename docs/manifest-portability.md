@@ -1056,3 +1056,17 @@ These previous-head results are evidence for that commit only. The branch was su
 - Scoop directs the silent NSIS installation into its version directory and removes it via the generated uninstaller before Scoop deletes the version directory.
 - Windows workflow passed Checkver/autoupdate, SHA-256, installation, shortcut-target, NSIS uninstaller-presence, and Scoop uninstall checks.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json), [upstream Tauri configuration](https://github.com/LoganthP/IconMorph/blob/main/src-tauri/tauri.conf.json), [successful Windows test run](https://github.com/kiro5678/kirobucket/actions/runs/49812084938).
+
+### SideWidget 0.4.25 — official full Windows x64 portable ZIP
+
+- The v0.4.25 release was published on 2026-12-14. The full portable archive is 408,228,912 bytes and its GitHub SHA-256 digest is `6f470b7d30ffdbf670df9e001c7fd97ca38881be29eb8b2fb0ed09426e7a31d6`.
+- The manifest uses the full portable ZIP rather than the smaller Lite package, which downloads additional runtime dependencies separately. The upstream README identifies `SideWidget.exe` beside the `App\` directory as the launch point; the manifest creates a Start Menu shortcut.
+- Application data is stored under `%LOCALAPPDATA%\SideWidget`, outside the application archive. No Scoop persistence mapping is needed for this separate user data.
+- A dedicated Windows GitHub Actions workflow checks Checkver, archive extraction, the executable and `App\` directory, shortcut target, and clean uninstall. The test does not launch the desktop panel.
+
+### Windows Folder Icon Tool 1.0.0 — portable ZIP with per-user Explorer integration
+
+- The official v1.0.0 release ZIP is 28,274 bytes with GitHub SHA-256 `25f663cf0e8568986d41db1852f9076462d1797ee2388de9d18a123f748993d3`. The upstream release build script verifies the six required files at the archive root, including `Set-FolderIcon.ps1`, `Install.ps1`, `Uninstall.ps1`, and `assets\icon.ico`.
+- Scoop extracts the archive directly into its managed application directory. Its `post_install` hook runs the publisher's `Install.ps1 -KeepDeadMachineKeys`, which registers only the two current-user Explorer entries under `HKCU\Software\Classes\Directory\shell`; the option prevents cleanup of unrelated legacy machine-wide keys. No administrator elevation or external runtime is required.
+- The `pre_uninstall` hook runs `Uninstall.ps1 -KeepFiles` so the two HKCU entries are removed before Scoop deletes the version directory. Custom icons already written into user folders remain as user data.
+- A dedicated Windows GitHub Actions workflow checks Checkver, the extracted release files, both registry entries, the registered script path, and cleanup on uninstall. It does not modify the user's actual folders.
