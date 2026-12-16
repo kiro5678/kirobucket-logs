@@ -9,6 +9,7 @@ This note records submitted repositories that are not standalone Windows desktop
 | Repository | Platform or purpose | Reason not added to the Windows bucket |
 | --- | --- | --- |
 | [bsreeram08/folico](https://github.com/bsreeram08/folico) | macOS Finder | macOS folder-icon customization; no Windows build. |
+| [NarekMynell/PrettyFolder](https://github.com/NarekMynell/PrettyFolder) | macOS Finder | Adds pictures to Finder folder icons; macOS-only app. |
 | [VladyslavChernyshov/yaru-folder-icons](https://github.com/VladyslavChernyshov/yaru-folder-icons) | GNOME / Nautilus | Linux folder-icon assets, not a Windows executable. |
 | [inxomnyaa/morewaita-folders](https://github.com/inxomnyaa/morewaita-folders) | GNOME Files | Linux folder-icon theme assets. |
 | [Gor3pig/Custicon](https://github.com/Gor3pig/Custicon) | Linux desktops | Flatpak app for GNOME, KDE Plasma, Cinnamon, MATE, and LXQt; no Windows build. |
@@ -36,9 +37,27 @@ The following Windows projects were added to the Scoop bucket after the initial 
 | [AhmedRoza/icona](https://github.com/AhmedRoza/icona) | [icona](https://github.com/kiro5678/kirobucket/blob/master/bucket/icona.json) | Portable self-contained EXE; its `icona-data` directory is persisted by Scoop. |
 | [RAJ-IITROORKEE/FolderHue](https://github.com/RAJ-IITROORKEE/FolderHue) | [folderhue](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhue.json) | Nonportable current-user NSIS installer directed into the Scoop version directory. |
 | [LoganthP/IconMorph](https://github.com/LoganthP/IconMorph) | [iconmorph](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json) | Nonportable current-user NSIS installer directed into the Scoop version directory. |
+| [Kelltomal/SideWidget](https://github.com/Kelltomal/SideWidget) | [sidewidget](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidewidget.json) | Portable full Windows x64 ZIP; bundles runtime dependencies. |
+| [Rk85783/windows-folder-icon-tool](https://github.com/Rk85783/windows-folder-icon-tool) | [windows-folder-icon-tool](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-folder-icon-tool.json) | Portable ZIP; Scoop manages per-user Explorer menu registration and removes it on uninstall. |
+
+## Existing Windows manifests kept (not duplicated)
+
+The submitted projects below already have matching manifests in the bucket, so no duplicate manifests were created: [RcloneExplorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json), [IconPicker](https://github.com/kiro5678/kirobucket/blob/master/bucket/icon-picker.json), [Sidelight](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidelight.json), [FolderHue](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhue.json), [IconMorph](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json), [FolderTintCM](https://github.com/kiro5678/kirobucket/blob/master/bucket/foldertintcm.json), [FolderHighlight](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhighlight.json), [FolderHeat](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderheat.json), [Cromaleta](https://github.com/kiro5678/kirobucket/blob/master/bucket/cromaleta.json), [Icona](https://github.com/kiro5678/kirobucket/blob/master/bucket/icona.json), and [LIBENS Icon Changer](https://github.com/kiro5678/kirobucket/blob/master/bucket/libens-iconchanger.json). [Folder Colorizer](https://github.com/kiro5678/kirobucket/blob/master/bucket/folder-colorizer.json) also matches the submitted abochaomer repository. The existing `folder-icon-maker` manifest points to a different upstream project, so it was not treated as a duplicate of mohammadjafari-dev/folder-icon-maker.
 
 ## Windows projects deferred
 
 FolderTintCM was subsequently added as `foldertintcm` in the Windows Scoop bucket as a Nonportable per-user MSI. Its WiX package installs Explorer context-menu registry entries under HKCU, so the Scoop manifest retains and invokes the MSI for installation and uninstallation instead of treating it as portable extraction.
 
-Other submitted Windows projects remain deferred. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were left out rather than silently classified as portable; they require a separate installer-extraction or Nonportable review.
+| Repository | Status / reason |
+| --- | --- |
+| [Bryan-4yuk/coverfold](https://github.com/Bryan-4yuk/coverfold) | PyInstaller `--onefile` executable extracts its application payload to a temporary runtime directory; rejected as a portable package. |
+| [cleitinhodev/dosye](https://github.com/cleitinhodev/dosye) | PyInstaller `--onefile` build; rejected for the same temporary extraction reason. |
+| [ZetlHNem/FolderMarker](https://github.com/ZetlHNem/FolderMarker) | Current release is Inno Setup only and installs a shell extension with a machine-trusted publisher certificate; deferred pending explicit Nonportable/system-integration review. |
+| [EasyXploit/Foldicon](https://github.com/EasyXploit/Foldicon) | Release provides Setup EXEs only; no verified portable archive. |
+| [zorenthdsp/foldo](https://github.com/zorenthdsp/foldo) | Release provides Setup EXE only; no verified portable archive. |
+| [prajwal-svm/folderskin](https://github.com/prajwal-svm/folderskin) | Windows release uses installer packages; no verified portable ZIP. Community packs are content, not a separate app. |
+| [Malasuerte94/fast-folder-icon](https://github.com/Malasuerte94/fast-folder-icon) | The ZIP executable self-installs under LocalAppData when launched normally; full Explorer integration requires its elevated setup and publisher-certificate workflow. |
+| [alarifi/Insight-Folder-Icon](https://github.com/alarifi/Insight-Folder-Icon) | Portable ZIP exists, but the exact executable path and .NET 8 Desktop Runtime requirement still need archive-level validation. |
+| [JacobW2205/DirIco](https://github.com/JacobW2205/DirIco) | Release packaging and executable behavior could not be confirmed from the available source workflow; deferred rather than guessing. |
+
+The submitted macOS/Linux projects and content packs are listed above. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were not silently classified as portable.
