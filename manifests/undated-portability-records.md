@@ -1,4 +1,4 @@
-# Runtime behaviour checks
+# Undated portability records
 
 ## Anker Launcher 0.1.39 — Velopack Setup payload extraction
 
@@ -10,7 +10,6 @@
 - Scope: the workflow downloads the exact official Windows file, verifies the publisher hash, checks the archive, extracts the package, inspects the NuSpec and executable metadata, and reproduces Scoop's filtered `lib/app` extraction. It does not claim runtime feature verification.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/anker-launcher.json), [installer inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/anker-launcher-installer-inspection.yml), [inspection run](https://github.com/kiro5678/kirobucket/actions/runs/48469304330), and [official download page](https://ankergames.net/launcher).
 
-
 ## Lightspark 0.10.0 — CPack NSIS installer
 
 - The latest stable upstream release inspected is 0.10.0, published on 2026-10-18. The newer `latest` release is marked prerelease and is not selected. The official Windows x64 asset is `Lightspark-v0.10.0-Installer-win64.exe` (46,985,550 bytes); GitHub publishes SHA-256 `2190a191a81e4e1f131a461db6e7825ed4662c0fa54bc0c14600943152d87077`.
@@ -20,7 +19,6 @@
 - The upstream README states that current Firefox and Chromium versions no longer support Flash plugins. The standalone SWF player remains the primary Windows use case; legacy plugin support requires a compatible browser.
 - Scope: release metadata, Windows release workflow, CMake install targets, CPack NSIS registration/uninstall commands, plugin names, and LGPL-3.0-or-later license were inspected; the published SHA-256 is used. Scoop Checkver passed in [run 47618289927](https://github.com/kiro5678/kirobucket/actions/runs/47618289927), autoupdate validation passed in [run 47618381112](https://github.com/kiro5678/kirobucket/actions/runs/47618381112), and NSIS identification passed in [run 47618215114](https://github.com/kiro5678/kirobucket/actions/runs/47618215114). A Windows lifecycle run downloaded and hash-validated the installer and installed the app, but the first verification stopped at an incorrectly assumed PPAPI path; source inspection then confirmed that `pepflashplayer.dll` belongs under `PepperFlash\\`. Subsequent retests were blocked by HTTP 403 responses from the runner's direct GitHub download path and GitHub Actions installation-token API rate limits. The HKCU plugin registration and full uninstall cleanup therefore remain unverified in a successful lifecycle run.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/lightspark.json), [0.10.0 release](https://github.com/lightspark/lightspark/releases/tag/0.10.0), [Windows release workflow](https://github.com/lightspark/lightspark/blob/master/.github/workflows/release.yaml), [CPack and NSIS configuration](https://github.com/lightspark/lightspark/blob/master/CMakeLists.txt), [Windows plugin install targets](https://github.com/lightspark/lightspark/blob/master/src/CMakeLists.txt), and [upstream README](https://github.com/lightspark/lightspark/blob/master/README.md).
-
 
 ## OpenActi 1.0.0 — NSIS payload extraction and Scoop lifecycle
 
@@ -33,7 +31,6 @@
 - Scope: the workflow verifies Scoop install, extraction, shortcut, Checkver, uninstall, persistence, and reinstall. It does not claim interactive verification of microphone, dictation, sign-in, AI, or cross-device features.
 - Evidence: [OpenActi manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/openacti.json), [Windows Scoop lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/test-openacti-scoop-install.yml), [successful lifecycle run](https://github.com/kiro5678/kirobucket/actions/runs/47381795460), [official desktop page](https://openacti.com/desktop/), and [official Windows stable update metadata](https://api.openacti.com/api/v5/desktop/updates/download?platform=WINDOWS&arch=x86_64&channel=stable&redirect=false).
 
-
 ## Clickity 1.0.5 — Inno Setup payload extraction
 
 - The latest stable upstream release inspected is v1.0.5, published on 2026-12-03. Its Windows x64 asset, `Clickity-windows-x64.exe`, is 3,159,197 bytes; GitHub publishes SHA-256 `0d3d82c58bb2390ceb36c57cd0e815bffb5a392404e9f2aef1e4865045f2ccde`.
@@ -43,10 +40,6 @@
 - No upstream license file or license declaration was found; the manifest records `Unknown`.
 - Scope: the release metadata, README, and Inno Setup script were inspected. The SHA-256 is taken from GitHub release metadata. A real Scoop install/launch/uninstall lifecycle has not yet been independently verified.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/clickity.json), [upstream README](https://github.com/frypan05/clickity/blob/main/README.md), [Inno Setup script](https://github.com/frypan05/clickity/blob/main/installer/windows/clickity.iss), and [v1.0.5 release](https://github.com/frypan05/clickity/releases/tag/v1.0.5).
-
-
-
-
 
 ## Dainvo PDF 0.2.3 — Official Windows x64 MSI
 
@@ -58,8 +51,6 @@
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/dainvo-pdf.json), [Windows MSI extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/dainvo-pdf-installer-inspection.yml), and the official [release feed](https://download.dainvo.com/pdf/manifest.json).
 
 ## Orfeo 1.7.3 — Scoop-managed Setup payload extraction
-
-
 
 - The official Windows Portable asset (`Orfeo-1.7.3-portable.exe`) is an NSIS self-extracting launcher, not a complete app archive. 7-Zip can extract its outer container, but it exposes only four bootstrap files and does not produce the required `Orfeo.exe` plus `resources/app.asar` application tree. When launched normally, it extracts and runs the application from `%TEMP%`.
 
@@ -81,13 +72,7 @@
 
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/orfeo.json), [Scoop extraction workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-scoop-extraction-experiments.yml), and [Portable TEMP diagnostic](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/orfeo-portable-temp-test.yml).
 
-
-
-
-
 ## Hearth 0.4.3 — Official Portable ZIP
-
-
 
 - The manifest uses the official `Hearth-0.4.3-Portable.zip` release asset. GitHub publishes its SHA-256 digest as `9c97f763ce164280253dc209a5c1f509c4b1880fa36becb05b06a3f1b8cd699d`.
 
@@ -105,9 +90,6 @@
 
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/hearth.json), [lifecycle workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/hearth-scoop-lifecycle-test.yml), [upstream release](https://github.com/rheme18/Hearth/releases/tag/0.4.3), [portable packaging script](https://github.com/rheme18/Hearth/blob/main/make_portable.py), [application data-path logic](https://github.com/rheme18/Hearth/blob/main/main.py), and [Inno Setup definition](https://github.com/rheme18/Hearth/blob/main/installer/Hearth.iss).
 
-
-
-
 ## ZapFast Plus 0.26.0 — Official Windows portable ZIP
 
 - The latest stable release inspected is v0.26.0, published on 2026-12-04. GitHub publishes SHA-256 digests for both Windows ZIP assets: x64 `6fd9ec23eb1fdd6558c661d7ae2ad3f01a31e88647219b34f95c2af34c03e1f0` (33,442,332 bytes) and ARM64 `0cc69c33361bf26edb63c0398bb676b96bf4aa0eee1ca166e2ec0a0e74a578b7` (31,638,701 bytes).
@@ -118,10 +100,37 @@
 - Scope: release metadata, the Windows packaging workflow, the portable marker, application data-path implementation, and license declaration were inspected. The official asset digests were used. A real Scoop install/launch/uninstall lifecycle has not yet been independently verified.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/zapfast-plus.json), [upstream README](https://github.com/lucasapolinarioo/zapfast-plus/blob/main/README.md), [release workflow](https://github.com/lucasapolinarioo/zapfast-plus/blob/main/.github/workflows/release.yml), [path implementation](https://github.com/lucasapolinarioo/zapfast-plus/blob/main/src/paths.rs), and [v0.26.0 release](https://github.com/lucasapolinarioo/zapfast-plus/releases/tag/v0.26.0).
 
-
 ## DZMAC 1.2.0.0 — standalone Windows executable
 
 - The official stable release provides `DZMAC.exe` (847,360 bytes) with SHA-256 `d1dd2050176344a968045633b7f0e12fd02f7b029e9ae8bd8075555436196caf`. The upstream README states that DZMAC ships without an installer and requires .NET Framework 4.8.1.
 - The embedded application manifest requests `requireAdministrator`, so Windows displays UAC when DZMAC starts. Scoop downloads the EXE directly; it does not run a vendor installer or extract additional files.
 - Classification: Portable. The Scoop lifecycle workflow verifies download/hash validation, the executable, shim, Start Menu shortcut, and uninstall without launching the network-adapter utility.
 - Evidence: [v1.2.0.0 release](https://github.com/DeltaZulu-OU/dzmac/releases/tag/v1.2.0.0), [README](https://github.com/DeltaZulu-OU/dzmac/blob/master/README.md), [project file](https://github.com/DeltaZulu-OU/dzmac/blob/master/src/DZMAC/DZMAC.csproj), [application manifest](https://github.com/DeltaZulu-OU/dzmac/blob/master/src/DZMAC/app.manifest), and [Scoop manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/DZMAC.json).
+
+## Review before classifying
+
+- **Notas-Rust — not added:** the supplied GitLab URL is a public support/issue tracker, not a release download. The upstream author says the source is closed for now and the Windows installer link is sent privately on request; there is no public package URL or SHA-256 to verify. See [Manifest Review](manifest-review.md).
+
+- **USBCD — Nonportable:** `bucket/usbcd.json` runs the official v0.6.28 Inno Setup installer elevated and leaves the installed application in Program Files, outside Scoop's versioned folders. This is intentional: the vendor hardens its app directory for the USBCDHelper LocalSystem service and webcam DLL, installs the MttVDD display driver, and registers the webcam COM class under HKLM. Scoop updates and removal call the official Inno uninstaller rather than deleting the protected program directory directly. The manifest backs up `%LOCALAPPDATA%\USBCD\usbcd.toml` into Scoop `persist` before the vendor uninstaller removes that data, then restores it after installation. The optional VB-CABLE task is excluded from silent installation to avoid adding a separate third-party audio driver; tablet-speaker routing therefore needs VB-CABLE to be installed separately. UAC elevation is expected, and `/NORESTART` prevents automatic reboot. Evidence: [README](https://github.com/samuelgoestomars2607/USBCD/blob/main/README.md), [Inno Setup definition](https://github.com/samuelgoestomars2607/USBCD/blob/main/installer/USBCD.iss), [setup helper](https://github.com/samuelgoestomars2607/USBCD/blob/main/installer/setup-helper.ps1), [v0.6.28 release](https://github.com/samuelgoestomars2607/USBCD/releases/tag/v0.6.28).
+
+- **Munder Difflin — Review:** the current `main` branch identifies the project as v0.6.0 and its README says public releases ship as source code. The latest prebuilt Windows assets that could be verified are from v0.5.5 (2026-10-01), which is behind the current source. A Windows source build requires Node 22 and a C/C++ toolchain for the native `node-pty` dependency, plus a separately installed and authenticated agent CLI. Do not package the older v0.5.5 binary as current or claim a source build is portable before a Windows build, launch, and Scoop lifecycle are verified. Evidence: [current README](https://github.com/HarnessMD/munder-difflin/blob/main/README.md), [current package metadata](https://github.com/HarnessMD/munder-difflin/blob/main/package.json), [v0.5.5 release](https://github.com/HarnessMD/munder-difflin/releases/tag/v0.5.5).
+
+
+
+Review and unavailable projects are tracked in the separate [Manifest Review and Unavailable Projects](manifest-review.md) document.
+
+## Nuvio Desktop 0.1.44-beta — Windows MSI extraction
+
+- **Source:** [NuvioMedia/NuvioDesktop](https://github.com/NuvioMedia/NuvioDesktop), tag `0.1.44-beta` (published 2026-12-14). Upstream describes this as beta software and publishes a Windows x64 MSI only; no portable ZIP is attached.
+- **Official asset:** `Nuvio-Windows-x64-0.1.44-beta.msi` (213,779,304 bytes; approximately 203.8 MiB). SHA-256: `667d9b4246a810bc6fb9d34fb5423cd0c8f458e5e81cbbadf4bf62509903b8d5`. GitHub release metadata publishes this digest. The upstream release inspection report records `MSI_SIGNATURE_STATUS=NotSigned`; the pinned SHA-256 provides integrity verification, not publisher code-signing.
+- **Extraction:** the manifest uses Scoop's built-in `Expand-MsiArchive` administrative extraction and `extract_dir: Nuvio`. It does not execute the MSI installation, register an MSI uninstall entry, or run the vendor installer. The upstream release workflow's MSI extraction report lists the app launcher, app JAR, bundled Java runtime, and Windows native dependencies under the `Nuvio` payload. See [upstream release workflow run 49386735751](https://github.com/NuvioMedia/NuvioDesktop/actions/runs/49386735751).
+- **Persistence:** the `Nuvio.cmd` launcher sets `APPDATA` and `LOCALAPPDATA` to the app's `Roaming` and `Local` folders, both managed by Scoop `persist`. Native Windows player/WebView2 code obtains the real Windows LocalAppData folder directly, so the manifest creates a guarded `%LOCALAPPDATA%\\Nuvio` junction to `persist\\nuvio-desktop\\Local\\Nuvio`. On uninstall, `pre_uninstall` removes only the junction identified by the manifest's marker; the persisted files remain. A pre-existing non-empty `%LOCALAPPDATA%\\Nuvio` directory is left untouched rather than moved or overwritten.
+- **Testing:** [Nuvio Desktop Scoop portable test run 49555415093](https://github.com/kiro5678/kirobucket/actions/runs/49555415093) passed on Windows. It checked `checkver` and forced autoupdate hash generation, extracted the MSI, verified `Nuvio.exe`, the desktop JAR, bundled `jvm.dll`, shim and shortcut, checked that no MSI uninstall registration was created, ran a launch smoke test, and verified that Scoop uninstall removed its junction while preserving the persisted data.
+- **Update behavior:** Nuvio's built-in Windows updater launches `msiexec /i` with the downloaded publisher MSI. That path can create a separate installer-managed copy outside Scoop. The bucket manifest therefore directs users to update through Scoop.
+- **Remaining runtime review:** the smoke test confirms the executable starts and remains alive briefly; it does not validate user-provided source configuration, authentication, browsing/search, actual stream playback, subtitles, downloads, or all integrations. These remain outside the automated package lifecycle test.
+
+## General official references
+
+- [Scoop App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests) — installer, MSI extraction, Inno Setup, and archive URL-fragment behavior.
+
+- [Scoop README](https://github.com/ScoopInstaller/Scoop) — overview of Scoop's portable-app model and the separate `nonportable` bucket.

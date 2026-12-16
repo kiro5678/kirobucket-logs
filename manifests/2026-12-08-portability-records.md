@@ -1,4 +1,4 @@
-# Requested desktop applications — December 8, 2026
+# Portability records — 2026-12-08
 
 ## Font Wizard 6.0 — Inno Setup payload extraction
 
@@ -19,7 +19,6 @@
 - Updated the existing archive-verification workflow from its stale v0.9.0 download to the current v0.10.2 x64 portable ZIP. The Scoop lifecycle test verifies its executable and that persisted settings/screenshots survive uninstall.
 - Evidence: [upstream v0.10.2 release](https://github.com/jasperdevs/odd-snap/releases/tag/v0.10.2), [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/odd-snap.json), and [Scoop test workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/test-odd-snap-batterytray.yml).
 
-
 ## Sculta 0.4.6 — Official npm WebAssembly package
 
 - The GitHub release provides Linux-only native binaries, so the Windows manifest uses the project's official cross-platform npm package `sculta-3d` rather than misusing a Linux executable. The npm package includes the CLI, MCP server, and WebAssembly engine and declares no external npm dependencies.
@@ -36,7 +35,6 @@
 - Settings remain under `%APPDATA%\\com.imperium42.echophrase`; downloaded speech models remain under `%USERPROFILE%\\.cache\\huggingface\\hub`. Both are outside the Scoop app directory and survive uninstall.
 - Evidence: [upstream v1.3.3 release](https://github.com/Imperium42/echophrase-releases/releases/tag/v1.3.3), [Tauri configuration](https://github.com/Imperium42/echophrase/blob/main/src-tauri/tauri.conf.json5), [upstream Scoop manifest](https://github.com/Imperium42/echophrase/blob/main/packaging/scoop/echophrase.json), and [upstream README](https://github.com/Imperium42/echophrase/blob/main/README.md).
 
-
 ## WinCompositorGuard 1.1.2 — Standalone native Windows x64 daemon
 
 - The latest stable release is v1.1.2, published on 2026-12-08. Its single x64 executable is 523,264 bytes (511 KiB); GitHub release metadata publishes SHA-256 `2b5dc805c63b7662d76cf428c9afdf1d9d8150c97edcb59399d59ff2ef5aea15`.
@@ -44,7 +42,6 @@
 - Classification: Portable at the package-installation level. Scoop places the executable in its managed version directory and creates a command shim and Start Menu shortcut. The default tray daemon requests UAC elevation, changes MMCSS `SystemResponsiveness` from 0 to 10 if found, and can change process affinities/priorities and WDDM GPU scheduling; auto-heal can restart `dwm.exe` after a detected stall. The upstream `--install` routine and tray **Start with Windows** option copy a separate executable to `%ProgramFiles%\\WinCompositorGuard` and register a Task Scheduler logon task, which Scoop does not manage.
 - The app stores its configuration at `%LOCALAPPDATA%\\WinCompositorGuard\\config.ini`, outside the Scoop directory. The release EXE is unsigned; the manifest pins the SHA-256 from GitHub release metadata. The upstream release workflow also publishes GitHub build-provenance attestations.
 - Evidence: [v1.1.2 release](https://github.com/LoreanXavier/WinCompositorGuard/releases/tag/v1.1.2), [release workflow](https://github.com/LoreanXavier/WinCompositorGuard/blob/main/.github/workflows/release.yml), [application manifest](https://github.com/LoreanXavier/WinCompositorGuard/blob/main/src/app.manifest), [installer behavior](https://github.com/LoreanXavier/WinCompositorGuard/blob/main/install.ps1), and [upstream safety notes](https://github.com/LoreanXavier/WinCompositorGuard#safety-and-limits).
-
 
 ## ZeroHook 1.3.5 — Official standalone Windows x64 executable
 

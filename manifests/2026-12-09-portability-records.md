@@ -1,4 +1,4 @@
-# Requested Windows applications — December 9, 2026
+# Portability records — 2026-12-09
 
 ## Mimvox 0.10.1 — Inno Setup payload extraction
 
@@ -32,7 +32,6 @@
 
 - The new [Windows validation workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/portable-desktop-manifests.yml) checks manifest JSON and SHA-256 formatting, runs Scoop `checkver`, installs all four packages, checks their expected executable paths and Start Menu shortcut targets, and uninstalls them.
 - The workflow does not launch the GUI apps or trigger Mimvox's first-run model downloads. Runtime behavior beyond package extraction and Scoop lifecycle remains untested until those separate checks are performed.
-
 
 ## Couch Launcher 1.0.0 — Inno Setup payload extraction
 

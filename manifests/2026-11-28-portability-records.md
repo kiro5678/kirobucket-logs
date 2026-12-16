@@ -1,4 +1,4 @@
-# Requested desktop applications — November 28, 2026
+# Portability records — 2026-11-28
 
 ## ytm-rs 0.4.0 — Official portable ZIP
 
@@ -28,7 +28,6 @@
 - `checkver` and `autoupdate` are omitted. The download button resolves to the current 0.1.5 ZIP, but the HTML returned to Scoop's PowerShell checkver request did not expose a stable versioned asset pattern, and no machine-readable release/hash endpoint was verified. Keep the manifest pinned to the inspected archive; verify the next ZIP and its SHA-256 manually before changing the version.
 - The package archive and nested payload were statically inspected, but the application has not been launched. Its user-data location is unconfirmed, so no persistence mapping is claimed. The publisher does not declare a license in the inspected package metadata; the manifest records `Unknown`.
 - Evidence: [official download page](https://kostricani.com/screenshot-tool/), [Electron Builder portable options](https://www.electron.build/docs/api/app-builder-lib.interface.portableoptions/), [package inspection workflow](https://github.com/kiro5678/kirobucket/blob/master/.github/workflows/ytm-rs-kostricani-package-inspection.yml), and [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-capture.json).
-
 
 ## Scope of the inspection workflow
 

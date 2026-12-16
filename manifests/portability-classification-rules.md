@@ -1,6 +1,4 @@
-# Classification rules for future manifest changes
-
-
+# Portability classification rules
 
 1. Inspect the actual downloaded asset and its archive contents. The `.exe`, `.msi`, or `.msix` extension alone does not determine the class.
 

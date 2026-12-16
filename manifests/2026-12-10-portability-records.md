@@ -1,4 +1,4 @@
-# Windows privacy and utility candidates — December 10, 2026
+# Portability records — 2026-12-10
 
 ## Archive and standalone packages
 

@@ -1,4 +1,4 @@
-# Requested Windows application batch — December 15, 2026
+# Portability records — 2026-12-15
 
 ## Lighter 1.0.2 — portable ZIP manifest correction
 

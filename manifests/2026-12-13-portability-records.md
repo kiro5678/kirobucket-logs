@@ -1,4 +1,4 @@
-# Requested Windows applications — December 13, 2026
+# Portability records — 2026-12-13
 
 ## Portable packages added
 
