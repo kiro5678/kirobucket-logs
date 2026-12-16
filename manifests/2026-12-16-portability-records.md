@@ -28,3 +28,16 @@
 - Scoop directs the silent NSIS installation into its version directory and removes it via the generated uninstaller before Scoop deletes the version directory.
 - Windows workflow passed Checkver/autoupdate, SHA-256, installation, shortcut-target, NSIS uninstaller-presence, and Scoop uninstall checks.
 - Evidence: [manifest](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json), [upstream Tauri configuration](https://github.com/LoganthP/IconMorph/blob/main/src-tauri/tauri.conf.json), [successful Windows test run](https://github.com/kiro5678/kirobucket/actions/runs/49812084938).
+
+## SideWidget 0.4.25 — official full Windows x64 portable ZIP
+
+- The v0.4.25 release was published on 2026-12-14. The full portable archive is 408,228,912 bytes and its GitHub SHA-256 digest is `6f470b7d30ffdbf670df9e001c7fd97ca38881be29eb8b2fb0ed09426e7a31d6`.
+- The manifest uses the full portable ZIP rather than the smaller Lite package, which downloads additional runtime dependencies separately. The archive validation and Windows Scoop lifecycle workflow verified the root `SideWidget.exe`, `App\` directory, shortcut target, and clean uninstall. The application itself was not launched during the test.
+- The download size is approximately 389.3 MiB. No external installer or Temp-extracting launcher is used.
+
+## Windows Folder Icon Tool 1.0.0 — portable ZIP with per-user Explorer integration
+
+- The official v1.0.0 release ZIP is 28,274 bytes with GitHub SHA-256 `25f663cf0e8568986d41db1852f9076462d1797ee2388de9d18a123f748993d3`. The upstream release build script verifies the required files at the archive root, including `Set-FolderIcon.ps1`, `Install.ps1`, `Uninstall.ps1`, and `assets\icon.ico`.
+- Scoop extracts the archive into its managed application directory. Its `post_install` hook runs `Install.ps1 -KeepDeadMachineKeys`, registering only the two per-user Explorer entries under `HKCU\Software\Classes\Directory\shell`. No administrator elevation or external runtime is required.
+- The `pre_uninstall` hook runs `Uninstall.ps1 -KeepFiles`, removing those entries before Scoop removes the version directory while preserving icons already applied to user folders.
+- The Windows Scoop lifecycle workflow passed Checkver, archive extraction, required-file checks, both registry-entry checks, registered script-path verification, and uninstall cleanup.
