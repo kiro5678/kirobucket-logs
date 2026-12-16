@@ -47,11 +47,11 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 110 | [View](#windows-customization) |
+| Windows Customization | 111 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1434**
+**Total unique categorized manifests: 1435**
 
 ## Android & Device Tools
 
@@ -1519,6 +1519,7 @@ Software that requires a paid license or subscription for its intended use.
 | [dynamic](https://github.com/kiro5678/kirobucket/blob/master/bucket/dynamic.json) | 0.11.8 | 64bit: 412.3 MiB | 2026-12-07 | Windows 11 desktop assistant with Companion, Control Deck, and StandBy. | [Homepage](https://github.com/JustKoal/Dynamic-releases) |
 | [atrium-desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/atrium-desktop.json) | 3.2.0 | — | — | Native glass desktop shell for Windows 11 with a floating taskbar, Start menu, control center, notifications, and desktop widgets. | [Homepage](https://github.com/wynter-yaxley/atrium-desktop) |
 | [folderpainter-sizwinz](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderpainter-sizwinz.json) | 0.2.5 | 5.3 MiB | 2026-12-08 | Modern Windows folder icon customization studio. | [Homepage](https://github.com/sizwinz/FolderPainter) |
+| [foldertintcm](https://github.com/kiro5678/kirobucket/blob/master/bucket/foldertintcm.json) | 0.3.1 | 64bit: 0.9 MiB | 2026-10-17 | Per-user MSI adds a FolderTintCM Explorer context menu for changing Windows folder colours. | [Homepage](https://foldertintcm.github.io/) |
 | [font-wizard](https://github.com/kiro5678/kirobucket/blob/master/bucket/font-wizard.json) | 6.0 | 42.6 MiB | 2026-11-20 | Windows 10 and 11 system UI font customization and restoration utility. | [Homepage](https://github.com/karnyadavdev/FontWizard) |
 | [meridian-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/meridian-shell.json) | 1.0-beta-1 | 3.5 MiB | 2026-11-16 | Windows 11 shell replacement with an alternative taskbar, Start menu, and file manager. | [Homepage](https://github.com/meridiandrive/Meridian-Shell) |
 | [vantel](https://github.com/kiro5678/kirobucket/blob/master/bucket/vantel.json) | 1.0.12 | 5.0 MiB | 2026-12-09 | Windows desktop customization suite with a dock, taskbar replacement, widgets, and live wallpapers. | [Homepage](https://github.com/vastadev/vantel) |
