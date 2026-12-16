@@ -47,11 +47,11 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 111 | [View](#windows-customization) |
+| Windows Customization | 114 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1435**
+**Total unique categorized manifests: 1438**
 
 ## Android & Device Tools
 
@@ -1631,6 +1631,9 @@ Software that requires a paid license or subscription for its intended use.
 | [folder-icon-maker-mohammadjafari-dev](https://github.com/kiro5678/kirobucket/blob/master/bucket/folder-icon-maker-mohammadjafari-dev.json) | 2.3.0 | 64bit: 30.9 MiB | 2026-10-30 | Batch and single-folder icon generator for Windows folders. | [Homepage](https://github.com/mohammadjafari-dev/folder-icon-maker) |
 | [icon-picker](https://github.com/kiro5678/kirobucket/blob/master/bucket/icon-picker.json) | 0.4.0 | 64bit: 96.0 MiB | 2026-10-20 | Find suitable icons inside folders and apply them individually or in batches. | [Homepage](https://github.com/Fuzen777/IconPicker) |
 | [cromaleta](https://github.com/kiro5678/kirobucket/blob/master/bucket/cromaleta.json) | 0.4.0 | 64bit: 60.2 MiB | 2026-12-14 | Windows 11 folder icon designer with batch styling, previews, and rollback. | [Homepage](https://github.com/sleepyyhctrr/cromaleta) |
+| [icona](https://github.com/kiro5678/kirobucket/blob/master/bucket/icona.json) | 1.3.0 | 64bit: 50.1 MiB | 2026-11-29 | Portable folder icon, image conversion, audio-tagging, and batch rename utility. | [Homepage](https://github.com/AhmedRoza/icona) |
+| [folderhue](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhue.json) | 0.3.0 | 64bit: 4.9 MiB | 2026-12-10 | Local-first folder colours, custom icons, labels, batch styling, and undo. | [Homepage](https://github.com/RAJ-IITROORKEE/FolderHue) |
+| [iconmorph](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json) | 0.2.1 | 64bit: 2.8 MiB | 2026-11-27 | Native Windows folder and shortcut icon editor with images, characters, and GIF frames. | [Homepage](https://github.com/LoganthP/IconMorph) |
 ## Windows Privacy & Tweaks
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
