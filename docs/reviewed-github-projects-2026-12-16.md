@@ -57,7 +57,19 @@ FolderTintCM was subsequently added as `foldertintcm` in the Windows Scoop bucke
 | [zorenthdsp/foldo](https://github.com/zorenthdsp/foldo) | Release provides Setup EXE only; no verified portable archive. |
 | [prajwal-svm/folderskin](https://github.com/prajwal-svm/folderskin) | Windows release uses installer packages; no verified portable ZIP. Community packs are content, not a separate app. |
 | [Malasuerte94/fast-folder-icon](https://github.com/Malasuerte94/fast-folder-icon) | The ZIP executable self-installs under LocalAppData when launched normally; full Explorer integration requires its elevated setup and publisher-certificate workflow. |
-| [alarifi/Insight-Folder-Icon](https://github.com/alarifi/Insight-Folder-Icon) | Portable ZIP exists, but the exact executable path and .NET 8 Desktop Runtime requirement still need archive-level validation. |
+| [alarifi/Insight-Folder-Icon](https://github.com/alarifi/Insight-Folder-Icon) | ZIP integrity and extraction verified; main executable is `Insight Folder Change V1.13.exe`. Requires .NET 8 Desktop Runtime; deferred pending a suitable runtime dependency approach. |
 | [JacobW2205/DirIco](https://github.com/JacobW2205/DirIco) | Release packaging and executable behavior could not be confirmed from the available source workflow; deferred rather than guessing. |
 
-The submitted macOS/Linux projects and content packs are listed above. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were not silently classified as portable.
+## Additional Windows candidates reviewed
+
+| Repository | Status / reason |
+| --- | --- |
+| [Clawovercrochet/CursorPack-Win11ThemeSwitcher](https://github.com/Clawovercrochet/CursorPack-Win11ThemeSwitcher) | Added as [cursorpack](https://github.com/kiro5678/kirobucket/blob/master/bucket/cursorpack.json), version 1.1; official ZIP passed Windows extraction, SHA-256, Scoop install, shortcut and persist/uninstall tests. |
+| [ramdany7/RightClick-Folder-Icon-Tools](https://github.com/ramdany7/RightClick-Folder-Icon-Tools) | v0.5 password-protected ZIP extracted successfully; multi-executable, path-bound setup and registry/context-menu lifecycle not suitable for a simple portable manifest. |
+| [Ramonvdo/folder-colors](https://github.com/Ramonvdo/folder-colors) | Path-dependent PowerShell installer/Explorer menu; no versioned release asset. |
+| [TriptoAfsin/win-11-folder-colors](https://github.com/TriptoAfsin/win-11-folder-colors) | Python dependencies, admin setup, Resource Hacker download and Windows resource modification; not a standalone package. |
+| [moxwel/winlabeler](https://github.com/moxwel/winlabeler) | Development prototype requiring Python, Wand and ImageMagick; no standalone release. |
+| [FlyFlexCoder/FolderColor](https://github.com/FlyFlexCoder/FolderColor) | MSIX/certificate trust and Explorer integration; not a portable deployment. |
+| [Oceanitesbibliotist97/FolderHighlight](https://github.com/Oceanitesbibliotist97/FolderHighlight) | Source history overlaps the existing L-at-nnes project; no separately verifiable release asset, so no duplicate manifest. |
+
+The submitted macOS/Linux projects and content packs are listed above. A release containing only a one-file executable that extracts its application into the Windows temporary directory was not accepted as a portable package. Projects with setup-only releases were not silently classified as portable. FolderSkin remains an MSI-based candidate; a Nonportable manifest was not created.
