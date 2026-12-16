@@ -6,6 +6,9 @@ on:
       - main
     paths:
       - "docs/**"
+      - "categories/categories.md"
+      - "categories/manifest-portability.md"
+      - "categories/manifest-portability-nonportable.md"
 
 permissions:
   contents: read
