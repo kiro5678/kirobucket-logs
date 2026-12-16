@@ -57,6 +57,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [iActivator](https://github.com/kiro5678/kirobucket/blob/master/bucket/iActivator.json) | 3.1.0 | 38.9 MiB | 2026-12-14 | Windows utility for iPhone activation, setup, language/region configuration and diagnostics over USB. | [Homepage](https://github.com/mr1garik/iActivator) |
 | [scrcpyviewer](https://github.com/kiro5678/kirobucket/blob/master/bucket/scrcpyviewer.json) | 1.31.0 | 64bit: 182.2 MiB | 2026-12-07 | Windows desktop app for mirroring and controlling Android devices with logcat, file tools, screenshots, and network capture. | [Homepage](https://github.com/jakepurple13/ScrcpyViewerV2) |
 | [air-server-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/air-server-np.json) | 5.7.2 | 64bit: 19.8 MiB / 32bit: 20.4 MiB | 2025-07-28 | AirServer is the most advanced screen mirroring receiver for Mac and PC. | [Homepage](https://www.airserver.com) |
 | [android-dex](https://github.com/kiro5678/kirobucket/blob/master/bucket/android-dex.json) | 1.4 | 64bit: 220.4 MiB | 2026-10-31 | Android desktop experience for controlling and mirroring Android devices. | [Homepage](https://github.com/Shrey113/Android-Dex) |
@@ -478,6 +479,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [qlite](https://github.com/kiro5678/kirobucket/blob/master/bucket/qlite.json) | 0.3.0 | — | — | Lightweight Windows file previewer for documents, spreadsheets, email, images and archives. | [Homepage](https://github.com/DavidMoffatt-web/qlite) |
 | [explorerbookmarks](https://github.com/kiro5678/kirobucket/blob/master/bucket/explorerbookmarks.json) | 1.0.0 | 64bit: 2.9 MiB | 2026-12-03 | Bookmark folders and files from Windows File Explorer. | [Homepage](https://github.com/vasylko668-wq/explorerbookmarks) |
 | [sumatra-file-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/sumatra-file-manager.json) | 26.12.11.4 | 6.6 MiB | 2026-12-11 | Portable Windows file manager with tabs, split panes, filtering, previews, and a command palette. | [Homepage](https://sumatrafilemanager.com/) |
 | [arke](https://github.com/kiro5678/kirobucket/blob/master/bucket/arke.json) | 0.7.3 | — | — | Fast Windows file explorer with tabs, split panes, indexed search, previews, and optional Explorer integration. | [Homepage](https://github.com/Koimsurai/Arke) |
@@ -554,6 +556,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [CalcioM](https://github.com/kiro5678/kirobucket/blob/master/bucket/CalcioM.json) | 1.7.0 | 23.5 MiB | 2026-12-16 | Football management game using Football Life 2027 as its match engine. | [Homepage](https://github.com/FabianZettl/calciom) |
+| [PCTX](https://github.com/kiro5678/kirobucket/blob/master/bucket/PCTX.json) | 1.2.3 | 201.2 MiB | 2026-12-11 | PCSX2 companion for managing PS2 games, patches, cheats and texture packs. | [Homepage](https://github.com/DahSidiAbdallah/PCTX) |
 | [apex-runner](https://github.com/kiro5678/kirobucket/blob/master/bucket/apex-runner.json) | 0.1.0 | 4.7 MiB | 2026-11-17 | Windows game environment switcher for keyboard, IME and audio settings. | [Homepage](https://github.com/wan-kong/apex-helper) |
 | [endfield-gacha](https://github.com/kiro5678/kirobucket/blob/master/bucket/endfield-gacha.json) | 0.7.2 | 18.4 MiB | 2026-11-06 | 一个《明日方舟：终末地》寻访记录统计与分析工具 | [Homepage](https://github.com/bhaoo/endfield-gacha) |
 | [endfield-logs](https://github.com/kiro5678/kirobucket/blob/master/bucket/endfield-logs.json) | 1.2.1 | 226.2 MiB | 2026-04-22 | "Arknights: Endfield" combat analysis tool based on NpCup packet capture analysis | [Homepage](https://github.com/deepdarkssj/ZMDLogs) |
@@ -771,7 +775,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [pake-youtubemusic](https://github.com/kiro5678/kirobucket/blob/master/bucket/pake-youtubemusic.json) | 3.18.0 | 64bit: 3.8 MiB | 2026-11-04 | Pake-generated desktop wrapper for YouTube Music. | [Homepage](https://music.youtube.com/) |
 | [audify](https://github.com/kiro5678/kirobucket/blob/master/bucket/audify.json) | 1.0.3 | 64bit: 26.0 MiB | 2026-11-26 | Offline audio sample and music library manager with waveform editing and local AI tagging. | [Homepage](https://github.com/saimdeniz/audify) |
 | [ytm-rs](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytm-rs.json) | 0.4.0 | 16.2 MiB | 2026-11-25 | Native YouTube Music desktop player with synchronized lyrics, downloads, and system media controls. | [Homepage](https://github.com/grapedjuice/ytm-rs) |
-| [audiofork](https://github.com/kiro5678/kirobucket/blob/master/bucket/audiofork.json) | 0.1.1 | 2.1 MiB | 2026-12-10 | Lightweight desktop audio player for Windows. | [Homepage](https://github.com/VimukthiPramudantha/AudioFork) |
+| [audiofork](https://github.com/kiro5678/kirobucket/blob/master/bucket/audiofork.json) | 0.1.1 | 2.1 MiB | 2026-12-10 | Per-application audio routing utility for Windows. | [Homepage](https://github.com/VimukthiPramudantha/AudioFork) |
 
 ## Network & DNS
 
@@ -1314,6 +1318,7 @@ Software that requires a paid license or subscription for its intended use.
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [phone-backup](https://github.com/kiro5678/kirobucket/blob/master/bucket/phone-backup.json) | 2.1.0 | 22.0 MiB | 2026-12-11 | Windows app for backing up and restoring Android phones over USB, Wi-Fi or MTP. | [Homepage](https://github.com/mitunmanav/phone-backup) |
 | [qurbspace](https://github.com/kiro5678/kirobucket/blob/master/bucket/qurbspace.json) | 0.2.0-beta.11 | 9.7 MiB | 2026-11-15 | End-to-end encrypted file sharing, synchronization, and phone-to-computer backups. | [Homepage](https://github.com/saqibsiddiq/QurbSpace) |
 | [Auslogics-bitreplica](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-bitreplica.json) | 2.6.0.3 | 13.7 MiB | 2026-05-19 | File backup and synchronization utility | [Homepage](https://www.bitreplica.com/download/) |
 | [backup-start-menu-layout](https://github.com/kiro5678/kirobucket/blob/master/bucket/backup-start-menu-layout.json) | 1.6 | 987.9 KiB | 2024-07-27 | A simple app that allows users to backup and restore their StartMenu layout. | [Homepage](https://www.sordum.org/backup-start-menu-layout) |
