@@ -115,19 +115,7 @@
 
 - **Munder Difflin — Review:** the current `main` branch identifies the project as v0.6.0 and its README says public releases ship as source code. The latest prebuilt Windows assets that could be verified are from v0.5.5 (2026-10-01), which is behind the current source. A Windows source build requires Node 22 and a C/C++ toolchain for the native `node-pty` dependency, plus a separately installed and authenticated agent CLI. Do not package the older v0.5.5 binary as current or claim a source build is portable before a Windows build, launch, and Scoop lifecycle are verified. Evidence: [current README](https://github.com/HarnessMD/munder-difflin/blob/main/README.md), [current package metadata](https://github.com/HarnessMD/munder-difflin/blob/main/package.json), [v0.5.5 release](https://github.com/HarnessMD/munder-difflin/releases/tag/v0.5.5).
 
-
-
 Review and unavailable projects are tracked in the separate [Manifest Review and Unavailable Projects](manifest-review.md) document.
-
-## Nuvio Desktop 0.1.44-beta — Windows MSI extraction
-
-- **Source:** [NuvioMedia/NuvioDesktop](https://github.com/NuvioMedia/NuvioDesktop), tag `0.1.44-beta` (published 2026-12-14). Upstream describes this as beta software and publishes a Windows x64 MSI only; no portable ZIP is attached.
-- **Official asset:** `Nuvio-Windows-x64-0.1.44-beta.msi` (213,779,304 bytes; approximately 203.8 MiB). SHA-256: `667d9b4246a810bc6fb9d34fb5423cd0c8f458e5e81cbbadf4bf62509903b8d5`. GitHub release metadata publishes this digest. The upstream release inspection report records `MSI_SIGNATURE_STATUS=NotSigned`; the pinned SHA-256 provides integrity verification, not publisher code-signing.
-- **Extraction:** the manifest uses Scoop's built-in `Expand-MsiArchive` administrative extraction and `extract_dir: Nuvio`. It does not execute the MSI installation, register an MSI uninstall entry, or run the vendor installer. The upstream release workflow's MSI extraction report lists the app launcher, app JAR, bundled Java runtime, and Windows native dependencies under the `Nuvio` payload. See [upstream release workflow run 49386735751](https://github.com/NuvioMedia/NuvioDesktop/actions/runs/49386735751).
-- **Persistence:** the `Nuvio.cmd` launcher sets `APPDATA` and `LOCALAPPDATA` to the app's `Roaming` and `Local` folders, both managed by Scoop `persist`. Native Windows player/WebView2 code obtains the real Windows LocalAppData folder directly, so the manifest creates a guarded `%LOCALAPPDATA%\\Nuvio` junction to `persist\\nuvio-desktop\\Local\\Nuvio`. On uninstall, `pre_uninstall` removes only the junction identified by the manifest's marker; the persisted files remain. A pre-existing non-empty `%LOCALAPPDATA%\\Nuvio` directory is left untouched rather than moved or overwritten.
-- **Testing:** [Nuvio Desktop Scoop portable test run 49555415093](https://github.com/kiro5678/kirobucket/actions/runs/49555415093) passed on Windows. It checked `checkver` and forced autoupdate hash generation, extracted the MSI, verified `Nuvio.exe`, the desktop JAR, bundled `jvm.dll`, shim and shortcut, checked that no MSI uninstall registration was created, ran a launch smoke test, and verified that Scoop uninstall removed its junction while preserving the persisted data.
-- **Update behavior:** Nuvio's built-in Windows updater launches `msiexec /i` with the downloaded publisher MSI. That path can create a separate installer-managed copy outside Scoop. The bucket manifest therefore directs users to update through Scoop.
-- **Remaining runtime review:** the smoke test confirms the executable starts and remains alive briefly; it does not validate user-provided source configuration, authentication, browsing/search, actual stream playback, subtitles, downloads, or all integrations. These remain outside the automated package lifecycle test.
 
 ## General official references
 

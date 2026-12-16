@@ -106,4 +106,4 @@ This table lists only manifests classified as Nonportable, grouped by installer/
 
 | Destination | Contents |
 | --- | --- |
-| [Manifest review records](../manifests/manifest-review-portability-records.md) | Review notes and candidate decisions moved from this document. |
+| [Portability records by date](../manifests/README.md) | Browse all dated investigation logs; undated notes and general rules are also indexed there. |
