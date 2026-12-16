@@ -12,9 +12,9 @@ Unified support repository for [kirobucket](https://github.com/kiro5678/kirobuck
 
 - [Manifest report index](manifests/README.md)
 - [Historical and manually curated reports](manifests/)
-- [Workflow run reports](manifests/runs/)
+- [Dated workflow reports](manifests/)
 
-New persistent reports are stored under `manifests/runs/<run-id>/` on this repository's `main` branch. Each run uses its own directory so reports are not overwritten. Short-lived diagnostics remain in GitHub Actions Artifacts.
+Persistent reports are grouped into one `manifests/YYYY-MM-DD-logs.md` file per Cairo calendar date. Multiple project and workflow results from the same date are appended as sections in that daily file; short-lived diagnostics remain in GitHub Actions Artifacts.
 
 ## Source of truth and automation
 
