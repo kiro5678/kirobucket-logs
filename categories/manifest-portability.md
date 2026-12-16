@@ -13,7 +13,7 @@
 <a id="all-bucket-manifests-by-installer-type"></a>
 ## Portable and Nonportable manifests grouped by installer type
 
-Each installer type appears once. Manifests are grouped under Portable or Nonportable; items awaiting verification remain in [Manifest Review](../docs/manifest-review.md).
+Each installer type appears once. Manifests are grouped under Portable or Nonportable; items awaiting verification remain in [Manifest Review](manifest-review.md).
 
 | Portable manifests (1762) | Nonportable manifests (17) | Installer Type |
 | --- | --- | --- |
