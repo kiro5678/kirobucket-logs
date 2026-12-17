@@ -50,3 +50,33 @@ This report supplements [the 2026-12-16 review](reviewed-github-projects-2026-12
 
 No second manifest was created for projects already present in KiroBucket. The previously reviewed matches include FoliCon (a different Windows project from the submitted macOS repository), FolderHeat, FolderHighlight, FolderHue, FolderTintCM, Folder Colorizer, the developer-specific Folder Icon Maker, Icona, IconMorph, LIBENS Icon Changer, IconPicker, SideWidget, Sidelight, Windows Folder Icon Tool, RcloneExplorer, and CursorPack. See the [2026-12-16 project review](reviewed-github-projects-2026-12-16.md) for the exact manifest paths and portability notes.
 
+
+## Requested desktop and wallpaper projects — 2026-12-17
+
+### Added or updated in KiroBucket
+
+| Project | Result |
+| --- | --- |
+| [itsALONE/OurWallpaper](https://github.com/itsALONE/OurWallpaper) | Added as [OurWallpaper](https://github.com/kiro5678/kirobucket/blob/master/bucket/OurWallpaper.json) 1.0.15. The official Windows x64 ZIP passed integrity and extraction tests; ourwallpaper.exe is in the archive root. Classified Portable. |
+| [npd1987/MaGrouper-Windows-Taskbar-Groups](https://github.com/npd1987/MaGrouper-Windows-Taskbar-Groups) | Added the free Classic 2.1.99 release as [MaGrouper](https://github.com/kiro5678/kirobucket/blob/master/bucket/MaGrouper.json). Detect It Easy identified Inno Setup. Scoop innosetup extraction installed innounp and extracted the package without running vendor setup; the verified executable is TaskbarGroups.App.exe. Classified Portable. The newer 2.2.x edition is paid and was not selected. |
+| [adam0307a/DiyarDesk](https://github.com/adam0307a/DiyarDesk) | Added [DiyarDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/DiyarDesk.json) 0.5.8 using the official x64 NSIS installer, with /D=$dir. Classified Nonportable: default WebView2 mode requires the runtime, which setup installs when missing; setup also writes user-level shortcut, uninstall and preset-association registrations. The optional Rust/OpenGL mode does not replace default installation requirements. |
+| [sameraskar/Rusty-Muse](https://github.com/sameraskar/Rusty-Muse) | Updated existing [muse-wrapper](https://github.com/kiro5678/kirobucket/blob/master/bucket/muse-wrapper.json) 1.1.6. Fixed renamed upstream repository, correct Muse_1.1.6_x64-setup.exe filename and NSIS arguments. Removed the post_install hook that changed user config to disable app updates. Classified Nonportable because Tauri NSIS handles WebView2 Runtime bootstrap when missing. |
+| [joselyky/Wingetix](https://github.com/joselyky/Wingetix) | Kept existing [wingetix](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingetix.json) 1.3.1 and added GitHub release-digest retrieval to autoupdate.hash. Official self-extracting NSIS package contains app-64.7z; existing Scoop hook extracts and validates Wingetix.exe and resources/app.asar. Classified Portable. |
+
+### Not added
+
+| Project | Finding | Decision |
+| --- | --- | --- |
+| [3otxe/taqueria](https://github.com/3otxe/taqueria) | Official setup is a Rust executable, not an archive or recognized Inno/NSIS package. Source fixes destination at %LOCALAPPDATA%\\Programs\\taqueria, creates shortcuts and uninstall registration, and exposes no documented silent/custom-path mode. | Not added. It cannot be installed inside Scoop's managed app directory through a supported unattended command; no portable app EXE release is published. |
+
+### Windows and cross-platform status
+
+All six projects have a Windows build or Windows release asset. DiyarDesk also supports Linux, macOS and Android tablets; it is not a non-Windows-only project. No submitted project required a separate non-Windows-only exclusion note.
+
+### Verification
+
+- Windows inspection workflow verified all six official release SHA-256 values and identified installer types using Detect It Easy.
+- Scoop 0.6.0 successfully extracted MaGrouper Classic via innosetup: true and found TaskbarGroups.App.exe.
+- The OurWallpaper ZIP passed 7-Zip integrity testing and extracted with its main executable at the archive root.
+- The dedicated Scoop lifecycle workflow was extended to install and verify the five manifest entries, including files and Start Menu shortcuts, and uninstall them afterward.
+- PR: [kirobucket #488](https://github.com/kiro5678/kirobucket/pull/488).
