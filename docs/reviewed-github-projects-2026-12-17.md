@@ -92,3 +92,28 @@ All six projects have a Windows build or Windows release asset. DiyarDesk also s
 - Win 11 Folder Colors uses Scoop-managed Python 3.12 and Resource Hacker. Its color-change operation is user-triggered, elevated and modifies the protected Windows folder-resource file; installation itself does not modify Windows system files.
 - Both manifests passed official-source archive integrity/extraction, pinned SHA-256, Checkver, autoupdate, Windows Scoop install, executable/runtime or palette checks, shortcut checks and clean uninstall. Full patching of the protected Windows resource was intentionally not executed.
 - The functional category is the existing **Windows Customization** category. Content repositories such as `folderskin-community` and `png-convert-icons` remain non-app assets, not standalone Scoop manifests.
+
+## Two Inkwell Markdown editors — 2026-12-17
+
+The two submitted GitHub URLs are separate Windows desktop applications with the same project name. Both were added as portable Scoop manifests, using developer-qualified manifest filenames to avoid a name collision.
+
+| Project | Manifest | Version | Windows package |
+| --- | --- | --- | --- |
+| [coros-hq/inkwell](https://github.com/coros-hq/inkwell) | [inkwell-coros-hq](https://github.com/kiro5678/kirobucket/blob/master/bucket/inkwell-coros-hq.json) | 3.2.1 | Official portable ZIP; Scoop extracts `inkwell-portable` and persists the adjacent `data` directory. |
+| [4worlds4w-svg/inkwell](https://github.com/4worlds4w-svg/inkwell) | [inkwell-4worlds4w-svg](https://github.com/kiro5678/kirobucket/blob/master/bucket/inkwell-4worlds4w-svg.json) | 1.5.2 | Official Windows x64 ZIP; copied from the existing [Scoop Extras manifest](https://github.com/ScoopInstaller/Extras/blob/master/bucket/inkwell.json). |
+
+### Manifest and package verification
+
+- `inkwell-coros-hq` uses `inkwell_v3.2.1_x64-portable.zip`, SHA-256 `ef88c2d31f6ae6ec0b2c5a16947671d5cf5c8b44c376711369b32a10ae50f5b2`.
+- `inkwell-4worlds4w-svg` uses `inkwell-windows-x64-v1.5.2.zip`, SHA-256 `6aa670696ec22da09e67d262c61a85e439a2ca470bfa182ac6469c04cfd0d797`.
+- Both manifests include GitHub Checkver, autoupdate URLs, release-API JSONPath SHA-256 extraction, and distinct Start Menu shortcuts.
+- The pull-request archive validator downloaded both ZIPs, confirmed both SHA-256 values, confirmed the second archive's `inkwell.exe` shortcut target and the first archive's `inkwell-portable` extraction directory and executable path; zero archive failures.
+- Forced Scoop autoupdate validation exercised both update paths and extracted the exact matching SHA-256 value from each GitHub release API response; zero failures.
+- PR validation reported `Lint`, `Description`, `License`, `Hashes`, `Checkver`, `Autoupdate`, and `Autoupdate Hash Extraction` as true for both manifests.
+- [kirobucket PR #491](https://github.com/kiro5678/kirobucket/pull/491) was merged with squash commit [`b7e9e012e03ed7e6c0de87d7ec243d6f8017243a`](https://github.com/kiro5678/kirobucket/commit/b7e9e012e03ed7e6c0de87d7ec243d6f8017243a).
+- [Post-merge archive validation](https://github.com/kiro5678/kirobucket/actions/runs/49962001374) passed. The full [Manifest Pipeline](https://github.com/kiro5678/kirobucket/actions/runs/49962001518), including the real Scoop install lifecycle, was still running when this log entry was written; no full install/uninstall success is claimed here.
+
+### Category and platform coverage
+
+- Both manifests are assigned to the existing **Notes & Knowledge** category.
+- Both projects publish Windows builds and also support macOS/Linux. Neither is a non-Windows-only project, so no platform exclusion note is required.
