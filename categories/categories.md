@@ -32,10 +32,11 @@
 | Network Security | 12 | [View](#network-security) |
 | Notch | 58 | [View](#notch) |
 | Notes & Knowledge | 28 | [View](#notes-knowledge) |
+| Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 139 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
-| Productivity & Launchers | 42 | [View](#productivity-launchers) |
+| Productivity & Launchers | 36 | [View](#productivity-launchers) |
 | Security | 47 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 36 | [View](#storage-disk-tools) |
@@ -1208,12 +1209,19 @@ Software that requires a paid license or subscription for its intended use.
 | [winpinmenu](https://github.com/kiro5678/kirobucket/blob/master/bucket/winpinmenu.json) | 0.1.1 | 64bit: 334.2 KiB / 32bit: 282.0 KiB / arm64: 313.3 KiB | 2024-12-12 | Portable menu for pinning folders and Quick Launch-style menus to the Windows taskbar. | [Homepage](https://github.com/hatelamers/WinPinMenu) |
 | [wox](https://github.com/kiro5678/kirobucket/blob/master/bucket/wox.json) | 2.4.8 | 64bit: 61.8 MiB | 2026-10-31 | A fully native, open-source launcher for Windows, macOS, and Linux. | [Homepage](https://github.com/Wox-launcher/Wox) |
 | [kostricani-orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json) | 0.3.0 | 96.0 MiB | — | Windows launcher for organizing application shortcuts and launching desktop programs. | [Homepage](https://kostricani.com/orbit/) |
-| [macro-deck](https://github.com/kiro5678/kirobucket/blob/master/bucket/macro-deck.json) | 3.1.2 | 64bit: 110.1 MiB | 2026-12-10 | Turns a Windows PC into a customizable remote macro pad. | [Homepage](https://github.com/Macro-Deck-App/Macro-Deck) |
-| [NumpadControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumpadControl.json) | 1.0.4 | 64bit: 31.9 MiB | 2026-11-27 | Turns a USB numeric keypad into a customizable control deck for shortcuts, macros and OBS. | [Homepage](https://github.com/youssefahmed2017/numpad-control) |
-| [StreamNumDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/StreamNumDeck.json) | 1.4.5 | 64bit: 6.1 MiB | 2026-11-06 | Turns a numeric keypad into a layered Stream Deck-style controller for OBS, audio, macros and profiles. | [Homepage](https://github.com/nikartom/StreamNumDeck) |
+
+## Numpad & Macro Controllers
+
+Utilities that turn numeric keypads, keyboards, or dedicated macro pads into programmable shortcut and action controllers.
+
+| Manifest | Version | Size | Program Update | Description | Homepage |
+| --- | --- | --- | --- | --- | --- |
 | [BindBoard](https://github.com/kiro5678/kirobucket/blob/master/bucket/BindBoard.json) | 1.0.8 | 64bit: 23.3 MiB | 2026-10-23 | Assign actions and shortcuts to one or more physical keyboards, including external numpads. | [Homepage](https://github.com/Mark-mark-228/BindBoard) |
+| [macro-deck](https://github.com/kiro5678/kirobucket/blob/master/bucket/macro-deck.json) | 3.1.2 | 64bit: 110.1 MiB | 2026-12-10 | Turns a Windows PC into a customizable remote macro pad. | [Homepage](https://github.com/Macro-Deck-App/Macro-Deck) |
 | [NumberDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumberDeck.json) | 1.1 | 64bit: 10.8 MiB | 2025-02-02 | Converts a numeric keypad into a customizable Stream Deck-style controller with OBS, shortcuts and a soundboard. | [Homepage](https://github.com/ab-muhammad-hamza/NumberDeck) |
 | [NumDeck](https://github.com/kiro5678/kirobucket/blob/master/deprecated/numdeck.json) | 3.2.0 (deprecated) | ZIP: 9.8 MiB | 2026-11-29 | **Deprecated:** Free Windows numpad macro controller; Portable EXE is inside a temporary GitHub Actions artifact ZIP that expires on 2027-02-27. | [Homepage](https://github.com/Naveen-io/NumDeck) |
+| [NumpadControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumpadControl.json) | 1.0.4 | 64bit: 31.9 MiB | 2026-11-27 | Turns a USB numeric keypad into a customizable control deck for shortcuts, macros and OBS. | [Homepage](https://github.com/youssefahmed2017/numpad-control) |
+| [StreamNumDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/StreamNumDeck.json) | 1.4.5 | 64bit: 6.1 MiB | 2026-11-06 | Turns a numeric keypad into a layered Stream Deck-style controller for OBS, audio, macros and profiles. | [Homepage](https://github.com/nikartom/StreamNumDeck) |
 
 ## Security
 
