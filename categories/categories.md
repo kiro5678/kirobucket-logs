@@ -1097,6 +1097,8 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [mole](https://github.com/kiro5678/kirobucket/blob/master/bucket/mole.json) | 1.46.0 | 64bit: 4.4 MiB | 2026-11-18 | Windows CLI for cleaning caches, uninstalling applications, optimizing the system, analyzing disk usage, and checking live status. | [Homepage](https://github.com/tw93/Mole/tree/windows) |
 | [tasketpp](https://github.com/kiro5678/kirobucket/blob/master/bucket/tasketpp.json) | 3.1 | 12.9 MiB | 2026-11-14 | Portable Windows automation for scheduled tasks, keystrokes, paste actions, cursor movements and system commands. | [Homepage](https://github.com/AmirHammouteneEI/ScheduledPasteAndKeys) |
 | [clicky-windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/clicky-windows.json) | 1.6.0-preview | 191.2 MiB | 2026-10-26 | AI screen assistant for Windows with voice interaction, on-screen guidance and local-model support. | [Homepage](https://github.com/Bitshank-2338/clicky-windows) |
+| [folderskin](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderskin.json) | 0.1.14 | 64bit: 6.6 MiB | 2026-09-30 | Cross-platform folder icon customizer with community skins, photos, and AI-generated artwork. | [Homepage](https://github.com/prajwal-svm/folderskin) |
+
 ## Paid Software
 
 Software that requires a paid license or subscription for its intended use.
