@@ -1737,6 +1737,7 @@ Applications that organize dedicated workspaces for web apps, desktop projects, 
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [fluxdesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluxdesk.json) | 2.2.0-beta | 1.5 MiB | 2026-11-25 | Private Windows desktop workspace manager with native shell redirection, independent workspaces, and wallpaper support. | [Homepage](https://github.com/l1vensi/FluxDesk) |
 | [biscuit](https://github.com/kiro5678/kirobucket/blob/master/bucket/biscuit.json) | 2.2.1 | 64bit: 212.8 MiB | 2026-10-31 | Electron-based workspace browser for organizing web apps and tabs. | [Homepage](https://eatbiscuit.com/) |
 | [khaoyu-note](https://github.com/kiro5678/kirobucket/blob/master/bucket/khaoyu-note.json) | — | — | — | Local-first visual workspace for notes, boards, tables, kanban and drawings. | [Homepage](https://dezuhan.github.io/khaoyu-note/) |
 | [markra](https://github.com/kiro5678/kirobucket/blob/master/bucket/markra.json) | 2.14.1 | 13.5 MiB | 2026-10-30 | Cross-platform Markdown editor and workspace for local-first notes. | [Homepage](https://github.com/markrahq/markra) |
