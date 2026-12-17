@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 18 | [View](#browsers-communication) |
+| Browsers & Communication | 19 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 11 | [View](#cross-device-integration) |
@@ -42,16 +42,17 @@
 | Sync & Backup | 13 | [View](#sync-backup) |
 | System Monitoring & Hardware | 83 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
+| Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
 | Text Utilities | 14 | [View](#text-utilities) |
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 114 | [View](#windows-customization) |
+| Windows Customization | 116 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1443**
+**Total unique categorized manifests: 1447**
 
 ## Android & Device Tools
 
@@ -123,6 +124,7 @@
 | [zapzap](https://github.com/kiro5678/kirobucket/blob/master/bucket/zapzap.json) | 7.5.1 | 64bit: 195.5 MiB / arm64: 166.1 MiB | 2026-10-15 | Unofficial WhatsApp Web desktop client built with Python and PyQt6. | [Homepage](https://github.com/rafatosta/zapzap) |
 | [whatnext](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatnext.json) | 0.6.0 | — | — | Native Rust-based unofficial WhatsApp desktop client. | [Homepage](https://github.com/t3z4/whatNext) |
 | [FIG-Light](https://github.com/kiro5678/kirobucket/blob/master/bucket/FIG-Light.json) | 0.1.9 | 1.7 MiB | 2026-12-10 | Unofficial lightweight Windows client for Facebook and Instagram. | [Homepage](https://github.com/larpgod-bonjour/fig-light) |
+| [muse-wrapper](https://github.com/kiro5678/kirobucket/blob/master/bucket/muse-wrapper.json) | 1.1.6 | 2.6 MiB | 2026-12-16 | Unofficial Windows desktop client for muse.ai with tray controls, hotkeys and WebView2. | [Homepage](https://github.com/sameraskar/Rusty-Muse) |
 
 ## Clipboard Tools
 
@@ -1119,7 +1121,7 @@ Software that requires a paid license or subscription for its intended use.
 | [unigetui-portable](https://github.com/kiro5678/kirobucket/blob/master/bucket/unigetui-portable.json) | 2026.3.2 | 64bit: 51.4 MiB / arm64: 48.9 MiB | 2026-10-29 | GUI for the most common CLI package managers, such as WinGet, Scoop, Chocolatey, Pip, Npm, .NET Tool, PowerShell Gallery and more. | [Homepage](https://devolutions.net/unigetui/) |
 | [unigetuiglobal](https://github.com/kiro5678/kirobucket/blob/master/bucket/unigetuiglobal.json) | 2026.3.2 | 64bit: 51.4 MiB / arm64: 48.9 MiB | 2026-10-29 | UniGetUI package-manager GUI configured to keep settings and application data in the user's LocalAppData profile, outside the Scoop installation directory. | [Homepage](https://devolutions.net/unigetui/) |
 | [vovsoft-software-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-software-manager.json) | 1.3 | 5.2 MiB | 2026-09-23 | Portable edition of Vovsoft Software Manager. | [Homepage](https://vovsoft.com/software/software-manager/) |
-| [wingetix](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingetix.json) | 1.1.1 | 64bit: 72.8 MiB | 2026-11-09 | GUI for managing software updates and Windows utilities through WinGet. | [Homepage](https://github.com/joselyky/Wingetix) |
+| [wingetix](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingetix.json) | 1.3.1 | 74.7 MiB | 2026-12-13 | Windows GUI for managing software updates and system utilities through WinGet. | [Homepage](https://github.com/joselyky/Wingetix) |
 | [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json) | 0.5.5 | 15.8 MiB | 2026-12-10 | Fast, GPU-accelerated, open-source Windows app store built in Rust with GPUI. | [Homepage](https://github.com/dcryptoniun/AltairAppStore) |
 
 ## PDF & Documents
@@ -1427,6 +1429,12 @@ Software that requires a paid license or subscription for its intended use.
 | [win-compositor-guard](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-compositor-guard.json) | 1.1.2 | 511.0 KiB | 2026-12-08 | Windows compositor and input stability daemon that manages DWM scheduling, CPU affinity, and runaway threads. | [Homepage](https://github.com/LoreanXavier/WinCompositorGuard) |
 | [pchwmonitor](https://github.com/kiro5678/kirobucket/blob/master/bucket/pchwmonitor.json) | 1.6.4 | 64bit: 48.8 MiB | 2026-11-24 | Streams PC hardware and performance statistics to Android devices over local Wi-Fi. | [Homepage](https://github.com/Xeakaes/PcHWmonitor) |
 
+
+## Taskbar Groups
+
+| Manifest | Version | Size | Program Update | Description | Homepage |
+| --- | --- | --- | --- | --- | --- |
+| [MaGrouper](https://github.com/kiro5678/kirobucket/blob/master/bucket/MaGrouper.json) | 2.1.99 | 47.7 MiB | 2026-12-08 | Free Classic edition for grouping apps, folders, and files on the Windows 11 taskbar. | [Homepage](https://github.com/npd1987/MaGrouper-Windows-Taskbar-Groups) |
 ## Text-to-Speech (TTS)
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1620,6 +1628,9 @@ Software that requires a paid license or subscription for its intended use.
 | [icona](https://github.com/kiro5678/kirobucket/blob/master/bucket/icona.json) | 1.3.0 | 64bit: 50.1 MiB | 2026-11-29 | Portable folder icon, image conversion, audio-tagging, and batch rename utility. | [Homepage](https://github.com/AhmedRoza/icona) |
 | [folderhue](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhue.json) | 0.3.0 | 64bit: 4.9 MiB | 2026-12-10 | Local-first folder colours, custom icons, labels, batch styling, and undo. | [Homepage](https://github.com/RAJ-IITROORKEE/FolderHue) |
 | [iconmorph](https://github.com/kiro5678/kirobucket/blob/master/bucket/iconmorph.json) | 0.2.1 | 64bit: 2.8 MiB | 2026-11-27 | Native Windows folder and shortcut icon editor with images, characters, and GIF frames. | [Homepage](https://github.com/LoganthP/IconMorph) |
+| [OurWallpaper](https://github.com/kiro5678/kirobucket/blob/master/bucket/OurWallpaper.json) | 1.0.15 | 6.8 MiB | 2026-12-16 | Portable adaptive live wallpaper engine for Windows. | [Homepage](https://github.com/itsALONE/OurWallpaper) |
+| [DiyarDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/DiyarDesk.json) | 0.5.8 | 10.3 MiB | 2026-12-16 | Adaptive Windows desktop wallpaper engine with a native Rust and OpenGL renderer. | [Homepage](https://github.com/adam0307a/DiyarDesk) |
+
 ## Windows Privacy & Tweaks
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
