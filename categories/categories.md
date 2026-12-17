@@ -8,7 +8,7 @@
 | Browsers & Communication | 18 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 10 | [View](#cross-device-integration) |
+| Cross-Device Integration | 11 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
@@ -35,7 +35,7 @@
 | Other Utilities | 139 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
-| Productivity & Launchers | 37 | [View](#productivity-launchers) |
+| Productivity & Launchers | 41 | [View](#productivity-launchers) |
 | Security | 47 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 36 | [View](#storage-disk-tools) |
@@ -51,7 +51,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1438**
+**Total unique categorized manifests: 1443**
 
 ## Android & Device Tools
 
@@ -168,6 +168,7 @@
 | [bytedrop](https://github.com/kiro5678/kirobucket/blob/master/bucket/bytedrop.json) | 1.0.0 | 64bit: 27.7 MiB | 2026-11-14 | Browser-based file and clipboard transfer between a PC and phones or other devices over LAN, Mobile Hotspot, or a Cloudflare tunnel. | [Homepage](https://github.com/HusseinWalid48/ByteDrop) |
 | [airbridge](https://github.com/kiro5678/kirobucket/blob/master/bucket/airbridge.json) | 3.6.0 | 64bit: 174.3 MiB / arm64: 187.8 MiB | 2026-12-14 | Cross-device clipboard, file transfer, shared input, calls, notifications, and screen mirroring over a local network. | [Homepage](https://github.com/ShazanZaidii/AirBridge) |
 | [sidelight](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidelight.json) | 1.0.2 | 64bit: 18.1 MiB | 2026-12-16 | Windows app for sideloading and renewing apps on iPhone, iPad, and Apple TV. | [Homepage](https://github.com/second-light/Sidelight) |
+| [DroidDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/DroidDeck.json) | 1.16.0 | 64bit: — | 2026-12-14 | Uses an Android phone as a local-network Stream Deck for controlling a Windows PC. | [Homepage](https://github.com/ggfto/DroidDeck) |
 
 ## Desktop Docks
 
@@ -1206,6 +1207,10 @@ Software that requires a paid license or subscription for its intended use.
 | [wox](https://github.com/kiro5678/kirobucket/blob/master/bucket/wox.json) | 2.4.8 | 64bit: 61.8 MiB | 2026-10-31 | A fully native, open-source launcher for Windows, macOS, and Linux. | [Homepage](https://github.com/Wox-launcher/Wox) |
 | [kostricani-orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json) | 0.3.0 | 96.0 MiB | — | Windows launcher for organizing application shortcuts and launching desktop programs. | [Homepage](https://kostricani.com/orbit/) |
 | [macro-deck](https://github.com/kiro5678/kirobucket/blob/master/bucket/macro-deck.json) | 3.1.2 | 64bit: 110.1 MiB | 2026-12-10 | Turns a Windows PC into a customizable remote macro pad. | [Homepage](https://github.com/Macro-Deck-App/Macro-Deck) |
+| [NumpadControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumpadControl.json) | 1.0.4 | 64bit: — | 2026-11-27 | Turns a USB numeric keypad into a customizable control deck for shortcuts, macros and OBS. | [Homepage](https://github.com/youssefahmed2017/numpad-control) |
+| [StreamNumDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/StreamNumDeck.json) | 1.4.5 | 64bit: — | 2026-11-06 | Turns a numeric keypad into a layered Stream Deck-style controller for OBS, audio, macros and profiles. | [Homepage](https://github.com/nikartom/StreamNumDeck) |
+| [BindBoard](https://github.com/kiro5678/kirobucket/blob/master/bucket/BindBoard.json) | 1.0.8 | 64bit: — | 2026-10-23 | Assign actions and shortcuts to one or more physical keyboards, including external numpads. | [Homepage](https://github.com/Mark-mark-228/BindBoard) |
+| [NumberDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumberDeck.json) | 1.1 | 64bit: — | 2025-02-02 | Converts a numeric keypad into a customizable Stream Deck-style controller with OBS, shortcuts and a soundboard. | [Homepage](https://github.com/ab-muhammad-hamza/NumberDeck) |
 
 ## Security
 
