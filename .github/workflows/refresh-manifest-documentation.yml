@@ -7,6 +7,7 @@ on:
     paths:
       - "docs/**"
       - "categories/categories.md"
+      - "categories/categories Developer Index.md"
       - "categories/manifest-portability.md"
       - "categories/manifest-portability-nonportable.md"
 
