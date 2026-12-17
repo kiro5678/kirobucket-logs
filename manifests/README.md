@@ -27,7 +27,7 @@ All dated reports are grouped into **one file per calendar date**. Reports from 
 - [2026-12-13](2026-12-13-logs.md) — portability records and two installer probes. The probe files do not state their original inspection date, so they are grouped here by their archive commit date.
 - [2026-12-15](2026-12-15-logs.md) — portability records and manifest review.
 - [2026-12-16](2026-12-16-logs.md)
-- [2026-12-17](2026-12-17-logs.md) — FolderSkin manifest PR #486, Windows lifecycle validation, and candidate review.
+- [2026-12-17](2026-12-17-logs.md) — FolderSkin manifest PR #486, deck-control and desktop app batches, Windows lifecycle validation, and folder-icon project review.
 
 ## Undated records
 
