@@ -35,7 +35,7 @@
 | Other Utilities | 139 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
-| Productivity & Launchers | 41 | [View](#productivity-launchers) |
+| Productivity & Launchers | 42 | [View](#productivity-launchers) |
 | Security | 47 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 36 | [View](#storage-disk-tools) |
@@ -1213,6 +1213,7 @@ Software that requires a paid license or subscription for its intended use.
 | [StreamNumDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/StreamNumDeck.json) | 1.4.5 | 64bit: 6.1 MiB | 2026-11-06 | Turns a numeric keypad into a layered Stream Deck-style controller for OBS, audio, macros and profiles. | [Homepage](https://github.com/nikartom/StreamNumDeck) |
 | [BindBoard](https://github.com/kiro5678/kirobucket/blob/master/bucket/BindBoard.json) | 1.0.8 | 64bit: 23.3 MiB | 2026-10-23 | Assign actions and shortcuts to one or more physical keyboards, including external numpads. | [Homepage](https://github.com/Mark-mark-228/BindBoard) |
 | [NumberDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/NumberDeck.json) | 1.1 | 64bit: 10.8 MiB | 2025-02-02 | Converts a numeric keypad into a customizable Stream Deck-style controller with OBS, shortcuts and a soundboard. | [Homepage](https://github.com/ab-muhammad-hamza/NumberDeck) |
+| [NumDeck](https://github.com/kiro5678/kirobucket/blob/master/deprecated/numdeck.json) | 3.2.0 (deprecated) | ZIP: 9.8 MiB | 2026-11-29 | **Deprecated:** Free Windows numpad macro controller; Portable EXE is inside a temporary GitHub Actions artifact ZIP that expires on 2027-02-27. | [Homepage](https://github.com/Naveen-io/NumDeck) |
 
 ## Security
 
