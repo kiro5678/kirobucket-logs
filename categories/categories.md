@@ -19,7 +19,7 @@
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
 | File Management | 79 | [View](#file-management) |
 | File Managers & Explorers | 18 | [View](#file-managers-explorers) |
-| Folder & Icon Customization | 19 | [View](#folder-icon-customization) |
+| Folder & Icon Customization | 21 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
 | Forensics & Diagnostics | 38 | [View](#forensics-diagnostics) |
 | Game-Specific Tools | 6 | [View](#game-specific-tools) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1448**
+**Total unique categorized manifests: 1450**
 
 ## Android & Device Tools
 
@@ -518,9 +518,11 @@ Tools for creating, applying, colouring, and managing Windows folder and file ic
 | [folderheat](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderheat.json) | 1.0.0 | 64bit: 0.2 MiB | 2026-10-09 | Folder icons shift color based on how frequently they are opened. | [Homepage](https://github.com/iAlturki/FolderHeat) |
 | [folderhighlight](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhighlight.json) | 1.0 | 64bit: 0.4 MiB | 2026-10-13 | Portable utility to color and annotate Windows folders from Explorer's context menu. | [Homepage](https://github.com/L-at-nnes/FolderHighlight) |
 | [folderhue](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderhue.json) | 0.3.0 | 64bit: 4.9 MiB | 2026-12-10 | Local-first folder colours, custom icons, labels, batch styling, and undo. | [Homepage](https://github.com/RAJ-IITROORKEE/FolderHue) |
+| [foldermarker](https://github.com/kiro5678/kirobucket/blob/master/bucket/foldermarker.json) | 3.1.2 | 64bit: 51.0 MiB | 2026-12-16 | Folder colors, custom icons, and current-user Explorer actions. | [Homepage](https://github.com/ZetlHNem/FolderMarker) |
 | [folderpainter-sizwinz](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderpainter-sizwinz.json) | 0.2.5 | 5.3 MiB | 2026-12-08 | Modern Windows folder icon customization studio. | [Homepage](https://github.com/sizwinz/FolderPainter) |
 | [folderskin](https://github.com/kiro5678/kirobucket/blob/master/bucket/folderskin.json) | 0.1.14 | 64bit: 6.6 MiB | 2026-09-30 | Cross-platform folder icon customizer with community skins, photos, and AI-generated artwork. | [Homepage](https://github.com/prajwal-svm/folderskin) |
 | [foldertintcm](https://github.com/kiro5678/kirobucket/blob/master/bucket/foldertintcm.json) | 0.3.1 | 64bit: 0.9 MiB | 2026-10-17 | Per-user MSI adds a FolderTintCM Explorer context menu for changing Windows folder colours. | [Homepage](https://foldertintcm.github.io/) |
+| [foldicon](https://github.com/kiro5678/kirobucket/blob/master/bucket/foldicon.json) | 1.0.0 | 64bit: 67.7 MiB / arm64: 65.4 MiB | 2026-11-05 | Windows folder and drive icon picker with a built-in Fluent icon library. | [Homepage](https://github.com/EasyXploit/Foldicon) |
 | [FoliCon](https://github.com/kiro5678/kirobucket/blob/master/bucket/FoliCon.JSON) | 5.4 | 64bit: 17.1 MiB | 2026-12-08 | Folder icon customizer for movies, TV shows, music, games, anime, and books. | [Homepage](https://github.com/DineshSolanki/FoliCon) |
 | [icon-picker](https://github.com/kiro5678/kirobucket/blob/master/bucket/icon-picker.json) | 0.4.0 | 64bit: 96.0 MiB | 2026-10-20 | Find suitable icons inside folders and apply them individually or in batches. | [Homepage](https://github.com/Fuzen777/IconPicker) |
 | [icona](https://github.com/kiro5678/kirobucket/blob/master/bucket/icona.json) | 1.3.0 | 64bit: 50.1 MiB | 2026-11-29 | Portable folder icon, image conversion, audio-tagging, and batch rename utility. | [Homepage](https://github.com/AhmedRoza/icona) |
