@@ -7,8 +7,6 @@ on:
     paths:
       - "docs/**"
       - "categories/categories.md"
-      - "categories/categories Developer Index.md"
-      - "categories/manifest-portability.md"
       - "categories/manifest-portability-nonportable.md"
 
 permissions:
@@ -25,8 +23,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "${HEAD_COMMIT_MESSAGE}" == "docs: update manifest views" ]]; then
-            echo "Generated manifest-view commit detected; no redispatch is needed."
+          if [[ "${HEAD_COMMIT_MESSAGE}" == "categories: update manifest views" ]]; then
+            echo "Generated category-view commit detected; no redispatch is needed."
             exit 0
           fi
 
