@@ -8,7 +8,7 @@
 | Browsers & Communication | 19 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 11 | [View](#cross-device-integration) |
+| Cross-Device Integration | 12 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1447**
+**Total unique categorized manifests: 1448**
 
 ## Android & Device Tools
 
@@ -173,6 +173,7 @@
 | [airbridge](https://github.com/kiro5678/kirobucket/blob/master/bucket/airbridge.json) | 3.6.0 | 64bit: 174.3 MiB / arm64: 187.8 MiB | 2026-12-14 | Cross-device clipboard, file transfer, shared input, calls, notifications, and screen mirroring over a local network. | [Homepage](https://github.com/ShazanZaidii/AirBridge) |
 | [sidelight](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidelight.json) | 1.0.2 | 64bit: 18.1 MiB | 2026-12-16 | Windows app for sideloading and renewing apps on iPhone, iPad, and Apple TV. | [Homepage](https://github.com/second-light/Sidelight) |
 | [DroidDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/DroidDeck.json) | 1.16.0 | 64bit: 103.7 MiB | 2026-12-14 | Uses an Android phone as a local-network Stream Deck for controlling a Windows PC. | [Homepage](https://github.com/ggfto/DroidDeck) |
+| [vitral](https://github.com/kiro5678/kirobucket/blob/master/bucket/vitral.json) | 0.1.0-beta | 64bit: 10.1 MiB | 2026-12-12 | Turns phones, tablets, and browsers into extra displays for Windows and Linux PCs over Wi-Fi or USB-C. | [Homepage](https://vitral.sh) |
 
 ## Desktop Docks
 
