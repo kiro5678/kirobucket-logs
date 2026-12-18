@@ -128,6 +128,7 @@
 | [whatnext](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatnext.json) | 0.6.0 | — | — | Native Rust-based unofficial WhatsApp desktop client. | [Homepage](https://github.com/t3z4/whatNext) |
 | [FIG-Light](https://github.com/kiro5678/kirobucket/blob/master/bucket/FIG-Light.json) | 0.1.9 | 1.7 MiB | 2026-12-10 | Unofficial lightweight Windows client for Facebook and Instagram. | [Homepage](https://github.com/larpgod-bonjour/fig-light) |
 | [muse-wrapper](https://github.com/kiro5678/kirobucket/blob/master/bucket/muse-wrapper.json) | 1.1.6 | 2.6 MiB | 2026-12-16 | Unofficial Windows desktop client for muse.ai with tray controls, hotkeys and WebView2. | [Homepage](https://github.com/sameraskar/Rusty-Muse) |
+| [openwren](https://github.com/kiro5678/kirobucket/blob/master/bucket/openwren.json) | 0.2.1 | 64bit: 7.8 MiB | 2026-12-10 | Private desktop email client with encrypted local mail storage and optional AI writing tools. | [Homepage](https://github.com/VinceGHER/openwren) |
 
 ## Clipboard Tools
 
@@ -175,6 +176,7 @@
 | [sidelight](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidelight.json) | 1.0.2 | 64bit: 18.1 MiB | 2026-12-16 | Windows app for sideloading and renewing apps on iPhone, iPad, and Apple TV. | [Homepage](https://github.com/second-light/Sidelight) |
 | [DroidDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/DroidDeck.json) | 1.16.0 | 64bit: 103.7 MiB | 2026-12-14 | Uses an Android phone as a local-network Stream Deck for controlling a Windows PC. | [Homepage](https://github.com/ggfto/DroidDeck) |
 | [vitral](https://github.com/kiro5678/kirobucket/blob/master/bucket/vitral.json) | 0.1.0-beta | 64bit: 10.1 MiB | 2026-12-12 | Turns phones, tablets, and browsers into extra displays for Windows and Linux PCs over Wi-Fi or USB-C. | [Homepage](https://vitral.sh) |
+| [Solinear](https://github.com/kiro5678/kirobucket/blob/master/bucket/Solinear.json) | 0.3.0 | 64bit: 83.7 MiB | 2026-12-17 | Combines Moonlight, Apollo/Sunshine, and Tailscale for private-network remote desktop and game streaming. | [Homepage](https://github.com/v7ren/solinear) |
 
 ## Desktop Docks
 
@@ -507,6 +509,8 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 | [zexor](https://github.com/kiro5678/kirobucket/blob/master/bucket/zexor.json) | 1.16.0 | 63.9 MiB | 2026-10-04 | Visual Windows file manager with instant previews and the proprietary .zex container format. | [Homepage](https://github.com/metalbug/Zexor) |
 | [velofiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/velofiles.json) | 0.4.2 | 35.7 MiB | 2026-12-12 | Native Windows file explorer with tabs, dual panes, File Shelf, Git overlays, and search. | [Homepage](https://github.com/shixiaozhong/VeloFiles) |
 | [rclone-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json) | 5.5.1 | 64bit: 44.0 MiB | 2026-12-16 | Portable GUI for browsing, transferring, and syncing cloud storage through rclone. | [Homepage](https://jackpison.github.io/RcloneExplorer/) |
+| [swift-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/swift-explorer.json) | 0.10.0 | 64bit: 9.7 MiB | 2026-11-18 | Rust-based file manager designed to resemble Windows 11 File Explorer. | [Homepage](https://github.com/misutesu-desu/swift-explorer) |
+
 ## Folder & Icon Customization
 
 Tools for creating, applying, colouring, and managing Windows folder and file icons.
@@ -532,6 +536,7 @@ Tools for creating, applying, colouring, and managing Windows folder and file ic
 | [sordum-desktop-ini-editor](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-desktop-ini-editor.json) | 1.2 | 982.5 KiB | 2026-04-08 | A simple app that allows users to edit the desktop.ini file in thier folders. | [Homepage](https://www.sordum.org/desktop-ini-editor) |
 | [sordum-folder-painter](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-folder-painter.json) | 1.3 | 2.8 MiB | 2026-06-21 | Allows you to change the icon color of a chosen folder to any color you like | [Homepage](https://www.sordum.org/folder-painter) |
 | [windows-folder-icon-tool](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-folder-icon-tool.json) | 1.0.0 | 27.6 KiB | 2026-10-05 | PowerShell utility for setting and resetting Windows folder icons from Explorer. | [Homepage](https://github.com/Rk85783/windows-folder-icon-tool) |
+| [GlyphHue](https://github.com/kiro5678/kirobucket/blob/master/bucket/GlyphHue.json) | 1.0.0 | 64bit: 66.1 MiB | 2026-12-16 | Applies the Windows accent color to File Explorer icons and classic controls. | [Homepage](https://github.com/pietruh00s/GlyphHue) |
 
 ## Local File Sharing
 
@@ -986,6 +991,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [zinc](https://github.com/kiro5678/kirobucket/blob/master/bucket/zinc.json) | 2.0.1 | 37.2 MiB | 2026-10-23 | Offline-first notes app with local Wi-Fi sync between desktop and mobile. | [Homepage](https://zincnotes.com/) |
 | [znote](https://github.com/kiro5678/kirobucket/blob/master/bucket/znote.json) | 4.9.3 | 64bit: 224.9 MiB | 2026-09-14 | Markdown-based note-taking app for developers. | [Homepage](https://github.com/alagrede/znote-app) |
 | [stiki](https://github.com/kiro5678/kirobucket/blob/master/bucket/stiki.json) | 0.1.34 | 1.9 MiB | 2026-12-08 | Local sticky notes that appear from the edges of the desktop and can be pinned while working. | [Homepage](https://github.com/frypan05/Stiki-Releases) |
+| [BlocNote](https://github.com/kiro5678/kirobucket/blob/master/bucket/BlocNote.json) | 1.0.0 | 64bit: 92.2 MiB | 2026-12-03 | Windows text and Markdown editor with side-by-side preview and saved annotations. | [Homepage](https://github.com/patricks77/BlocNote) |
 
 ## Other Utilities
 
@@ -1159,6 +1165,7 @@ Software that requires a paid license or subscription for its intended use.
 | [vovsoft-software-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-software-manager.json) | 1.3 | 5.2 MiB | 2026-09-23 | Portable edition of Vovsoft Software Manager. | [Homepage](https://vovsoft.com/software/software-manager/) |
 | [wingetix](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingetix.json) | 1.3.1 | 74.7 MiB | 2026-12-13 | Windows GUI for managing software updates and system utilities through WinGet. | [Homepage](https://github.com/joselyky/Wingetix) |
 | [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json) | 0.5.5 | 15.8 MiB | 2026-12-10 | Fast, GPU-accelerated, open-source Windows app store built in Rust with GPUI. | [Homepage](https://github.com/dcryptoniun/AltairAppStore) |
+| [WinGetCatalogue](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinGetCatalogue.json) | 0.1.6 | 64bit: 40.9 MiB | 2026-12-03 | Desktop catalogue for exploring WinGet packages, categories, and installed software. | [Homepage](https://github.com/patricks77/WinGetCatalogue) |
 
 ## PDF & Documents
 
