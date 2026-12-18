@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 101 | [View](#windows-customization) |
+| Windows Customization | 102 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1448**
+**Total unique categorized manifests: 1449**
 
 ## Android & Device Tools
 
@@ -1560,6 +1560,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [dynamic](https://github.com/kiro5678/kirobucket/blob/master/bucket/dynamic.json) | 0.11.8 | 64bit: 412.3 MiB | 2026-12-07 | Windows 11 desktop assistant with Companion, Control Deck, and StandBy. | [Homepage](https://github.com/JustKoal/Dynamic-releases) |
 | [atrium-desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/atrium-desktop.json) | 3.2.0 | — | — | Native glass desktop shell for Windows 11 with a floating taskbar, Start menu, control center, notifications, and desktop widgets. | [Homepage](https://github.com/wynter-yaxley/atrium-desktop) |
 | [dosye](https://github.com/kiro5678/kirobucket/blob/master/bucket/dosye.json) | 1.1.0 | — | 2026-11-18 | Cross-platform folder icon designer and applicator with ICO and PNG export. | [Homepage](https://github.com/cleitinhodev/dosye) |
+| [EndTask10](https://github.com/kiro5678/kirobucket/blob/master/bucket/EndTask10.json) | 1 | 28.6 KiB | 2026-05-10 | Windows 10/11 taskbar hotkey utility that ends the app under the pointer with Ctrl+Shift+E. | [Homepage](https://github.com/mvxine/EndTask10) |
 | [win-11-folder-colors](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-11-folder-colors.json) | c36e37b | 0.9 MiB | 2026-10-01 | Recolors Windows 11 folder resources while preserving Explorer content thumbnails. | [Homepage](https://github.com/TriptoAfsin/win-11-folder-colors) |
 | [font-wizard](https://github.com/kiro5678/kirobucket/blob/master/bucket/font-wizard.json) | 6.0 | 42.6 MiB | 2026-11-20 | Windows 10 and 11 system UI font customization and restoration utility. | [Homepage](https://github.com/karnyadavdev/FontWizard) |
 | [meridian-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/meridian-shell.json) | 1.0-beta-1 | 3.5 MiB | 2026-11-16 | Windows 11 shell replacement with an alternative taskbar, Start menu, and file manager. | [Homepage](https://github.com/meridiandrive/Meridian-Shell) |
