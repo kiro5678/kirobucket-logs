@@ -72,4 +72,12 @@ This batch contains the nine links submitted on 2026-12-18. Six new manifests we
 - Nuvio-KE is recorded as Android TV-only and intentionally has no Scoop manifest.
 - Existing CoolDesk and Bevel95 manifests were retained rather than duplicated.
 
-The KiroBucket Manifest Pipeline will perform the Windows-side checks after the bucket PR is merged; no local archive extraction or Windows install result is claimed by this review before those Actions runs complete.
+### Validation results
+
+- [KiroBucket PR #504](https://github.com/kiro5678/kirobucket/pull/504) was squash-merged as commit [`d3a621f`](https://github.com/kiro5678/kirobucket/commit/d3a621fc9466b534ae71223819039d10d4b187fe).
+- [Manifest archive validation](https://github.com/kiro5678/kirobucket/actions/runs/50342134568) passed after correcting GlyphHue's `extract_dir` to `GlyphHue`.
+- [Scoop Autoupdate Validation](https://github.com/kiro5678/kirobucket/actions/runs/50342134466) passed for all six new manifests; all six forced update paths were exercised.
+- [Requested Manifest Scoop Installation Tests](https://github.com/kiro5678/kirobucket/actions/runs/50343556047) passed all six Windows Scoop installations. The workflow confirmed a non-empty installed file inventory and creation of the declared Start Menu shortcut for each manifest. File counts reported: BlocNote 526, Swift Explorer 3, OpenWren 5, WinGetCatalogue 309, GlyphHue 460, and Solinear 1,574.
+- The dedicated installation test installs each manifest but does not launch the applications or run `scoop uninstall`; uninstall behavior was therefore not verified by this run.
+- The repository's serial Manifest Pipeline could not dispatch its child `scoop-checkver-validation.yml` workflow because GitHub returned `403 API rate limit exceeded for installation` ([push run](https://github.com/kiro5678/kirobucket/actions/runs/50342420368)). Retrying the pipeline encountered the same limit. This was an Actions API dispatch failure, not a manifest failure. The direct reusable installation workflow was added and merged through [PR #506](https://github.com/kiro5678/kirobucket/pull/506), bypassing that dispatch dependency.
+- The generic PR file-detection workflow also encountered the same GitHub App installation rate limit on the original manifest PR; the later workflow PR's file detection succeeded.
