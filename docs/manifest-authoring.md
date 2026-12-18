@@ -1,7 +1,7 @@
 # دليل إنشاء وصيانة مانيفستات Scoop وتصنيف Portable / Nonportable
  اقرأ الدليل قبل بدء العمل. يجمع هذا الملف قواعد إنشاء المانيفستات، وأولوية Portable، وطرق استخراج المثبّتات، وتصنيف Portable / Nonportable / Review، والتحقق من التحديث والتثبيت والإزالة.
 
-للاطلاع على التصنيف الحالي لجميع مانيفستات `bucket/`، راجع [Manifest Portability Inventory](../categories/manifest-portability.md). يجب تحديث الـ Manifest Portability Inventory عند تغيير طريقة تنزيل أي برنامج أو استخراجه أو تثبيته أو تسجيل مكوناته.
+للاطلاع على التصنيف الحالي لجميع مانيفستات `bucket/`، راجع [Manifest Portability Inventory](../categories/manifest-portability.md). وتوجد قوائم الفهرسة المولّدة (`manifests*.md`) داخل `categories/` فقط؛ لا تُنسخ هذه القوائم إلى `docs/`. يجب تحديث الـ Manifest Portability Inventory عند تغيير طريقة تنزيل أي برنامج أو استخراجه أو تثبيته أو تسجيل مكوناته.
 
 ## 1. القواعد الأساسية لتصنيف قابلية النقل
 
