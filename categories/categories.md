@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 19 | [View](#browsers-communication) |
+| Browsers & Communication | 20 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 12 | [View](#cross-device-integration) |
@@ -17,7 +17,7 @@
 | Download Managers | 27 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
-| File Management | 79 | [View](#file-management) |
+| File Management | 80 | [View](#file-management) |
 | File Managers & Explorers | 18 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 19 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
@@ -26,7 +26,7 @@
 | Games & Game Utilities | 9 | [View](#games-game-utilities) |
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 66 | [View](#images-photos) |
-| Keyboard & Language | 20 | [View](#keyboard-language) |
+| Keyboard & Language | 21 | [View](#keyboard-language) |
 | Media & Audio/Video | 66 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 51 | [View](#network-dns) |
@@ -34,13 +34,13 @@
 | Notch | 58 | [View](#notch) |
 | Notes & Knowledge | 28 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
-| Other Utilities | 139 | [View](#other-utilities) |
+| Other Utilities | 140 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
 | Productivity & Launchers | 36 | [View](#productivity-launchers) |
-| Security | 47 | [View](#security) |
+| Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
-| Storage & Disk Tools | 36 | [View](#storage-disk-tools) |
+| Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
 | System Monitoring & Hardware | 83 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
@@ -107,6 +107,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [sidepanel-for-browsers](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidepanel-for-browsers.json) | 1.0.18 | 64bit: 72.4 MiB | 2026-12-17 | Native browser sidebar for web apps with persistent WebView2 sessions. | [Homepage](https://github.com/lucasgiusiano/SidePanel-for-Browsers) |
 | [duskbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/duskbox.json) | 0.6.0 | 64bit: 1.8 MiB | 2026-12-10 | Lightweight Windows desktop messenger for Facebook Messenger. | [Homepage](https://github.com/Kage-forge/DuskBox) |
 | [litechat](https://github.com/kiro5678/kirobucket/blob/master/bucket/litechat.json) | 0.2.0 | 342.3 KiB | 2026-11-19 | Lightweight Windows WhatsApp Web client with a system tray, notifications, and persistent sessions. | [Homepage](https://github.com/Casellus/LiteChat) |
 | [whatsappgo](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsappgo.json) | 0.1.21 | — | 2026-12-15 | Unofficial native WhatsApp desktop client for Windows, built with Qt 6 and a bundled Go backend. | [Homepage](https://github.com/shukiv/whatsappgo) |
@@ -396,6 +397,7 @@ Software for structured learning, tutoring, study planning, language practice, c
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [darter](https://github.com/kiro5678/kirobucket/blob/master/bucket/darter.json) | 0.6.4 | 1.1 MiB | 2026-12-18 | Fast parallel file-copy tool with Explorer context-menu integration and xxh3 verification. | [Homepage](https://github.com/Cukkoo12/Darter) |
 | [mesa](https://github.com/kiro5678/kirobucket/blob/master/bucket/mesa.json) | 0.1.3 | 64bit: 74.2 MiB | 2026-11-29 | Local semantic search across documents, images, audio, video, and code. | [Homepage](https://github.com/biantsh/mesa) |
 | [anything](https://github.com/kiro5678/kirobucket/blob/master/bucket/anything.json) | 0.4.2 | 25.8 MiB | 2026-12-09 | Desktop search for file names and file contents. | [Homepage](https://github.com/prash-p/anything) |
 | [winshun](https://github.com/kiro5678/kirobucket/blob/master/bucket/winshun.json) | 0.81.0 | 64bit: 60.2 MiB | 2026-12-10 | File, folder, and content search launcher with clipboard history. | [Homepage](https://github.com/LingCore/WinShun) |
@@ -715,6 +717,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [langosd](https://github.com/kiro5678/kirobucket/blob/master/bucket/langosd.json) | 1.0.0 | 525.0 KiB | 2026-12-18 | Shows the active keyboard input language in a small Windows overlay. | [Homepage](https://github.com/ginebrine-oss/LangOSD) |
 | [rswitcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/rswitcher.json) | 0.1.59 | 64bit: 5.8 MiB | 2026-11-26 | Lightweight automatic keyboard-layout switcher for Windows. | [Homepage](https://github.com/andrewchuev/rswitcher) |
 | [cwitcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/cwitcher.json) | 0.6.2 | 119.8 KiB | 2026-04-28 | Lightweight Windows tray utility for keyboard layout switching and text transformation. | [Homepage](https://github.com/Astrent-bear/Cwitcher) |
 | [double-keypress-monitor-thiojoe](https://github.com/kiro5678/kirobucket/blob/master/bucket/double-keypress-monitor-thiojoe.json) | 1.0.1 | 548.3 KiB | 2026-05-02 | Detect and log unintended rapid repeated keystrokes to measure keyboard chatter. | [Homepage](https://github.com/ThioJoe/Double-KeyPress-Monitor) |
@@ -988,6 +991,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [hitch](https://github.com/kiro5678/kirobucket/blob/master/bucket/hitch.json) | 0.2.3 | 64bit: 65.4 MiB | 2026-12-18 | Creates persistent Linux installations and Windows To Go drives from Windows. | [Homepage](https://github.com/hitch-os/hitch) |
 | [zeroconverter](https://github.com/kiro5678/kirobucket/blob/master/bucket/zeroconverter.json) | 0.2.3 | 64bit: 7.1 MiB | 2026-12-08 | Command-line file converter for Windows. | [Homepage](https://github.com/zerofoundry/ZeroConverter) |
 | [whatsapp-chat-exporter](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsapp-chat-exporter.json) | 0.14.0rc2 | — | 2026-11-14 | Command-line tool to parse Android and iOS WhatsApp backups and export chats to HTML and JSON. | [Homepage](https://github.com/KnugiHK/WhatsApp-Chat-Exporter) |
 | [ahk-tts](https://github.com/kiro5678/kirobucket/blob/master/bucket/ahk-tts.json) | 1.8 | — | — | AutoHotkey-based text-to-speech utility for Windows. | [Homepage](https://github.com/altbdoor/ahk-tts) |
@@ -1258,6 +1262,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.0.5 | 8.3 MiB | 2025-03-20 | Adds file-hash calculation and verification to Windows Explorer. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
 | [astel](https://github.com/kiro5678/kirobucket/blob/master/bucket/astel.json) | 26.11 | 878.7 KiB | 2026-10-10 | Encrypted password manager for Windows. | [Homepage](https://github.com/turkaysoft/astel) |
@@ -1324,6 +1329,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [diskspire](https://github.com/kiro5678/kirobucket/blob/master/bucket/diskspire.json) | 1.3.2 | 10.0 MiB | 2026-12-17 | Visualizes disk usage as a 3D city and replays folder growth. | [Homepage](https://github.com/ahmtsahin/DiskSpire) |
 | [roomy](https://github.com/kiro5678/kirobucket/blob/master/bucket/roomy.json) | 0.1.8 | — | 2026-12-15 | Windows disk-space analyzer and cleaner for temporary files, caches, large downloads, and unused data. | [Homepage](https://github.com/krezio/roomy) |
 | [installerclean](https://github.com/kiro5678/kirobucket/blob/master/bucket/installerclean.json) | 3.8.0 | 64bit: 5.7 MiB | 2026-11-23 | Safely removes orphaned Windows Installer files to reclaim disk space. | [Homepage](https://github.com/no-faff/InstallerClean) |
 | [Auslogics-disk-defrag](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-disk-defrag.json) | 12.3.0.1 | 25.6 MiB | 2026-08-03 | Auslogics Disk Defrag hard-drive defragmenter | [Homepage](https://www.auslogics.com/en/software/disk-defrag/) |
