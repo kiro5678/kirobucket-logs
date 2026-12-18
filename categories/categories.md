@@ -107,7 +107,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [sidepanel-for-browsers](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidepanel-for-browsers.json) | 1.0.18 | 64bit: 72.4 MiB | 2026-12-17 | Native browser sidebar for web apps with persistent WebView2 sessions. | [Homepage](https://github.com/lucasgiusiano/SidePanel-for-Browsers) |
+| [sidepanel-for-browsers](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidepanel-for-browsers.json) | 1.0.18 | 64bit: 72.4 MiB | 2026-12-17 | Desktop sidebar app for web apps with persistent Microsoft Edge WebView2 sessions. | [Homepage](https://github.com/lucasgiusiano/SidePanel-for-Browsers) |
 | [duskbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/duskbox.json) | 0.6.0 | 64bit: 1.8 MiB | 2026-12-10 | Lightweight Windows desktop messenger for Facebook Messenger. | [Homepage](https://github.com/Kage-forge/DuskBox) |
 | [litechat](https://github.com/kiro5678/kirobucket/blob/master/bucket/litechat.json) | 0.2.0 | 342.3 KiB | 2026-11-19 | Lightweight Windows WhatsApp Web client with a system tray, notifications, and persistent sessions. | [Homepage](https://github.com/Casellus/LiteChat) |
 | [whatsappgo](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsappgo.json) | 0.1.21 | — | 2026-12-15 | Unofficial native WhatsApp desktop client for Windows, built with Qt 6 and a bundled Go backend. | [Homepage](https://github.com/shukiv/whatsappgo) |
@@ -1262,7 +1262,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating and checking file hashes. | [Homepage](https://github.com/namazso/OpenHashTab) |
+| [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating file hashes and verifying checksum files on Windows. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
 | [astel](https://github.com/kiro5678/kirobucket/blob/master/bucket/astel.json) | 26.11 | 878.7 KiB | 2026-10-10 | Encrypted password manager for Windows. | [Homepage](https://github.com/turkaysoft/astel) |
