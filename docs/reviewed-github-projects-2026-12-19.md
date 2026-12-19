@@ -22,7 +22,7 @@ This review covers the five repositories submitted for Scoop manifest work. Four
 | Vantel | 2.1.2 | `Vantel-Setup.exe` | `f01a6d9d4a22293eb36e413c0834f5e77e027c9399ec40ed0fead0303670f4db` |
 | Handset Store | 1.0.1 | `handset-store-v1.0.1.apk` (Android only) | `81a798ea1ebe37003626f51cab2d7c9d4988d597fae2e9c9e17eba0a13a9d507` |
 
-All four Windows packages are classified Portable under the repository's portability rules: the Scoop installation does not run the vendor setup program, and program files are kept inside the Scoop app directory. External user-data paths for WinIsland are recorded separately. No manifest was created for the Android-only application.
+Huedra, Calculator, and Vantel are classified Portable. WinIsland's Inno Setup payload is extracted into Scoop without running the vendor installer, but its formal portability inventory remains Review until first-launch and runtime integrations are tested. Its optional desktop icon and post-install launch actions are skipped, and its installer script has no Registry section. No vendor installer is executed for these four packages. No manifest was created for the Android-only application.
 
 ## Duplicate review
 
