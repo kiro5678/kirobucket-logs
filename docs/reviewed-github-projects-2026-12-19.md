@@ -40,3 +40,28 @@ KiroBucket PR [#508](https://github.com/kiro5678/kirobucket/pull/508) was squash
 - [PR title validation](https://github.com/kiro5678/kirobucket/actions/runs/50488731939): passed.
 - [Pull Request Handler](https://github.com/kiro5678/kirobucket/actions/runs/50488731920): passed.
 - [Windows Scoop install/uninstall test](https://github.com/kiro5678/kirobucket/actions/runs/50488731929): passed. Eleven desktop apps installed and uninstalled; executable and shortcut targets, Huedra portable marker/data junction, Vantel updater marker, persisted-data survival, and cleanup were checked.
+
+## Additional requested projects — 2026-12-19
+
+| Project | Manifest | Version | Windows package | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Turbo Reader | `bucket/turbo-reader.json` (existing) | 0.39.0 | `Turbo.Reader_0.39.0_x64_portable.zip` | `99f29f85542a889f34710f76edefe6bdff9d082d1709aa6444c8a125c82de8e7` |
+| Reims-Go | `bucket/reims-go.json` (updated) | 0.3.0 | `reims-go-v0.3.0-windows-amd64.zip` | `681f210e31b7217f2539c6589907da4eee9f9c4e6b39b96bf4337207d7018270` |
+| MyXterm | `bucket/myxterm.json` (new) | 0.1.3 | `myxterm-windows-x86_64-v0.1.3.zip` | `22a6a2b4e8c0495b86b565c488c8ef7094664cfd69149e4cef325e41396c06be` |
+| ClipRec | `bucket/cliprec.json` (new) | 0.4.2 | `cliprec.exe` | `e4a7128bb0d34bda89787b3d8b5b52cdecbb8508f68ebd3cbea0b5a64a0fbf18` |
+| TubeHaus | `bucket/tubehaus.json` (new) | 3.0.0 | `TubeHaus-3.0.0-win-x64-portable.zip` / `TubeHaus-3.0.0-win-arm64-portable.zip` | `f01270453b49499e57e809e08839316fa0fb30106faa1752ebbdc452d851027e` / `c4e3377e16e305b60edd267d4bb1a1ad58bab475079a59d0405ce0a9735219ee` |
+
+### Duplicate and source review
+
+- Turbo Reader already existed in KiroBucket and exactly matched the upstream Scoop manifest in `t21dev/scoop-bucket`; it was retained and added to the category index.
+- Reims-Go already existed in KiroBucket. Its existing portable ZIP manifest was retained; the license was corrected to Apache-2.0 from the upstream `LICENSE` file.
+- MyXterm and TubeHaus had upstream Scoop manifests in `adramelech/scoop-bucket` and `biolend83/tubehaus`; their official portable ZIP configurations were used as the starting point.
+- ClipRec is a different project from the existing `cliprecorder` manifest. Its standalone `cliprec.exe` was chosen instead of `ClipRec-Setup.exe`, which performs an application install. No license file was published in its source repository; the manifest records the license as Unknown rather than blocking the package.
+
+### Packaging decisions
+
+All five projects publish Windows binaries. MyXterm and TubeHaus use portable ZIPs, Turbo Reader and Reims-Go use portable ZIPs already represented in KiroBucket, and ClipRec uses its standalone executable. TubeHaus includes separate x64 and ARM64 archives. Reims-Go requires hardware virtualization and a Vulkan-capable discrete GPU. MyXterm preserves its `data` folder through Scoop persistence; Turbo Reader already does the same.
+
+### Validation
+
+KiroBucket PR [#509](https://github.com/kiro5678/kirobucket/pull/509) adds the manifests and a dedicated Windows Scoop lifecycle workflow. Results will be recorded after the required PR checks complete.
