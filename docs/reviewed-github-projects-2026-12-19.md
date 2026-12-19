@@ -66,11 +66,32 @@ All five projects publish Windows binaries. MyXterm and TubeHaus use portable ZI
 
 KiroBucket PR [#509](https://github.com/kiro5678/kirobucket/pull/509) was squash-merged successfully. Merge commit: [`a2aef500ef71b5bc583b12c6322f179a8d23a9a0`](https://github.com/kiro5678/kirobucket/commit/a2aef500ef71b5bc583b12c6322f179a8d23a9a0).
 
-- [Windows Scoop lifecycle test](https://github.com/kiro5678/kirobucket/actions/runs/50506992959): passed. All five apps installed; executable paths, shortcuts, persisted data folders and uninstall cleanup were verified.
-- [Manifest archive validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992985): passed.
-- [Scoop Autoupdate Validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992871): passed.
-- [GitHub Actions workflow validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992981): passed.
-- [Pull request lint](https://github.com/kiro5678/kirobucket/actions/runs/50506992895): passed.
-- [Pull Request Handler](https://github.com/kiro5678/kirobucket/actions/runs/50506992933): passed.
+#### Windows Scoop lifecycle test
 
-The post-merge [Manifest Pipeline](https://github.com/kiro5678/kirobucket/actions/runs/50507155792) and generated documentation refresh were triggered by the master push; their final results are pending.
+- [Dedicated five-manifest install/verify/uninstall test](https://github.com/kiro5678/kirobucket/actions/runs/50506992959): passed. Turbo Reader, Reims-Go, MyXterm, ClipRec and TubeHaus installed. Executable paths, Start Menu shortcuts, persisted-data folders and uninstall cleanup were verified.
+- The same dedicated workflow also passed Scoop manifest formatting, SHA-256 structure checks, `checkver` and `autoupdate` tests for all five manifests.
+
+#### Post-merge checks by changed manifest
+
+All listed workflows completed successfully on the post-merge master history. The unrelated Excavator commit changed only three other manifests; it did not modify the requested projects.
+
+| Manifest | checkver | Archive extraction | Full Scoop install | Autoupdate |
+| --- | --- | --- | --- | --- |
+| ClipRec | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508358014) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508432338) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508504511) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508611088) |
+| MyXterm | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508669068) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508743801) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508818024) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508906146) |
+| Reims-Go | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50508984276) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509056282) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509111169) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509213418) |
+| TubeHaus | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509294762) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509384652) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509441184) | [PASS](https://github.com/kiro5678/kirobucket/actions/runs/50509549061) |
+
+Turbo Reader already existed and was retained without duplication; it was included in the five-manifest PR lifecycle workflow above.
+
+#### Repository-level validation and documentation
+
+- [GitHub Actions workflow validation](https://github.com/kiro5678/kirobucket/actions/runs/50507155781): passed.
+- [Push-triggered archive validation](https://github.com/kiro5678/kirobucket/actions/runs/50507155821): passed.
+- [Manifest newline normalization](https://github.com/kiro5678/kirobucket/actions/runs/50507155852): passed.
+- [Logs repository documentation refresh](https://github.com/kiro5678/kirobucket-logs/actions/runs/50507271472): passed.
+- [Repository-dispatch generated documentation refresh](https://github.com/kiro5678/kirobucket/actions/runs/50507289833): passed. The resulting main-branch `categories/manifests.md` contains all five manifests, and `categories/manifest-portability.md` includes the three newly added manifests as Portable (1,786 Portable / 23 Nonportable / 115 Review / 1,924 total).
+
+The first push-triggered [Update Manifest Documentation](https://github.com/kiro5678/kirobucket/actions/runs/50507155827) attempt failed while rebasing generated inventory files over a concurrent documentation update. A separate repository-dispatch refresh then completed successfully, and the generated inventory and portability totals were verified on `kirobucket-logs/main`.
+
+The aggregate [Manifest Pipeline](https://github.com/kiro5678/kirobucket/actions/runs/50507155792) is still reported as in progress, and a later dispatch is queued behind it. This does not change the completed PASS results for every changed manifest listed above. An earlier, separate manual pipeline run failed on `neuber-security-task-manager`, which is not part of this five-project batch.
