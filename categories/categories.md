@@ -233,6 +233,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [myxterm](https://github.com/kiro5678/kirobucket/blob/master/bucket/myxterm.json) | 0.1.3 | 64bit: 19.1 MiB | 2026-12-14 | Open-source SSH, RDP, serial and SFTP workstation with multi-host tabs and file transfers. | [Homepage](https://myxterm.org/) |
 | [hui](https://github.com/kiro5678/kirobucket/blob/master/bucket/hui.json) | 0.7.0 | 6.6 MiB | 2026-12-15 | Cross-platform SSH desktop client with multi-host tabs, remote file editing, and tunnels. | [Homepage](https://github.com/p-arndt/hui) |
 | [geetree](https://github.com/kiro5678/kirobucket/blob/master/bucket/geetree.json) | 0.9.2 | 64bit: 26.2 MiB | 2026-12-07 | GPU-rendered Git client optimized for very large repositories. | [Homepage](https://github.com/cmzy/geetree) |
 | [aio-proxy-cli](https://github.com/kiro5678/kirobucket/blob/master/bucket/aio-proxy-cli.json) | 0.42.5 | 64bit: 45.6 MiB | 2026-10-12 | Standalone CLI for a local AI gateway with protocol conversion, provider routing, and a web dashboard. | [Homepage](https://aioproxy.dev) |
@@ -747,6 +748,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [tubehaus](https://github.com/kiro5678/kirobucket/blob/master/bucket/tubehaus.json) | 3.0.0 | 64bit: 116.7 MiB / arm64: 107.1 MiB | 2026-12-19 | Private YouTube client with native desktop apps and an optional self-hosted library server. | [Homepage](https://github.com/biolend83/tubehaus) |
+| [cliprec](https://github.com/kiro5678/kirobucket/blob/master/bucket/cliprec.json) | 0.4.2 | 7.0 MiB | 2026-12-10 | Native Windows screen recorder with direct MP4 capture, clean audio, tutorial pointer and editor. | [Homepage](https://github.com/mmdk11278-hub/cliprec) |
 | [XtraPlus-Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/XtraPlus-Desktop.json) | 0.2.11 | 120.8 MiB | 2026-12-15 | Windows Twitch desktop client with multi-stream playback, VOD enhancements, and a native Rust backend. | [Homepage](https://github.com/razeNFR/XtraPlus-Desktop) |
 | [soranix](https://github.com/kiro5678/kirobucket/blob/master/bucket/soranix.json) | 1.0.348 | — | 2026-12-15 | Classic-style desktop music player for streaming services, internet radio, network libraries, and local music. | [Homepage](https://github.com/mixooo/Soranix) |
 | [lighter](https://github.com/kiro5678/kirobucket/blob/master/bucket/lighter.json) | 1.0.2 | 64bit: 176.2 MiB / arm64: 134.0 MiB | 2026-12-15 | Compresses, converts, resizes, trims, splits, and combines 136 file types locally. | [Homepage](https://github.com/416rehman/Lighter) |
@@ -960,6 +963,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.39.0 | 64bit: 6.1 MiB | 2026-12-09 | Cross-platform RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
 | [notes](https://github.com/kiro5678/kirobucket/blob/master/bucket/notes.json) | 2.3.1 | 64bit: 39.1 MiB | 2024-10-01 | Fast, open-source note-taking application for Windows. | [Homepage](https://github.com/nuttyartist/notes) |
 | [kiku](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiku.json) | 1.0.2 | 64bit: 29.1 MiB | 2026-12-09 | Local-first notes app with Markdown, Excalidraw whiteboards, SQLite databases, and AI agent CLI. | [Homepage](https://github.com/iad1tya/Kiku) |
 | [agaric](https://github.com/kiro5678/kirobucket/blob/master/bucket/agaric.json) | 0.21.0 | 16.0 MiB | 2026-10-31 | A local-first, block-based note-taking app for Windows, macOS, Linux, and Android. | [Homepage](https://github.com/jfolcini/agaric) |
