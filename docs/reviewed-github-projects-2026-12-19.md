@@ -32,4 +32,11 @@ All four Windows packages are classified Portable under the repository's portabi
 
 ## Validation
 
-KiroBucket PR [#508](https://github.com/kiro5678/kirobucket/pull/508) contains the four manifest updates and expands the Windows desktop install workflow to check all four. It verifies extracted executables, Start Menu shortcuts, Huedra's portable data junction, the Huedra and Vantel updater/portable markers, and Scoop uninstall. Workflow results and merge status will be recorded in the dated manifest report after completion.
+KiroBucket PR [#508](https://github.com/kiro5678/kirobucket/pull/508) was squash-merged successfully. Merge commit: [`b1d0644d41fe1788c44abbe1c77fa633e8d75347`](https://github.com/kiro5678/kirobucket/commit/b1d0644d41fe1788c44abbe1c77fa633e8d75347).
+
+- [Scoop Autoupdate Validation](https://github.com/kiro5678/kirobucket/actions/runs/50488731968): passed.
+- [Manifest archive validation](https://github.com/kiro5678/kirobucket/actions/runs/50488731922): passed.
+- [Workflow lint](https://github.com/kiro5678/kirobucket/actions/runs/50488731960): passed.
+- [PR title validation](https://github.com/kiro5678/kirobucket/actions/runs/50488731939): passed.
+- [Pull Request Handler](https://github.com/kiro5678/kirobucket/actions/runs/50488731920): passed.
+- [Windows Scoop install/uninstall test](https://github.com/kiro5678/kirobucket/actions/runs/50488731929): passed. Eleven desktop apps installed and uninstalled; executable and shortcut targets, Huedra portable marker/data junction, Vantel updater marker, persisted-data survival, and cleanup were checked.
