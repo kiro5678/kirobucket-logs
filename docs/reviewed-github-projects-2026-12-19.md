@@ -64,4 +64,13 @@ All five projects publish Windows binaries. MyXterm and TubeHaus use portable ZI
 
 ### Validation
 
-KiroBucket PR [#509](https://github.com/kiro5678/kirobucket/pull/509) adds the manifests and a dedicated Windows Scoop lifecycle workflow. Results will be recorded after the required PR checks complete.
+KiroBucket PR [#509](https://github.com/kiro5678/kirobucket/pull/509) was squash-merged successfully. Merge commit: [`a2aef500ef71b5bc583b12c6322f179a8d23a9a0`](https://github.com/kiro5678/kirobucket/commit/a2aef500ef71b5bc583b12c6322f179a8d23a9a0).
+
+- [Windows Scoop lifecycle test](https://github.com/kiro5678/kirobucket/actions/runs/50506992959): passed. All five apps installed; executable paths, shortcuts, persisted data folders and uninstall cleanup were verified.
+- [Manifest archive validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992985): passed.
+- [Scoop Autoupdate Validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992871): passed.
+- [GitHub Actions workflow validation](https://github.com/kiro5678/kirobucket/actions/runs/50506992981): passed.
+- [Pull request lint](https://github.com/kiro5678/kirobucket/actions/runs/50506992895): passed.
+- [Pull Request Handler](https://github.com/kiro5678/kirobucket/actions/runs/50506992933): passed.
+
+The post-merge [Manifest Pipeline](https://github.com/kiro5678/kirobucket/actions/runs/50507155792) and generated documentation refresh were triggered by the master push; their final results are pending.
