@@ -36,7 +36,7 @@
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
-| PDF & Documents | 35 | [View](#pdf-documents) |
+| PDF & Documents | 38 | [View](#pdf-documents) |
 | Productivity & Launchers | 36 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
@@ -1182,13 +1182,16 @@ Software that requires a paid license or subscription for its intended use.
 | [file-converter-pro](https://github.com/kiro5678/kirobucket/blob/master/bucket/file-converter-pro.json) | 1.0.7 | 154.7 MiB | 2026-08-19 | Free offline all-in-one file converter for Windows. Converts documents, images, audio and video locally. | [Homepage](https://github.com/Hyacinthe-primus/File_Converter_Pro) |
 | [jopdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/jopdf.json) | 2.4.2.1 | 64bit: 30.0 MiB | 2026-10-13 | Free Windows PDF editor and reader for editing, annotating, converting, merging, splitting, compressing, and protecting PDF files. | [Homepage](https://www.jopdf.com/) |
 | [killerpdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/killerpdf.json) | 1.9.4 | 64bit: 101.2 MiB | 2026-11-15 | Free and open-source Windows PDF editor installed by extracting and verifying its embedded portable payload directly into the Scoop app directory. | [Homepage](https://killerpdf.net/) |
+| [MinimalPDF-Compress](https://github.com/kiro5678/kirobucket/blob/master/bucket/MinimalPDF-Compress.json) | 1.9.8 | 64bit: 43.3 MiB | 2026-11-30 | Portable PDF compressor and PDF utility with image optimization, merging, splitting, repair and conversion tools. | [Homepage](https://github.com/deminimis/minimalpdfcompress) |
 | [office-365-apps-home-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/office-365-apps-home-np.json) | 16.0.20430.20146 | — | 2026-10-19 | Family of client software, server software and services developed by Microsoft. This package only includes Excel, PowerPoint and Word. | [Homepage](https://www.office.com/) |
 | [pdfcrack](https://github.com/kiro5678/kirobucket/blob/master/bucket/pdfcrack.json) | 0.19 | 64bit: 204.9 KiB | 2020-09-08 | A Password Recovery Tool for PDF-files. | [Homepage](https://github.com/machine1337/pdfcrack) |
 | [PdfCraftTool](https://github.com/kiro5678/kirobucket/blob/master/bucket/PdfCraftTool.json) | 2026.10.25-6090725 | 456.5 MiB | 2026-10-29 | Free, privacy-focused PDF toolkit with professional tools for editing, converting, merging, splitting, and securing PDF files. | [Homepage](https://github.com/PDFCraftTool/pdfcraft) |
 | [pdfsam](https://github.com/kiro5678/kirobucket/blob/master/bucket/pdfsam.json) | 6.0.6 | 64bit: 90.8 MiB | 2026-10-30 | A JavaFX desktop application to split, merge, rotate and perform other manipulations on PDF documents | [Homepage](https://github.com/torakiki/pdfsam) |
+| [qpdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/qpdf.json) | 12.4.3 | 64bit: 26.8 MiB | 2026-12-05 | Command-line utility for structural PDF transformations and lossless optimization. | [Homepage](https://qpdf.sourceforge.io) |
 | [poweriso](https://github.com/kiro5678/kirobucket/blob/master/bucket/poweriso.json) | 9.5 | 8.2 MiB | 2026-09-20 | Disc image utility for creating, editing, mounting, burning, and converting ISO files. | [Homepage](https://www.poweriso.com/) |
 | [safepdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/safepdf.json) | 1.1.0 | 35.6 MiB | 2026-10-30 | A lightweight and privacy-focused PDF utility for Windows. | [Homepage](https://github.com/mcagriaksoy/SafePDF) |
 | [safepdf-installer](https://github.com/kiro5678/kirobucket/blob/master/bucket/safepdf-installer.json) | 1.1.0 | 37.1 MiB | 2026-10-30 | A lightweight and privacy-focused PDF utility for Windows. Installer package repackaged as a portable Scoop installation. | [Homepage](https://github.com/mcagriaksoy/SafePDF) |
+| [stirling-pdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/stirling-pdf.json) | 3.6.2 | 64bit: 299.5 MiB | 2026-12-18 | Locally hosted PDF processing web application, distributed as a Java server archive. | [Homepage](https://www.stirling.com) |
 | [scanner](https://github.com/kiro5678/kirobucket/blob/master/bucket/scanner.json) | 4.0.2.0 | 64bit: 106.9 MiB | 2026-10-04 | An all-in-one scanner app for Windows | [Homepage](https://github.com/simon-knuth/scanner) |
 | [smol](https://github.com/kiro5678/kirobucket/blob/master/bucket/smol.json) | 1.0.0 | 64bit: 70.3 MiB | 2026-07-05 | Fast native Windows desktop app for compressing videos, audio, images, and PDFs. | [Homepage](https://github.com/Metwalley/Smol) |
 | [vovsoft-csv-splitter](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-csv-splitter.json) | 2.0 | 2.1 MiB | 2026-08-13 | Portable edition of Vovsoft CSV Splitter. | [Homepage](https://vovsoft.com/software/csv-splitter/) |
