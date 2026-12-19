@@ -34,7 +34,7 @@
 | Notch | 58 | [View](#notch) |
 | Notes & Knowledge | 28 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
-| Other Utilities | 140 | [View](#other-utilities) |
+| Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 35 | [View](#pdf-documents) |
 | Productivity & Launchers | 36 | [View](#productivity-launchers) |
@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 102 | [View](#windows-customization) |
+| Windows Customization | 103 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 9 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1449**
+**Total unique categorized manifests: 1451**
 
 ## Android & Device Tools
 
@@ -1002,6 +1002,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [whatsapp-chat-exporter](https://github.com/kiro5678/kirobucket/blob/master/bucket/whatsapp-chat-exporter.json) | 0.14.0rc2 | — | 2026-11-14 | Command-line tool to parse Android and iOS WhatsApp backups and export chats to HTML and JSON. | [Homepage](https://github.com/KnugiHK/WhatsApp-Chat-Exporter) |
 | [ahk-tts](https://github.com/kiro5678/kirobucket/blob/master/bucket/ahk-tts.json) | 1.8 | — | — | AutoHotkey-based text-to-speech utility for Windows. | [Homepage](https://github.com/altbdoor/ahk-tts) |
 | [bootease](https://github.com/kiro5678/kirobucket/blob/master/bucket/bootease.json) | 3.0.0 | 64bit: 5.0 MiB | 2026-10-31 | Windows utility for BIOS/UEFI, recovery, restart options, and system information. | [Homepage](https://github.com/voidksa/BootEase) |
+| [calculator-gabrielmfern](https://github.com/kiro5678/kirobucket/blob/master/bucket/calculator-gabrielmfern.json) | 0.2.0 | 3.9 MiB | 2026-12-01 | Native Windows calculator with live mathematical expression results. | [Homepage](https://github.com/gabrielmfern/Calculator) |
 | [codex-monitor](https://github.com/kiro5678/kirobucket/blob/master/bucket/codex-monitor.json) | 0.7.67 | — | — | Desktop application for monitoring Codex agent sessions. | [Homepage](https://github.com/Dimillian/CodexMonitor) |
 | [codex-plus-plus](https://github.com/kiro5678/kirobucket/blob/master/bucket/codex-plus-plus.json) | 2.6.0 | — | — | Enhanced Windows desktop client for Codex and other AI agents. | [Homepage](https://github.com/BigPizzaV3/CodexPlusPlus) |
 | [colab-yoga](https://github.com/kiro5678/kirobucket/blob/master/bucket/colab-yoga.json) | 0.6.0 | 29.4 MiB | 2026-11-14 | Native tray manager for Google Colab GPU instances with a bundled Python runtime and local bridge. | [Homepage](https://github.com/incredible404-rgb/Colab-yoga) |
@@ -1571,7 +1572,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [win-11-folder-colors](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-11-folder-colors.json) | c36e37b | 0.9 MiB | 2026-10-01 | Recolors Windows 11 folder resources while preserving Explorer content thumbnails. | [Homepage](https://github.com/TriptoAfsin/win-11-folder-colors) |
 | [font-wizard](https://github.com/kiro5678/kirobucket/blob/master/bucket/font-wizard.json) | 6.0 | 42.6 MiB | 2026-11-20 | Windows 10 and 11 system UI font customization and restoration utility. | [Homepage](https://github.com/karnyadavdev/FontWizard) |
 | [meridian-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/meridian-shell.json) | 1.0-beta-1 | 3.5 MiB | 2026-11-16 | Windows 11 shell replacement with an alternative taskbar, Start menu, and file manager. | [Homepage](https://github.com/meridiandrive/Meridian-Shell) |
-| [vantel](https://github.com/kiro5678/kirobucket/blob/master/bucket/vantel.json) | 1.0.12 | 5.0 MiB | 2026-12-09 | Windows desktop customization suite with a dock, taskbar replacement, widgets, and live wallpapers. | [Homepage](https://github.com/vastadev/vantel) |
+| [vantel](https://github.com/kiro5678/kirobucket/blob/master/bucket/vantel.json) | 2.1.2 | 12.1 MiB | 2026-12-19 | Windows bar, dock, launcher, file tools, PDF, media, and productivity apps in one program. | [Homepage](https://github.com/vastadev/vantel) |
 | [stellaria](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellaria.json) | 1.1.0 | 23.4 MiB | 2026-11-18 | Material You desktop shell for Windows 11 with a taskbar, widgets, launcher, and system panels. | [Homepage](https://github.com/SMIDR76/stellaria-windows) |
 | [winrust-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/winrust-np.json) | 0.8.1 | 64bit: 12.1 MiB | 2026-12-08 | Administrator-level Windows shell replacement with a native taskbar, file manager, search, and system utilities. | [Homepage](https://github.com/Lemxy/WinRust) |
 | [winscreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/winscreen.json) | 1.7.1 | 64bit: 121.0 MiB | 2026-12-12 | Interactive picture-in-picture, window controls, floating views, anchors and desktop utilities. | [Homepage](https://github.com/DarkLian/WinScreen) |
@@ -1583,6 +1584,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [softwareok-autohide-desktop-icons](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-autohide-desktop-icons.json) | 7.11 | 64bit: 91.5 KiB | 2026-10-17 | Automatically hide and show Windows desktop icons. | [Homepage](https://www.softwareok.com/?Download=AutoHideDesktopIcons) |
 | [softwareok-autohide-mouse-cursor](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-autohide-mouse-cursor.json) | 6.29 | 64bit: 77.7 KiB | 2026-10-20 | Automatically hide the mouse cursor after inactivity. | [Homepage](https://www.softwareok.com/?Download=AutoHideMouseCursor) |
 | [softwareok-brightness-manager-ok](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-brightness-manager-ok.json) | 1.88 | 64bit: 76.7 KiB | 2026-10-25 | Adjust screen brightness on Windows. | [Homepage](https://www.softwareok.com/?Download=Brightness.Manager.OK) |
+| [huedra-apixelsnet](https://github.com/kiro5678/kirobucket/blob/master/bucket/huedra-apixelsnet.json) | 1.3.1 | 6.1 MiB | 2026-11-18 | Automatically switches Windows HDR for games and HDR video, then restores SDR. | [Homepage](https://github.com/apixelsnet/huedra) |
 | [smart-hdr-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/smart-hdr-manager.json) | 3.0.1 | 64bit: 41.8 MiB | 2026-11-11 | Automatically switches Windows HDR for selected games and HDR videos, then restores SDR. | [Homepage](https://github.com/VantaCode420/SmartHdrManager) |
 | [softwareok-classic-desktop-clock](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-classic-desktop-clock.json) | 5.33 | 64bit: 455.9 KiB | 2026-08-25 | Display a classic desktop clock. | [Homepage](https://www.softwareok.com/?Download=ClassicDesktopClock) |
 | [overlook](https://github.com/kiro5678/kirobucket/blob/master/bucket/overlook.json) | 0.3.2 | 0.9 MiB | 2026-11-26 | Windows 11 desktop clock displayed behind desktop icons. | [Homepage](https://github.com/wallbangz/Overlook) |
