@@ -4,8 +4,7 @@ This folder contains the curated records retained from the former `manifests/` d
 
 ## Manifest-specific issues
 
-- [Unique technical issues](manifest-unique-issues.md) — the distinct failure modes, symptoms, causes, fixes or workarounds, and available validation evidence retained from the former manifest logs.
-- [Full problem-resolution knowledge base](log-problem-resolution-knowledge-base.md) — the repository-wide incident history and the required format for recording future fixes.
+- [Consolidated unique issues and resolution history](manifest-unique-issues.md) — the concise issue register, detailed MuMuPlayer upgrade procedure, full repository incident history, workflow change log, and required incident-record format.
 
 ## Project review
 
