@@ -9,7 +9,7 @@ This folder contains the curated records retained from the former `manifests/` d
 
 ## Project review
 
-- [Manifest review and unavailable projects](manifest-review.md) — current review queue and consolidated project-review history for December 16–19, 2026.
+- [Manifest review and unavailable projects](reviewed-github-projects.md) — current review queue and consolidated project-review history for December 16–19, 2026.
 
 ## Portability classification
 
