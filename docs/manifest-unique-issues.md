@@ -165,7 +165,7 @@ The existing `filehound.json` used the standalone `FileHound.exe` release asset.
 
 **Fix:** change the existing `bucket/filehound.json` to the official ZIP URL and verified SHA-256; update the `autoupdate` ZIP template; retain the root-level `FileHound.exe` shim and shortcut; keep the runtime-extraction and data-location notes. Add FileHound to the canonical Nonportable source list and move it from the Portable EXE inventory to Nonportable ZIP.
 
-**Verification:** the archive inspector, Scoop archive-path validator, `checkver`, forced `autoupdate`, and full install/uninstall lifecycle workflow are configured to run for the updated manifest. The standalone ZIP extraction check passed; lifecycle tests are tracked in [GitHub Actions](https://github.com/kiro5678/kirobucket/actions).
+**Verification:** all targeted checks passed: [7-Zip archive inspection](https://github.com/kiro5678/kirobucket/actions/runs/51093913689), [Scoop archive/hash/path validation](https://github.com/kiro5678/kirobucket/actions/runs/51093913615), [Checkver in Windows PowerShell and PowerShell 7](https://github.com/kiro5678/kirobucket/actions/runs/51093914512), and [Scoop install, shim/shortcut, and uninstall lifecycle](https://github.com/kiro5678/kirobucket/actions/runs/51093930860). The separate generated-documentation workflow failed during its initial setup because its expected canonical manifest-review document was missing; the Nonportable source list and portability inventory were updated directly.
 
 ---
 
