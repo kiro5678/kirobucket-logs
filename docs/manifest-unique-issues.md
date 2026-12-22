@@ -183,6 +183,19 @@ Added `bucket/sediment.json` for the upstream v0.1.1 Windows x64 and ARM64 relea
 
 **Verification:** [release binary inspection and SHA-256 checks](https://github.com/kiro5678/kirobucket/actions/runs/51095732608), [targeted Checkver](https://github.com/kiro5678/kirobucket/actions/runs/51096418168), [forced Scoop Autoupdate with both architecture hashes discovered](https://github.com/kiro5678/kirobucket/actions/runs/51096987257), [full Scoop installation validation](https://github.com/kiro5678/kirobucket/actions/runs/51096748614), and [settings migration, shim/shortcut, uninstall, and reinstall lifecycle](https://github.com/kiro5678/kirobucket/actions/runs/51096644674) all passed. The separate generated-documentation workflow remains blocked because its script expects `docs/Manifest Review and Unavailable Projects.md`, which is absent from the canonical support archive; the Forensics category and portability inventory were updated directly.
 
+## 20. FileHound Inno Setup extraction manifest — 2026-12-22
+
+The official v1.4.2 release also publishes `FileHound-Setup-v1.4.2.exe`. The upstream installer source identifies Inno Setup 6.2+; this is not an NSIS or MSI package.
+
+**Release verification:** GitHub Release metadata publishes SHA-256 `2eed2bc9520cf644fc5b48ea60d3ce9e6ff3585432265987a7ec4db83d896007` for the Setup executable.
+
+**Manifest design:** use the Setup EXE with `innosetup: true`, allowing Scoop's `innounp` helper to extract the application payload without executing vendor setup tasks. Keep the root-level `FileHound.exe` shim and Start Menu shortcut. Checkver follows the GitHub latest release; Autoupdate uses the release asset digest.
+
+**Runtime and classification:** the Inno script packages a framework-dependent build and downloads the .NET 10 Desktop Runtime from Microsoft only when the actual installer runs. Scoop's extraction-only mode does not run that bootstrapper, so the .NET 10 Desktop Runtime must be installed separately. FileHound remains **Nonportable** because this required runtime is outside the Scoop application directory. The app's settings, indexes and recovery logs remain under `%LOCALAPPDATA%\\FileHound`.
+
+**Verification:** the dedicated Windows lifecycle workflow now checks the Setup URL and publisher digest, asserts `innosetup: true`, and installs/uninstalls the manifest through Scoop. Its result is pending; no successful extraction or runtime launch is claimed until that workflow completes.
+
+
 ---
 
 ## MuMuPlayer Scoop Upgrade Handling
