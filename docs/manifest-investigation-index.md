@@ -10,7 +10,7 @@ This folder contains the curated records retained from the former `manifests/` d
 
 - [Projects under review](reviewed-github-projects.md) — the current queue of projects whose Scoop packaging or runtime checks remain pending.
 - [Project review history](project-review-history.md) — dated research, packaging decisions, release details, and validation records.
-- [Unavailable manifest candidates](unavailable-manifest-candidates.md) — projects without a suitable current Windows package, plus their documented blockers.
+- [Unavailable manifest candidates](unavailable-manifest-candidates.md) — the current unavailable-candidate list and unresolved Windows packaging blockers; dated batch research is kept in project review history.
 
 ## Portability classification
 
