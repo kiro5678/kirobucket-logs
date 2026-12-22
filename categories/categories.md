@@ -8,7 +8,7 @@
 | Browsers & Communication | 22 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 12 | [View](#cross-device-integration) |
+| Cross-Device Integration | 13 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
@@ -50,7 +50,7 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 104 | [View](#windows-customization) |
+| Windows Customization | 106 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 10 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
@@ -179,6 +179,7 @@
 | [DroidDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/DroidDeck.json) | 1.16.0 | 64bit: 103.7 MiB | 2026-12-14 | Uses an Android phone as a local-network Stream Deck for controlling a Windows PC. | [Homepage](https://github.com/ggfto/DroidDeck) |
 | [vitral](https://github.com/kiro5678/kirobucket/blob/master/bucket/vitral.json) | 0.1.0-beta | 64bit: 10.1 MiB | 2026-12-12 | Turns phones, tablets, and browsers into extra displays for Windows and Linux PCs over Wi-Fi or USB-C. | [Homepage](https://vitral.sh) |
 | [Solinear](https://github.com/kiro5678/kirobucket/blob/master/bucket/Solinear.json) | 0.3.0 | 64bit: 83.7 MiB | 2026-12-17 | Combines Moonlight, Apollo/Sunshine, and Tailscale for private-network remote desktop and game streaming. | [Homepage](https://github.com/v7ren/solinear) |
+| [duodesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/duodesk.json) | 2.5.0 | 64bit: 96.9 MiB / arm64: 99.0 MiB | 2026-10-31 | Cross-device workspace for sharing screens, files, clipboard, and input. | [Homepage](https://github.com/0xCodez/DuoDesk) |
 
 ## Desktop Docks
 
@@ -1689,6 +1690,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [OurWallpaper](https://github.com/kiro5678/kirobucket/blob/master/bucket/OurWallpaper.json) | 1.0.15 | 6.8 MiB | 2026-12-16 | Portable adaptive live wallpaper engine for Windows. | [Homepage](https://github.com/itsALONE/OurWallpaper) |
 | [DiyarDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/DiyarDesk.json) | 0.5.8 | 10.3 MiB | 2026-12-16 | Adaptive Windows desktop wallpaper engine with a native Rust and OpenGL renderer. | [Homepage](https://github.com/adam0307a/DiyarDesk) |
 | [GlassShell](https://github.com/kiro5678/kirobucket/blob/master/bucket/GlassShell.json) | 1.0.2 | 3.5 MiB | 2026-12-19 | Portable native Windows desktop shell with widgets, dock, taskbar tools and utilities. | [Homepage](https://github.com/leqsiii/GlassShell) |
+| [still](https://github.com/kiro5678/kirobucket/blob/master/bucket/still.json) | 0.1.5 | 21.4 MiB | 2026-12-09 | Cross-platform wallpaper engine with multi-source image feeds and local folders. | [Homepage](https://still.numolen.com/download/) |
+| [taskbariconoverlay](https://github.com/kiro5678/kirobucket/blob/master/bucket/taskbariconoverlay.json) | 2.0.0 | 77.3 KiB | 2026-02-12 | Apply custom overlay icons to Windows taskbar buttons by process or window title. | [Homepage](https://github.com/jlahijani/TaskbarIconOverlay) |
 
 ## Windows Privacy & Tweaks
 
