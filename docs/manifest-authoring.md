@@ -444,5 +444,3 @@ git diff -- .\bucket\taskexplorer.json
 ## شروط قبول حزمة مرشحة إلى Scoop
 
 قبل إضافة أي مرشح إلى `bucket/`، تحقّق من وجود حزمة Windows رسمية قابلة للتنزيل، وربط الإصدار بوضوح، والمعمارية، ونوع المثبّت أو الأرشيف، وSHA-256، ومحتويات الحزمة بعد الاستخراج، ومسار ملف التشغيل الحقيقي. استخدم Workflow فحص المثبّتات عند عدم وضوح نوع الحزمة. نجاح التنزيل عبر HTTP وحده لا يثبت صلاحية إنشاء Manifest.
-
-These entries describe why no manifest was created; they do not represent failed or installable manifests.

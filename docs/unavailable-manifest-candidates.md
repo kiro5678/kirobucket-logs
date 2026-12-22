@@ -6,6 +6,8 @@ This file contains only candidates that still lack a suitable, version-pinned Wi
 
 These are documentation-only entries, not active manifests or placeholder JSON files in `bucket/` or `under review scoop bucket/`.
 
+These entries document why a manifest was not created; they do not represent failed manifests or packages already proven suitable for installation.
+
 ## Current unavailable entries transferred from the review queue
 
 Projects with no currently published usable standalone Windows application package. Reassess this table when upstream publishes a Windows release or a usable application package.
