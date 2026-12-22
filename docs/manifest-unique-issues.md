@@ -181,7 +181,7 @@ Added `bucket/sediment.json` for the upstream v0.1.1 Windows x64 and ARM64 relea
 
 **License:** `PolyForm-Small-Business-1.0.0`, not an OSI-approved open-source license. The manifest links the exact license and calls out its small-business and commercial-use eligibility terms.
 
-**Verification:** both release binaries and their hashes passed the official package inspector; the manifest passed Scoop autoupdate and archive-path validation. The dedicated lifecycle workflow is testing settings migration and uninstall/reinstall behavior: [Sediment Scoop Lifecycle Test](https://github.com/kiro5678/kirobucket/actions).
+**Verification:** [release binary inspection and SHA-256 checks](https://github.com/kiro5678/kirobucket/actions/runs/51095732608), [targeted Checkver](https://github.com/kiro5678/kirobucket/actions/runs/51096418168), [forced Scoop Autoupdate with both architecture hashes discovered](https://github.com/kiro5678/kirobucket/actions/runs/51096987257), [full Scoop installation validation](https://github.com/kiro5678/kirobucket/actions/runs/51096748614), and [settings migration, shim/shortcut, uninstall, and reinstall lifecycle](https://github.com/kiro5678/kirobucket/actions/runs/51096644674) all passed. The separate generated-documentation workflow remains blocked because its script expects `docs/Manifest Review and Unavailable Projects.md`, which is absent from the canonical support archive; the Forensics category and portability inventory were updated directly.
 
 ---
 
