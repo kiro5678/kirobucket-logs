@@ -137,6 +137,24 @@ These failures were recorded separately from the manifests being changed and wer
 
 No repair for either upstream asset URL was recorded in these reports. Keep them classified as external blockers, not as manifest fixes.
 
+
+## 17. MFTECmd manifest omitted the archive SHA-256 and lacked archive-layout verification — 2026-12-22
+
+The existing `eric-mftecmd.json` referenced the official .NET 10 ZIP but did not declare a SHA-256 hash. The manifest also assumed `MFTECmd.exe` was at the archive root without recorded extraction evidence.
+
+**Inspection:** the official `MFTECmd.zip` was downloaded and inspected with 7-Zip in GitHub Actions. The archive contains exactly three root-level files: `MFTECmd.dll`, `MFTECmd.exe`, and `MFTECmd.runtimeconfig.json`. No `extract_dir` is required. The calculated SHA-256 is `71449ed16c9c5c048a64f77f53535056fdfa660077be34b1305cce0c58a278c7`.
+
+**Fix:** add the Scoop schema reference and the verified SHA-256 to `bucket/eric-mftecmd.json`. Keep `bin: MFTECmd.exe` and the existing stable-version/checkver/autoupdate URLs.
+
+**Verification:**
+- [Official archive inspection and calculated hash](https://github.com/kiro5678/kirobucket/actions/runs/51092044788).
+- [Scoop Checkver validation — Windows PowerShell and PowerShell 7](https://github.com/kiro5678/kirobucket/actions/runs/51092579713).
+- [Forced Scoop autoupdate validation — computed hash matched the manifest](https://github.com/kiro5678/kirobucket/actions/runs/51092579640).
+- [Manifest archive/hash/path validation](https://github.com/kiro5678/kirobucket/actions/runs/51092579976).
+- [Repeat archive hash and 7-Zip layout check](https://github.com/kiro5678/kirobucket/actions/runs/51092579602).
+
+**Status:** corrected and verified. The automatic documentation-table updater was separately unable to find its configured canonical manifest-review document in `kirobucket-logs`; that failure is unrelated to the MFTECmd manifest and did not invalidate the tests above.
+
 ---
 
 ## MuMuPlayer Scoop Upgrade Handling
