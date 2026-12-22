@@ -2,8 +2,6 @@
 
 This document records repository-wide technical problem resolutions, workflow changes, and CI validation history for `kirobucket`.
 
-This is the repository-wide maintenance record for technical problems, resolutions, workflow changes, and CI validation history encountered while maintaining `kirobucket`.
-
 ### 2026-11-27 — Identify the supplied Openote project and use Inno payload extraction
 
 - **Affected files:** `bucket/openote.json`, `docs/manifest-portability.md`, `.github/workflows/validate-manifest-archives.yml`.
