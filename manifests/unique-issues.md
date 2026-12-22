@@ -1,0 +1,141 @@
+# Unique technical issues encountered
+
+This file retains distinct failure modes discovered while authoring or validating KiroBucket manifests and workflows. Routine package-addition notes, ordinary portability classifications, successful-run transcripts, repeated inspection output, and one-off details that did not reveal an independent problem were removed from this folder.
+
+Status labels distinguish a confirmed fix from a workaround or an external blocker. A passing archive check is not described as a full interactive application test.
+
+## 1. Portability inventory count did not reconcile — 2026-11-01
+
+The bucket contained 873 root-level manifest JSON files, but the Portable / Nonportable / Review totals accounted for only 853. Assigning the remaining 20 to a class without reviewing them would have fabricated a result.
+
+**Handling:** the summary now labels the 20 as **Not reconciled** rather than silently omitting them or assigning an unsupported portability class.
+
+**Status:** guarded, not fully reconciled.
+
+## 2. Manifest release metadata and Checkver defects — 2026-11-02
+
+A repair batch exposed several independent manifest mistakes:
+
+- **Bloatynosy:** release asset filename and executable shim target did not match the actual release.
+- **Haruna:** Windows archive URLs used the gcc suffix instead of the published mingw suffix.
+- **muCommander:** Checkver expected a browser URL fragment such as tag/..., although it reads GitHub release metadata. The check was changed to use the release tag field.
+- **Sukut:** the manifest referenced an obsolete Inno Setup executable and incorrectly selected Inno extraction; it was changed to the current portable Windows ZIP.
+- **ThisIsMyFile:** Checkver was moved to the official version-history page and its New in version ... heading.
+- **VoiceStudio:** the installer asset filename and SHA-256 parsing were not aligned with the published Windows asset and SHA256SUMS.txt.
+
+**Status:** manifest definitions were corrected. The historical failed Excavator run was not a valid way to verify the repair: its verification job replayed the completed log from that old run. A fresh full Excavator run is required for new end-to-end evidence.
+
+## 3. Excavator treated transient DNS failure as a broken manifest — 2026-11-02
+
+A temporary DNS error (No such host is known, observed for registry-finder.com) could fail the whole verification job even though it did not establish that the manifest URL was invalid.
+
+**Fix:** the workflow reports DNS-resolution failures as transient network warnings. HTTP 403/404/408/429/5xx responses, Checkver mismatches, invalid URLs, and explicit update failures remain fatal.
+
+**Status:** workflow logic updated; a fresh full run is needed to verify the repaired workflow against current network conditions.
+
+## 4. Generated category index produced NaN labels and omitted entries — 2026-11-02
+
+The category documentation had missing mappings for existing entries, and generated Category Index labels contained NaN.
+
+**Fix:** rebuild labels and counts from actual table rows, restore the missing entries, and add explicit category mappings for Download Organizer and Winlestia.
+
+**Status:** corrected; the documentation workflow completed successfully.
+
+## 5. Autorun Organizer installation failed at shim creation — 2026-11-07
+
+The manifest pointed its shim and shortcut at AutorunOrganizer,1.exe, but the extracted application executable was AutorunOrganizer.exe. The first live Scoop installation therefore failed after extraction when Scoop tried to create the shim.
+
+**Fix:** change both targets to AutorunOrganizer.exe and add a post_install guard that checks the executable under $dir and reports discovered EXE files if it is missing.
+
+**Status:** manifest corrected. The recorded note still identifies a real installation on the user's own Windows PC as a separate, unperformed check.
+
+## 6. Archive inspector selected installer technology from the URL suffix — 2026-11-10
+
+The review workflow selected Inno Setup extraction only when the download URL ended in .exe. FoxDesktop used a direct /download endpoint, so the inspector incorrectly attempted 7-Zip extraction.
+
+Two related workflow defects were also found:
+
+- A PowerShell expression using $appName followed by a colon was parsed as variable/scope syntax and stopped before package inspection. It was changed to use braced variable interpolation.
+- bucket/purge.json was absent from the archive-validation workflow's push and pull-request path filters, so changes to that manifest did not trigger its validator.
+
+**Fix:** select the installer engine from explicit manifest metadata, correct PowerShell interpolation, and add the missing path filters.
+
+**Status:** corrected. Subsequent inspector and archive-validation runs passed.
+
+## 7. Orfeo's advertised Portable EXE extracted and ran from TEMP — 2026-11-18 to 2026-11-19
+
+A runtime test of the official Orfeo-1.7.3-portable.exe showed that the single-file launcher extracted its application payload into TEMP. During the isolated 40-second observation, four Orfeo.exe processes ran from temporary directories, six executable files appeared there, and 197 files were present under the isolated TEMP directory.
+
+This was not Scoop extracting the download; it was the application's own launcher behavior.
+
+**Fix:** use the official Setup package instead. Scoop extracts its outer NSIS container and nested $PLUGINSDIR/app-64.7z payload into the managed version directory. A generated launcher sets PORTABLE_EXECUTABLE_DIR so Orfeo chooses its portable data folder and starts from the Scoop directory instead of TEMP.
+
+**Verification:** the later real Scoop lifecycle test confirmed the processes ran from apps/orfeo/current, data was written under Scoop persist, and uninstall/reinstall retained the data marker. See [TEMP observation](https://github.com/kiro5678/kirobucket/actions/runs/44318206990), [extraction experiment](https://github.com/kiro5678/kirobucket/actions/runs/44441542007), and [full lifecycle test](https://github.com/kiro5678/kirobucket/actions/runs/44448560834).
+
+**Related test-harness issue:** early lifecycle-matrix attempts using Windows PowerShell 5.1 hit parser errors in the test script before the app lifecycle ran. The final workflow was restricted to PowerShell 7; this was a test-script compatibility limitation, not an Orfeo runtime failure.
+
+## 8. StackDock documentation and prerelease version parsing disagreed with the actual package — 2026-11-20
+
+Two independent failures appeared during validation:
+
+- The README named StackDock.exe, but the ZIP contained StackDock_0.2.0-beta_x64_portable/StackDock_portable.exe. The manifest's extraction directory and shortcut were corrected to the archive's actual layout.
+- Scoop's default GitHub tag regex truncated 0.2.0-beta to 0.2.0-. Checkver was changed to explicitly capture the complete prerelease suffix using the pattern ^v(?<version>[\d.]+-[\w.]+)$.
+
+**Status:** both corrections were verified by subsequent Windows archive and forced-autoupdate runs. See [archive test](https://github.com/kiro5678/kirobucket/actions/runs/44650950721) and [autoupdate test](https://github.com/kiro5678/kirobucket/actions/runs/44651025234).
+
+## 9. GitHub's latest release pointer did not identify the newest stable ytm-rs release — 2026-11-28
+
+The GitHub Releases API latest pointer did not identify the most recently published stable release inspected (ytm-rs v0.4.0, published 2026-11-25).
+
+**Handling:** select the newest release by publication timestamp while excluding drafts and prereleases, rather than assuming the API's latest pointer is always the newest stable version.
+
+## 10. Kostricani Capture advertised a portable asset that was absent — 2026-11-28
+
+RELEASE.json referred to a separate portable EXE, but that file was absent from the downloaded ZIP and its declared direct URL returned HTTP 404. The ZIP did contain an NSIS Setup executable with a nested application payload.
+
+**Handling:** extract the nested NSIS payload from the real ZIP instead of relying on the missing portable EXE. Checkver and Autoupdate were omitted because the download page did not expose a stable versioned asset pattern or verified machine-readable release/hash endpoint; the inspected archive remains pinned for manual review.
+
+## 11. EmberDeck's Inno Setup 7.1.1 payload was unsupported by the pinned extractor — 2026-12-10
+
+7-Zip exposed only the bootstrap portion of the installer, while the pinned Scoop-compatible innounp 2.71.2 exited with code 2 and reported the Inno Setup 7.1.1 payload as unsupported.
+
+**Handling:** do not claim portable extraction. Run the publisher's supported Inno installer silently in per-user mode and target $dir. Because the vendor installation and its per-user Windows registrations still run, the manifest remains Nonportable even though application data is persisted.
+
+## 12. OddSnap's archive-validation workflow was left on an old release — 2026-12-08
+
+The existing manifest was updated to OddSnap v0.10.2, but its archive-verification workflow still downloaded v0.9.0.
+
+**Fix:** update the workflow's pinned download to the current v0.10.2 x64 portable ZIP so validation exercises the same release as the manifest.
+
+## 13. FolderSkin's first PR checks exposed test and lint defects — 2026-12-17
+
+The initial attempt had three unrelated issues: the PR title did not follow Scoop's <manifest-name>: <description> convention, the test workflow omitted checkout, and the script relied on a stale $LASTEXITCODE after invoking Scoop's PowerShell Checkver script.
+
+**Fix:** correct the PR title, add checkout, and handle the Checkver script result explicitly rather than trusting the stale native-process exit code.
+
+**Status:** corrected; the dedicated Windows Scoop installation test and related PR checks passed.
+
+## 14. GitHub App API rate limiting prevented the serial pipeline from dispatching Checkver — 2026-12-18
+
+The serial Manifest Pipeline could not dispatch its Checkver child workflow because the GitHub App installation API returned HTTP 403 rate limiting. This was an orchestration/API limit, not a manifest validation error.
+
+**Workaround:** add and merge a reusable direct-install workflow that does not depend on the blocked child-workflow dispatch. Its six-job run passed.
+
+**Status:** workaround verified; the underlying API rate limit is external.
+
+## 15. ADB Device Manager attempted to extract a ZIP that Scoop had already removed — 2026-12-18
+
+The v2.0 manifest repeated ZIP extraction in pre_install. Scoop's normal install sequence had already extracted the archive before running that hook, and its ZIP extraction routine removes the original archive. The redundant hook therefore attempted to read a file that no longer existed.
+
+**Fix:** remove the redundant pre_install extraction. The real Scoop install then passed archive/hash, shim, shortcut, and extracted-file checks.
+
+**Verification:** [Windows Scoop install](https://github.com/kiro5678/kirobucket/actions/runs/50348856319).
+
+## 16. External asset 404s blocked unrelated broad validation jobs
+
+These failures were recorded separately from the manifests being changed and were not evidence of defects in those changes:
+
+- **BatteryHub v1.1.0:** its pre-existing portable ZIP URL returned HTTP 404 and blocked an older bucket-wide lifecycle run.
+- **Quick Pill:** an unrelated package in the Notch Package Extraction Test returned HTTP 404; 20 packages were checked and one failed.
+
+No repair for either upstream asset URL was recorded in these reports. Keep them classified as external blockers, not as manifest fixes.
