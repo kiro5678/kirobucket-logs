@@ -21,7 +21,7 @@
 | File Managers & Explorers | 18 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 19 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
-| Forensics & Diagnostics | 38 | [View](#forensics-diagnostics) |
+| Forensics & Diagnostics | 39 | [View](#forensics-diagnostics) |
 | Game-Specific Tools | 6 | [View](#game-specific-tools) |
 | Games & Game Utilities | 9 | [View](#games-game-utilities) |
 | Games Tools | 19 | [View](#games-tools) |
