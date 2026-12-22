@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 20 | [View](#browsers-communication) |
+| Browsers & Communication | 22 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 12 | [View](#cross-device-integration) |
@@ -14,11 +14,11 @@
 | Paid Software | 1 | [View](#paid-software) |
 | Developer & Technical Tools | 64 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
-| Download Managers | 27 | [View](#download-managers) |
+| Download Managers | 28 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
 | File Management | 80 | [View](#file-management) |
-| File Managers & Explorers | 18 | [View](#file-managers-explorers) |
+| File Managers & Explorers | 19 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 19 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
 | Forensics & Diagnostics | 39 | [View](#forensics-diagnostics) |
@@ -27,17 +27,17 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 66 | [View](#images-photos) |
 | Keyboard & Language | 21 | [View](#keyboard-language) |
-| Media & Audio/Video | 66 | [View](#media-audio-video) |
+| Media & Audio/Video | 67 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 51 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 58 | [View](#notch) |
-| Notes & Knowledge | 28 | [View](#notes-knowledge) |
+| Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 15 | [View](#package-management) |
-| PDF & Documents | 38 | [View](#pdf-documents) |
-| Productivity & Launchers | 36 | [View](#productivity-launchers) |
+| PDF & Documents | 40 | [View](#pdf-documents) |
+| Productivity & Launchers | 38 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 9 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
@@ -50,9 +50,9 @@
 | Time Tracking & Focus | 15 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 103 | [View](#windows-customization) |
+| Windows Customization | 104 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
-| Windows Update & Management | 9 | [View](#windows-update-management) |
+| Windows Update & Management | 10 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
 **Total unique categorized manifests: 1451**
 
@@ -129,6 +129,8 @@
 | [FIG-Light](https://github.com/kiro5678/kirobucket/blob/master/bucket/FIG-Light.json) | 0.1.9 | 1.7 MiB | 2026-12-10 | Unofficial lightweight Windows client for Facebook and Instagram. | [Homepage](https://github.com/larpgod-bonjour/fig-light) |
 | [muse-wrapper](https://github.com/kiro5678/kirobucket/blob/master/bucket/muse-wrapper.json) | 1.1.6 | 2.6 MiB | 2026-12-16 | Unofficial Windows desktop client for muse.ai with tray controls, hotkeys and WebView2. | [Homepage](https://github.com/sameraskar/Rusty-Muse) |
 | [openwren](https://github.com/kiro5678/kirobucket/blob/master/bucket/openwren.json) | 0.2.1 | 64bit: 7.8 MiB | 2026-12-10 | Private desktop email client with encrypted local mail storage and optional AI writing tools. | [Homepage](https://github.com/VinceGHER/openwren) |
+| [nimbra](https://github.com/kiro5678/kirobucket/blob/master/bucket/nimbra.json) | 0.1.82 | 29.3 MiB | 2026-12-22 | Native email client supporting Gmail, Outlook, IMAP and JMAP. | [Homepage](https://nimbra.me) |
+| [rustcord](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustcord.json) | 0.4.53 | 64bit: 74.1 MiB / arm64: 61.2 MiB | 2026-12-22 | Unofficial native Discord client written in Rust. | [Homepage](https://github.com/VRonGitHub/RustCord) |
 
 ## Clipboard Tools
 
@@ -353,7 +355,7 @@ Tools focused on HDD/SSD health, SMART telemetry, drive activity and endurance, 
 | [xdman](https://github.com/kiro5678/kirobucket/blob/master/bucket/xdman.json) | 9.0.11 | 64bit: 63.2 MiB / arm64: 60.9 MiB | 2026-11-15 | Fast, resumable download accelerator and streaming video downloader. | [Homepage](https://xtremedownloadmanager.com/) |
 | [ferry](https://github.com/kiro5678/kirobucket/blob/master/bucket/ferry.json) | 0.4.2 | 15.3 MiB | 2026-12-12 | Lightweight Windows download manager with multi-connection downloads, torrents, and browser extensions. | [Homepage](https://github.com/xjuanfxx/ferry) |
 | [lanepull](https://github.com/kiro5678/kirobucket/blob/master/bucket/lanepull.json) | 1.1.0 | 3.9 MiB | 2026-12-11 | Lightweight Windows download manager. | [Homepage](https://github.com/lanepull/lanepull) |
-
+| [ClipDock](https://github.com/kiro5678/kirobucket/blob/master/bucket/ClipDock.json) | 0.5.3 | 47.2 MiB | 2026-11-15 | Windows desktop downloader for video, audio, thumbnails and captions. | [Homepage](https://github.com/Abdalllah10Ahmed/ClipDock) |
 
 ## Education & Learning
 
@@ -511,6 +513,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 | [velofiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/velofiles.json) | 0.4.2 | 35.7 MiB | 2026-12-12 | Native Windows file explorer with tabs, dual panes, File Shelf, Git overlays, and search. | [Homepage](https://github.com/shixiaozhong/VeloFiles) |
 | [rclone-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json) | 5.5.1 | 64bit: 44.0 MiB | 2026-12-16 | Portable GUI for browsing, transferring, and syncing cloud storage through rclone. | [Homepage](https://jackpison.github.io/RcloneExplorer/) |
 | [swift-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/swift-explorer.json) | 0.10.0 | 64bit: 9.7 MiB | 2026-11-18 | Rust-based file manager designed to resemble Windows 11 File Explorer. | [Homepage](https://github.com/misutesu-desu/swift-explorer) |
+| [Glint-shadijhade](https://github.com/kiro5678/kirobucket/blob/master/bucket/Glint-shadijhade.json) | 0.27.0 | 22.5 MiB | 2026-12-22 | Fast native Windows file explorer with folder sizes, instant search, tabs and dual panes. | [Homepage](https://github.com/shadijhade/glint) |
 
 ## Folder & Icon Customization
 
@@ -820,6 +823,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [audify](https://github.com/kiro5678/kirobucket/blob/master/bucket/audify.json) | 1.0.3 | 64bit: 26.0 MiB | 2026-11-26 | Offline audio sample and music library manager with waveform editing and local AI tagging. | [Homepage](https://github.com/saimdeniz/audify) |
 | [ytm-rs](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytm-rs.json) | 0.4.0 | 16.2 MiB | 2026-11-25 | Native YouTube Music desktop player with synchronized lyrics, downloads, and system media controls. | [Homepage](https://github.com/grapedjuice/ytm-rs) |
 | [audiofork](https://github.com/kiro5678/kirobucket/blob/master/bucket/audiofork.json) | 0.1.1 | 2.1 MiB | 2026-12-10 | Per-application audio routing utility for Windows. | [Homepage](https://github.com/VimukthiPramudantha/AudioFork) |
+| [MiniMaxH3-Studio](https://github.com/kiro5678/kirobucket/blob/master/bucket/MiniMaxH3-Studio.json) | 1.4.1 | 9.4 MiB | 2026-12-21 | Local desktop studio for MiniMax H3 video and audio generation using ComfyUI. | [Homepage](https://github.com/marcoand75/MinimaxH3-Studio) |
 
 ## Network & DNS
 
@@ -997,6 +1001,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [znote](https://github.com/kiro5678/kirobucket/blob/master/bucket/znote.json) | 4.9.3 | 64bit: 224.9 MiB | 2026-09-14 | Markdown-based note-taking app for developers. | [Homepage](https://github.com/alagrede/znote-app) |
 | [stiki](https://github.com/kiro5678/kirobucket/blob/master/bucket/stiki.json) | 0.1.34 | 1.9 MiB | 2026-12-08 | Local sticky notes that appear from the edges of the desktop and can be pinned while working. | [Homepage](https://github.com/frypan05/Stiki-Releases) |
 | [BlocNote](https://github.com/kiro5678/kirobucket/blob/master/bucket/BlocNote.json) | 1.0.0 | 64bit: 92.2 MiB | 2026-12-03 | Windows text and Markdown editor with side-by-side preview and saved annotations. | [Homepage](https://github.com/patricks77/BlocNote) |
+| [Anvil-Space](https://github.com/kiro5678/kirobucket/blob/master/bucket/Anvil-Space.json) | 0.7.3 | 4.8 MiB | 2026-12-20 | Local-first infinite canvas for notes and ideas. | [Homepage](https://github.com/Astrojorn/anvil-space-public) |
 
 ## Other Utilities
 
@@ -1218,6 +1223,8 @@ Software that requires a paid license or subscription for its intended use.
 | [softwareok-winscan2pdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-winscan2pdf.json) | 9.79 | 195.8 KiB | 2026-10-13 | Save scanned documents as PDF files. | [Homepage](https://www.softwareok.com/?Download=WinScan2PDF) |
 | [dangerzone](https://github.com/kiro5678/kirobucket/blob/master/bucket/dangerzone.json) | 0.11.2 | — | 2026-12-09 | Convert potentially dangerous PDFs, office documents, and images to safe PDFs. | [Homepage](https://dangerzone.rocks/) |
 | [docuview](https://github.com/kiro5678/kirobucket/blob/master/bucket/docuview.json) | 1.6.0 | 88.7 MiB | 2026-12-12 | Portable document viewer for Windows and Linux. | [Homepage](https://github.com/Tombytee/DocuView) |
+| [RustPDF](https://github.com/kiro5678/kirobucket/blob/master/bucket/RustPDF.json) | 0.1.0 | 6.8 MiB | 2026-12-22 | Offline PDF studio for organizing, converting, securing and optimizing PDFs. | [Homepage](https://github.com/badgujarkunal93-blip/rustpdf) |
+| [NoteComplete](https://github.com/kiro5678/kirobucket/blob/master/bucket/NoteComplete.json) | 2.1.94 | 133.5 MiB | 2026-12-22 | Cross-platform document reader and editor. | [Homepage](https://github.com/Emefedez/NoteComplete) |
 
 ## Productivity & Launchers
 
@@ -1261,6 +1268,8 @@ Software that requires a paid license or subscription for its intended use.
 | [winpinmenu](https://github.com/kiro5678/kirobucket/blob/master/bucket/winpinmenu.json) | 0.1.1 | 64bit: 334.2 KiB / 32bit: 282.0 KiB / arm64: 313.3 KiB | 2024-12-12 | Portable menu for pinning folders and Quick Launch-style menus to the Windows taskbar. | [Homepage](https://github.com/hatelamers/WinPinMenu) |
 | [wox](https://github.com/kiro5678/kirobucket/blob/master/bucket/wox.json) | 2.4.8 | 64bit: 61.8 MiB | 2026-10-31 | A fully native, open-source launcher for Windows, macOS, and Linux. | [Homepage](https://github.com/Wox-launcher/Wox) |
 | [kostricani-orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-orbit.json) | 0.3.0 | 96.0 MiB | — | Windows launcher for organizing application shortcuts and launching desktop programs. | [Homepage](https://kostricani.com/orbit/) |
+| [Flick-akshit-bansal11](https://github.com/kiro5678/kirobucket/blob/master/bucket/Flick-akshit-bansal11.json) | 1.0.2 | 28.7 MiB | 2026-12-22 | Free, open-source, keyboard-first launcher for Windows, macOS and Linux. | [Homepage](https://flicksearch.app) |
+| [Marllers-Shake-n-Launch](https://github.com/kiro5678/kirobucket/blob/master/bucket/Marllers-Shake-n-Launch.json) | 1.4.0 | 72.8 MiB | 2026-12-19 | Lightweight Windows launcher opened by shaking the mouse pointer along the screen edge. | [Homepage](https://github.com/Marller364/Marllers-Shake-n-Launch) |
 
 ## Numpad & Macro Controllers
 
@@ -1679,6 +1688,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [estudio-de-widgets](https://github.com/kiro5678/kirobucket/blob/master/bucket/estudio-de-widgets.json) | 0.1.0 | 20.7 MiB | 2026-12-07 | Visual editor for building and modifying Rainmeter desktop skins and widgets. | [Homepage](https://github.com/yisus1002/estudio-widgets) |
 | [OurWallpaper](https://github.com/kiro5678/kirobucket/blob/master/bucket/OurWallpaper.json) | 1.0.15 | 6.8 MiB | 2026-12-16 | Portable adaptive live wallpaper engine for Windows. | [Homepage](https://github.com/itsALONE/OurWallpaper) |
 | [DiyarDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/DiyarDesk.json) | 0.5.8 | 10.3 MiB | 2026-12-16 | Adaptive Windows desktop wallpaper engine with a native Rust and OpenGL renderer. | [Homepage](https://github.com/adam0307a/DiyarDesk) |
+| [GlassShell](https://github.com/kiro5678/kirobucket/blob/master/bucket/GlassShell.json) | 1.0.2 | 3.5 MiB | 2026-12-19 | Portable native Windows desktop shell with widgets, dock, taskbar tools and utilities. | [Homepage](https://github.com/leqsiii/GlassShell) |
 
 ## Windows Privacy & Tweaks
 
@@ -1759,7 +1769,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [sordum-safe-mode-launcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-safe-mode-launcher.json) | 1.1 | 983.4 KiB | 2025-09-22 | Safe Mode Launcher is a freeware GUI app to restart your computer in Safe Mode. | [Homepage](https://www.sordum.org/12964/safe-mode-launcher-v1-1/) |
 | [sordum-windows-update-blocker](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-windows-update-blocker.json) | 1.8 | 1.0 MiB | 2026-06-16 | Sordum's Windows Update Blocker. A freeware that helps you to completely disable or enable Automatic Updates on your Windows system | [Homepage](https://www.sordum.org/9470/windows-update-blocker-v1-8/) |
 | [MassDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/MassDesk.json) | 0.3.0 | 13.7 MiB | 2026-12-03 | Portable Windows frontend for downloading Microsoft products and managing activation through MAS. | [Homepage](https://github.com/jauzin23/MassDesk) |
-
+| [fluenttaskscheduler](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluenttaskscheduler.json) | 2.0.0 | 64bit: 71.6 MiB / arm64: 69.3 MiB | 2026-12-22 | WinUI 3 interface for viewing, creating, running, snoozing and managing Windows scheduled tasks. | [Homepage](https://github.com/TRGamer-tech/FluentTaskScheduler) |
 
 ## Workspace
 

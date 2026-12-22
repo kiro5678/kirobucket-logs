@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-16
+**Last checked:** 2026-12-22
 
 This file contains only candidates that still lack a suitable, version-pinned Windows package for a maintainable Scoop manifest. Dated batches and earlier research snapshots are stored in [Project review history](project-review-history.md). Candidate acceptance and package-inspection requirements are defined in [Manifest authoring](manifest-authoring.md#شروط-قبول-حزمة-مرشحة-إلى-scoop).
 
@@ -56,3 +56,19 @@ Projects with no currently published usable standalone Windows application packa
 - **Source:** [iamkarlson/Mahou](https://github.com/iamkarlson/Mahou)
 - **Windows package status:** Windows utility, but no current versioned GitHub release asset or stable official Windows download with a verifiable checksum was found.
 - **Decision:** defer until a reproducible Windows package is published.
+
+## 2026-12-22 review batch
+
+The following submissions were checked against their upstream repositories, release assets and Windows packaging instructions. No placeholder manifest was added for projects that lack a suitable version-pinned Windows package.
+
+| Project | Current package status | Decision |
+| --- | --- | --- |
+| [Rave](https://github.com/henrikekblad/rave) | Self-hosted collaboration server distributed for Docker/Proxmox; current release packages target Linux rather than a standalone Windows desktop application. | Not a Windows desktop Scoop package. Reassess only if upstream publishes a supported Windows desktop package. |
+| [OpenNotes](https://github.com/mathnotes-app/OpenNotes) | Mobile Ink/local-first notes project; no version-pinned Windows desktop release asset was found. | No standalone Windows package to install or update with Scoop. |
+| [Pigoune](https://github.com/Gor3pig/Pigoune) | Native GNOME application distributed through Linux package formats; no Windows build is published. | Linux-only desktop application; not applicable to the Windows bucket. |
+| [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) | Runs Android in a browser tab using WebAssembly and a real Linux kernel; no Windows desktop installer or standalone executable is published. | Browser-based project, not a Windows desktop package. |
+| [PyWall](https://github.com/SysAdminDoc/PyWall) | Python source application with third-party dependencies and optional Windows service/elevation behavior; no self-contained, versioned Windows release package was found. | Defer until upstream publishes a pinned Windows bundle or documents a reproducible dependency/runtime package and lifecycle. |
+| [txtCaster](https://torkiv.com/txtcaster/) | Windows setup download is exposed through a mutable/non-versioned download endpoint; no matching versioned release URL and independently verifiable SHA-256 were found. | Defer until a stable versioned download and checksum/update source are published. |
+| [APK Installer](https://github.com/Paving-Base/APK-Installer) | The project builds an unsigned MSIX package and generates a temporary signing certificate. Its documented manual installation flow requires importing that certificate into a Windows trust store. | Do not automate certificate trust changes from a Scoop manifest. Reassess if upstream publishes a signed package or a documented install path that does not require trusting a generated certificate. |
+| [MeowBrowser](https://github.com/daniladev13/meow-browser) | Windows distribution is a custom setup wizard; no supported portable package or documented unattended install/uninstall switches were found. | Defer rather than run an opaque setup from Scoop. Reassess when upstream documents switches or publishes a portable build. |
+
