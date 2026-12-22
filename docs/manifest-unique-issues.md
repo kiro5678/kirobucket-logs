@@ -155,6 +155,18 @@ The existing `eric-mftecmd.json` referenced the official .NET 10 ZIP but did not
 
 **Status:** corrected and verified. The automatic documentation-table updater was separately unable to find its configured canonical manifest-review document in `kirobucket-logs`; that failure is unrelated to the MFTECmd manifest and did not invalidate the tests above.
 
+## 18. FileHound ZIP manifest and .NET single-file extraction classification — 2026-12-22
+
+The existing `filehound.json` used the standalone `FileHound.exe` release asset. The upstream v1.4.2 release also publishes `FileHound-v1.4.2-win-x64.zip`, which contains the same executable.
+
+**Archive verification:** GitHub Release metadata publishes SHA-256 `9afa389e0c04ac00debb732859076f00257c048822b3160c0d2ece1addc60b61`. GitHub Actions independently downloaded and extracted the 63,498,369-byte ZIP with 7-Zip. It contains exactly one root-level file, `FileHound.exe` (143,418,324 bytes); no `extract_dir` is needed.
+
+**Portability classification:** the upstream build script publishes with `PublishSingleFile=true` and `IncludeNativeLibrariesForSelfExtract=true`. Microsoft's .NET single-file documentation states that Windows extracts those bundled native runtime components beneath `%TEMP%\.net` by default. Wrapping the same EXE in ZIP does not alter this behavior, so FileHound is classified as **Nonportable** under the bucket's portability rules. User settings, indexes and recovery logs remain in `%LOCALAPPDATA%\FileHound`; this user-data path alone does not determine the class.
+
+**Fix:** change the existing `bucket/filehound.json` to the official ZIP URL and verified SHA-256; update the `autoupdate` ZIP template; retain the root-level `FileHound.exe` shim and shortcut; keep the runtime-extraction and data-location notes. Add FileHound to the canonical Nonportable source list and move it from the Portable EXE inventory to Nonportable ZIP.
+
+**Verification:** the archive inspector, Scoop archive-path validator, `checkver`, forced `autoupdate`, and full install/uninstall lifecycle workflow are configured to run for the updated manifest. The standalone ZIP extraction check passed; lifecycle tests are tracked in [GitHub Actions](https://github.com/kiro5678/kirobucket/actions).
+
 ---
 
 ## MuMuPlayer Scoop Upgrade Handling
