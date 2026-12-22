@@ -167,6 +167,22 @@ The existing `filehound.json` used the standalone `FileHound.exe` release asset.
 
 **Verification:** all targeted checks passed: [7-Zip archive inspection](https://github.com/kiro5678/kirobucket/actions/runs/51093913689), [Scoop archive/hash/path validation](https://github.com/kiro5678/kirobucket/actions/runs/51093913615), [Checkver in Windows PowerShell and PowerShell 7](https://github.com/kiro5678/kirobucket/actions/runs/51093914512), and [Scoop install, shim/shortcut, and uninstall lifecycle](https://github.com/kiro5678/kirobucket/actions/runs/51093930860). The separate generated-documentation workflow failed during its initial setup because its expected canonical manifest-review document was missing; the Nonportable source list and portability inventory were updated directly.
 
+## 19. Sediment Windows Scoop manifest, persisted settings and in-app updater — 2026-12-22
+
+Added `bucket/sediment.json` for the upstream v0.1.1 Windows x64 and ARM64 release binaries. No existing matching manifest was found in the bucket or the checked Scoop Main/Extras/Versions repositories.
+
+**Release verification:** GitHub Release metadata publishes SHA-256 digests for both Windows assets. GitHub Actions independently downloaded each binary and confirmed its SHA-256, PE product name (`Sediment`), description and file version (`0.1.1`). Both binaries are Authenticode `NotSigned`; this is disclosed rather than treated as a checksum failure.
+
+**Manifest design:** use the standalone EXE assets directly; add the `sediment` command shim and Start Menu shortcut; use GitHub Release `tag_name` for Checkver and versioned URLs for both architectures. The manifest does not run the vendor `install.ps1` because that script installs into `%LOCALAPPDATA%`, adds a per-user PATH entry and creates its own shortcut.
+
+**Persist handling:** Sediment stores settings and optionally remembered VirusTotal/Triage API keys in `%APPDATA%\Sediment`. The manifest migrates this directory into `$persist_dir\config` and creates a junction at the original path. Its pre-uninstall hook removes only the junction after verifying the target, leaving persisted settings in place. The lifecycle test simulates an existing settings directory and validates migration, uninstall retention and reinstall reconnection.
+
+**Updater caveat:** Sediment's built-in updater is retained. Upstream code resolves the running executable's canonical path and replaces that executable in place after verifying the release checksum. On a Scoop installation this can update the binary inside the current version directory without updating Scoop's version metadata. The manifest note warns users to use Scoop for version updates; it does not silently disable the in-app feature.
+
+**License:** `PolyForm-Small-Business-1.0.0`, not an OSI-approved open-source license. The manifest links the exact license and calls out its small-business and commercial-use eligibility terms.
+
+**Verification:** both release binaries and their hashes passed the official package inspector; the manifest passed Scoop autoupdate and archive-path validation. The dedicated lifecycle workflow is testing settings migration and uninstall/reinstall behavior: [Sediment Scoop Lifecycle Test](https://github.com/kiro5678/kirobucket/actions).
+
 ---
 
 ## MuMuPlayer Scoop Upgrade Handling
