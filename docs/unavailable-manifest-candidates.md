@@ -4,6 +4,22 @@
 
 This page records software from repository research that does not currently have a suitable, version-pinned Windows download for a maintainable Scoop manifest. These are documentation-only entries: they are not active manifests and are not kept as placeholder JSON files in `bucket/` or `under review scoop bucket/`.
 
+## Current unavailable entries transferred from the review queue
+
+Projects with no currently published usable standalone Windows application package. Reassess this table when upstream publishes a Windows release or a usable application package.
+
+| Manifest / project | Installer/package or source status | Outstanding verification / blocker |
+| --- | --- | --- |
+| [Aurora Desktop](https://github.com/pplmx/aurora) | Latest v1.1 release publishes Windows CLI binaries but no Windows desktop executable or setup package | The README describes a Windows desktop app, and the release workflow expects `Aurora.exe` and a `*Setup*.exe`, but neither is attached to the current release. Reassess after the desktop build is published as a stable Windows asset. |
+| [FTA-Manager](https://github.com/feiglein74/FTA-Manager) | PowerShell module source, ModuleVersion 1.2.0; no release assets | The repository contains a `.psd1`/`.psm1` module and helper scripts, but no published Windows binary or versioned release package. The README mentions an optional `SetFTA.exe`, which is not present in the repository root or `tools/`. Establish a pinned module package and a useful Scoop import/usage entry point before creating a manifest. |
+| [Windows Migration Health](https://github.com/NeedyNeet/windows-migration-health) | PowerShell script suite, latest release v2.3 has no attached assets | The `.cmd` launchers depend on sibling `.ps1` files and repository-relative `local`/configuration paths. Verify the tagged source archive layout, report/config persistence, and a versioned download with a verified SHA-256 before creating a manifest. |
+| [DefaultFast](https://github.com/projectGloria/DefaultFast) | Rust source; README identifies v0.1.0-beta.7, but no release assets are published | The repository currently has no downloadable Windows executable in its Releases collection. The documented source build requires Rust 1.88+; a pinned Windows build and verified executable/launch path are required before manifest work. |
+| [Icon Associator](https://github.com/Lexz-08/icon-associator) | .NET DLL library only | The only release asset is `icon-associator.dll` (6,656 bytes), intended to be referenced by a C# application rather than launched as a standalone Windows program. Do not create a standalone Scoop application manifest for this library. |
+| [ArboraFM](https://arborafm.dev/download) | Official download endpoint unavailable during inspection | DNS resolution failed for the official download endpoint; no Windows package, version, or SHA-256 could be verified. Reassess when the official download page is reachable. |
+| [VoxPlayer](https://github.com/VoxHash/VoxPlayer) | Windows ZIP is available only as a GitHub Actions artifact; published GitHub Release contains Android APKs, and PyPI provides a Python package | No permanent standalone Windows release asset with a stable download URL and digest is published. Do not create a Scoop manifest from the temporary CI artifact or the Python package. Reassess when a Windows binary is attached to a stable release. |
+| [Grid Desktop](https://github.com/pelach/grid-desktop) | GNOME Shell extension (GJS/Clutter) | Supports GNOME Shell 48–51 on Linux only; the repository does not publish a standalone Windows executable or Windows package. It is not applicable to the Windows Scoop bucket. |
+| [word-sys-pdf-editor](https://github.com/word-sys/word-sys-pdf-editor) | Latest v1.12.1 release publishes AppImage, DEB, and Linux archive packages only | The release assets contain no Windows package, and the official build workflow runs on Ubuntu with GTK 4 and libadwaita dependencies. It is not currently a Windows Scoop candidate. |
+
 ## Talon — Raven Development Team
 
 - **Source:** [ravendevteam/talon](https://github.com/ravendevteam/talon)
@@ -358,3 +374,4 @@ Evidence reviewed on 2026-12-05:
 - [Official Inno Setup definition](https://github.com/samuelgoestomars2607/USBCD/blob/main/installer/USBCD.iss)
 - [Official privileged setup helper](https://github.com/samuelgoestomars2607/USBCD/blob/main/installer/setup-helper.ps1)
 - [Official application configuration path](https://github.com/samuelgoestomars2607/USBCD/blob/main/host/src/config.rs)
+

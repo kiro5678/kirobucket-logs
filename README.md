@@ -38,4 +38,4 @@ The refresh workflow requires the `KIROBUCKET_LOGS_TOKEN` Actions secret in this
 - [Developer index](categories/categories%20Developer%20Index.md)
 - [Portability inventory](categories/manifest-portability.md)
 - [Nonportable classification source](categories/manifest-portability-nonportable.md)
-- [Reviewed GitHub projects](docs/reviewed-github-projects.md)
+- [Projects under review](docs/reviewed-github-projects.md)
