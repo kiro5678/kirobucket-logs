@@ -7,6 +7,10 @@ This folder contains the curated records retained from the former `manifests/` d
 - [Unique technical issues](manifest-unique-issues.md) — the distinct failure modes, symptoms, causes, fixes or workarounds, and available validation evidence retained from the former manifest logs.
 - [Full problem-resolution knowledge base](log-problem-resolution-knowledge-base.md) — the repository-wide incident history and the required format for recording future fixes.
 
+## Project review
+
+- [Manifest review and unavailable projects](manifest-review.md) — current review queue and consolidated project-review history for December 16–19, 2026.
+
 ## Portability classification
 
 - [Portability classification rules](portability-classification-rules.md) — a concise reference for classifying Scoop manifests.
