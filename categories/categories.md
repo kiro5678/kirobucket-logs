@@ -38,11 +38,11 @@
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 40 | [View](#pdf-documents) |
 | Productivity & Launchers | 39 | [View](#productivity-launchers) |
-| Security | 49 | [View](#security) |
+| Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 85 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 84 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1484**
+**Total unique categorized manifests: 1483**
 
 ## Android & Device Tools
 
@@ -1308,7 +1308,6 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating file hashes and verifying checksum files on Windows. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
-| [LocalGateKeys](https://github.com/kiro5678/kirobucket/blob/master/bucket/LocalGateKeys.json) | 1.6.0.0 | — | — | Local-first password manager and passkey vault for Windows (Microsoft Store). | [Homepage](https://localgatekeys.app) |
 | [astel](https://github.com/kiro5678/kirobucket/blob/master/bucket/astel.json) | 26.11 | 878.7 KiB | 2026-10-10 | Encrypted password manager for Windows. | [Homepage](https://github.com/turkaysoft/astel) |
 | [Auslogics-anti-malware](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-anti-malware.json) | 1.23.0.4 | 16.0 MiB | 2026-05-19 | Malware scanning and protection utility | [Homepage](https://www.auslogics.com/en/software/anti-malware/) |
 | [fastsigcheck-thiojoe](https://github.com/kiro5678/kirobucket/blob/master/bucket/fastsigcheck-thiojoe.json) | 1.0.1 | 42.9 KiB | 2024-06-24 | Verify embedded Windows Authenticode signatures through the native WinVerifyTrust API. | [Homepage](https://github.com/ThioJoe/FastSigCheck) |
