@@ -12,6 +12,11 @@ This folder contains the curated records retained from the former `manifests/` d
 - [Project review history](project-review-history.md) — dated research, packaging decisions, release details, and validation records.
 - [Unavailable manifest candidates](unavailable-manifest-candidates.md) — the current unavailable-candidate list and unresolved Windows packaging blockers; dated batch research is kept in project review history.
 
+
+## Cross-platform package notes
+
+- [Cross-platform apps and release packages](cross-platform-packages.md) — records non-Windows release packages for projects that also have Windows Scoop manifests, so the Windows bucket is not mistaken for the complete upstream distribution.
+
 ## Portability classification
 
 - [Portability classification rules](portability-classification-rules.md) — a concise reference for classifying Scoop manifests.
