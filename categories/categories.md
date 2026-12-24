@@ -1580,7 +1580,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [vovsoft-time-sync](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-time-sync.json) | 3.2 | 2.9 MiB | 2026-08-13 | A lightweight utility for synchronizing the Windows clock with NTP servers. | [Homepage](https://vovsoft.com/software/time-sync/) |
 | [zenbreak](https://github.com/kiro5678/kirobucket/blob/master/bucket/zenbreak.json) | 1.0.3 | 64bit: 54.6 MiB | 2024-09-01 | Desktop break reminder application for reducing screen fatigue and improving well-being. | [Homepage](https://zenbreak.app) |
 
-| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.15.0-build.209 | 5.7 MiB | 2026-12-24 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
+| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.16.0-build.210 | 5.7 MiB | 2026-12-24 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
 ## Translation & OCR
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
