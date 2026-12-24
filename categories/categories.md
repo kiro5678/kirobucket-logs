@@ -38,11 +38,11 @@
 | Package Management | 15 | [View](#package-management) |
 | PDF & Documents | 40 | [View](#pdf-documents) |
 | Productivity & Launchers | 39 | [View](#productivity-launchers) |
-| Security | 48 | [View](#security) |
+| Security | 49 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 84 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 85 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1482**
+**Total unique categorized manifests: 1484**
 
 ## Android & Device Tools
 
@@ -1308,6 +1308,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating file hashes and verifying checksum files on Windows. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
+| [LocalGateKeys](https://github.com/kiro5678/kirobucket/blob/master/bucket/LocalGateKeys.json) | 1.6.0.0 | — | — | Local-first password manager and passkey vault for Windows (Microsoft Store). | [Homepage](https://localgatekeys.app) |
 | [astel](https://github.com/kiro5678/kirobucket/blob/master/bucket/astel.json) | 26.11 | 878.7 KiB | 2026-10-10 | Encrypted password manager for Windows. | [Homepage](https://github.com/turkaysoft/astel) |
 | [Auslogics-anti-malware](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-anti-malware.json) | 1.23.0.4 | 16.0 MiB | 2026-05-19 | Malware scanning and protection utility | [Homepage](https://www.auslogics.com/en/software/anti-malware/) |
 | [fastsigcheck-thiojoe](https://github.com/kiro5678/kirobucket/blob/master/bucket/fastsigcheck-thiojoe.json) | 1.0.1 | 42.9 KiB | 2024-06-24 | Verify embedded Windows Authenticode signatures through the native WinVerifyTrust API. | [Homepage](https://github.com/ThioJoe/FastSigCheck) |
@@ -1437,6 +1438,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [ram-control-center](https://github.com/kiro5678/kirobucket/blob/master/bucket/ram-control-center.json) | 1.0.1 | 11.7 MiB | 2026-12-09 | Windows memory and system utility with diagnostics, disk treemap, and reversible tweaks. | [Homepage](https://github.com/ecfc2015/Ram-Control-Center) |
 | [stellarhub](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellarhub.json) | 1.1.1 | 21.9 MiB | 2026-11-19 | Windows control center for live hardware monitoring, drivers, apps, storage analysis, cleanup, and hardware tests. | [Homepage](https://github.com/estebanarosemena/StellarHub) |
 | [EmberDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/EmberDeck.json) | 0.22.0 | 89.8 MiB | 2026-12-10 | Windows dashboard for hardware monitoring, music, audio, games, and shortcuts. | [Homepage](https://github.com/morty8170/EmberDeck) |
+| [CheckIT](https://github.com/kiro5678/kirobucket/blob/master/bucket/CheckIT.json) | 1.0.5 | 93.8 MiB | 2026-12-04 | Taskbar hardware monitor for CPU, GPU, memory, motherboard, network, disks, fans, Bluetooth, and Wi-Fi. | [Homepage](https://github.com/chiefhamim/CheckIT) |
 | [softwareok-3d-benchmark-ok](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-3d-benchmark-ok.json) | 2.55 | 64bit: 1.5 MiB | 2026-05-15 | Benchmark 3D graphics performance. | [Homepage](https://www.softwareok.com/?Download=3D.Benchmark.OK) |
 | [aurelitec-injuredpixels](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-injuredpixels.json) | 4.0.0.127 | 40.2 KiB | 2017-02-06 | Portable display test utility for finding dead, stuck, hot, or defective pixels. | [Homepage](https://www.aurelitec.com/injuredpixels/) |
 | [aurelitec-pixelhealer](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-pixelhealer.json) | 1.5.0.30 | 24.8 KiB | 2015-11-06 | Portable display utility that attempts to recover stuck or hot pixels. | [Homepage](https://www.aurelitec.com/pixelhealer/) |
@@ -1578,7 +1580,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [vovsoft-time-sync](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-time-sync.json) | 3.2 | 2.9 MiB | 2026-08-13 | A lightweight utility for synchronizing the Windows clock with NTP servers. | [Homepage](https://vovsoft.com/software/time-sync/) |
 | [zenbreak](https://github.com/kiro5678/kirobucket/blob/master/bucket/zenbreak.json) | 1.0.3 | 64bit: 54.6 MiB | 2024-09-01 | Desktop break reminder application for reducing screen fatigue and improving well-being. | [Homepage](https://zenbreak.app) |
 
-| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.15.0-build.209 | 5.7 MiB | 2026-12-24 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
+| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.16.0-build.210 | 5.7 MiB | 2026-12-24 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
 ## Translation & OCR
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
