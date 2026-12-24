@@ -264,3 +264,13 @@ Do not manually delete persist\mumuplayer\install, configs, vms or nx_device. Th
 The regression uses a mock installer. It does not run the real MuMu installer, boot Android, verify host virtualization drivers or validate a Windows reboot. The first real upgrade on the user's machine remains the final integration test.
 
 ---
+
+## 21. Sukut ZIP's actual top-level directory differed from its documented/package-source name — 2026-12-24
+
+The Sukut 0.6.0 Windows ZIP passed its SHA-256 check, but the manifest's extraction directory did not match the archive. The initial manifest expected `Sukut-0.6.0-win-x64`; removing `extract_dir` was also incorrect because the archive does not place `Sukut.exe` directly at the ZIP root. GitHub Actions' 7-Zip inspection showed the actual paths under `Sukut-0.6.0-r3-win-x64/\`, including `Sukut-0.6.0-r3-win-x64/Sukut.exe`.
+
+**Fix:** set the current manifest's `extract_dir` to `Sukut-0.6.0-r3-win-x64` and its autoupdate template to `Sukut-$version-r3-win-x64`. Keep `bin` as `Sukut.exe`; Scoop strips the verified top-level directory before creating the shim and shortcut. The release asset hash remains `75b29fcab4b71aa5e28f665fde566239e286860d3d01f0312d34c12644e7138d`, matching the GitHub release asset digest.
+
+**Verification:** [manifest archive/path validation passed](https://github.com/kiro5678/kirobucket/actions/runs/51591724186).
+
+**Maintenance note:** the archive currently uses the literal `r3` package-directory suffix. The checkver script discovers the version, release tag and ZIP filename, not the ZIP's internal directory name. Reinspect the next release archive and update the suffix in both `extract_dir` and `autoupdate.extract_dir` if the publisher changes it.
