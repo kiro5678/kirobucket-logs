@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-22
+**Last checked:** 2026-12-26
 
 This file contains only candidates that still lack a suitable, version-pinned Windows package for a maintainable Scoop manifest. Dated batches and earlier research snapshots are stored in [Project review history](project-review-history.md). Candidate acceptance and package-inspection requirements are defined in [Manifest authoring](manifest-authoring.md#شروط-قبول-حزمة-مرشحة-إلى-scoop).
 
@@ -76,14 +76,14 @@ The following submissions were checked against their upstream repositories, rele
 
 ## 2026-12-26 desktop software review
 
-The following Windows projects have official releases, but their current packaging or required system components do not meet the bucket's portable-first acceptance rules. No manifest was created; revisit only after a reviewed Nonportable decision or a verified portable distribution is available.
+The initial review deferred all seven projects pending Nonportable and package-lifecycle decisions. Follow-up on 2026-12-26 added `bucket/auradesktop.json` and `bucket/breeze-browser.json` as Nonportable manifests because both require the system WebView2 Runtime. `bucket/lume-hloongdev.json` was already present. DocPipe, Ghost Proxifier Pro, Stillvale, and puw_notch remain deferred because their installer, updater, or service/uninstaller lifecycle is not sufficiently verified.
 
 | Project | Current package status | Outstanding blocker / decision |
 | --- | --- | --- |
-| [Auradesktop](https://github.com/ziroumobile/Auradesktop) | v0.2.7 uses an Inno Setup installer that extracts the app executable. | The official installer bootstraps the system WebView2 Runtime. A Scoop extraction-only manifest would not supply that system dependency; requires explicit Nonportable approval. |
+| [Auradesktop](https://github.com/ziroumobile/Auradesktop) | v0.2.7 also publishes a standalone `Auradesktop.exe`; `bucket/auradesktop.json` uses this direct executable rather than running Inno Setup. | Added as Nonportable. The core UI still requires the system WebView2 Runtime; the manifest documents the prerequisite and does not install it. |
 | [DocPipe](https://github.com/ahmedxgouda/DocPipe) | v0.4.4 publishes Windows x64 MSI and NSIS setup packages. | Tauri uses the system WebView2 Runtime. Extracting the MSI does not bundle or install that runtime; requires explicit Nonportable approval. |
-| [Lume Desktop](https://github.com/HLoongDev/Lumedesktop) | v1.1.7 publishes an Inno Setup package; manifests also exist in other Scoop buckets. | Requires the system WebView2 Runtime. External manifests are not copied until the Nonportable dependency and persistence behavior are accepted for this bucket. |
-| [Breeze Browser](https://github.com/Iq0om/Breeze-Browser) | v0.9.11 publishes a portable ZIP. | The application depends on the Evergreen WebView2 Runtime installed outside the app folder. The ZIP alone is not a self-contained portable app; requires explicit Nonportable approval. |
+| [Lume Desktop](https://github.com/HLoongDev/Lumedesktop) | v1.1.7 publishes an Inno Setup package; `bucket/lume-hloongdev.json` already exists in this bucket. | Existing manifest remains Nonportable because the app requires the system WebView2 Runtime. No duplicate manifest was added. |
+| [Breeze Browser](https://github.com/Iq0om/Breeze-Browser) | v0.9.11 publishes `Breeze-Portable-0.9.11-x64.zip`; `bucket/breeze-browser.json` extracts this archive directly. | Added as Nonportable because the app requires the Evergreen WebView2 Runtime outside Scoop. The browser profile remains under `%LOCALAPPDATA%\\Breeze`. |
 | [Ghost Proxifier Pro](https://github.com/liliBestCoder/ghost-proxifier-pro) | v1.3.1 publishes a Windows portable ZIP. | Upstream documents a Windows security service/Watchdog from v1.3.0 onward. Verify whether the service is required for the core app and review service lifecycle before any manifest is added. |
 | [Stillvale](https://github.com/stillvale/stillvale) | v0.10.0 publishes a Windows setup EXE; no standalone portable archive was confirmed. | Upstream's installation script stages the installer in the Windows temporary directory and runs it. The executable's setup payload and WebView2 requirements have not been proven extractable into the Scoop app directory. |
 | [puw_notch](https://github.com/erikpuw/puw_notch) | v1.0.64 is a custom setup executable containing a compressed payload. | The setup writes to Program Files, registers an uninstall entry, creates shortcuts, and can create a scheduled task. This is not a portable archive; requires explicit Nonportable approval. |
