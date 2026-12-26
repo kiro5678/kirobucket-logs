@@ -35,14 +35,14 @@
 | Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
-| Package Management | 15 | [View](#package-management) |
-| PDF & Documents | 40 | [View](#pdf-documents) |
+| Package Management | 16 | [View](#package-management) |
+| PDF & Documents | 41 | [View](#pdf-documents) |
 | Productivity & Launchers | 39 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 88 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 89 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -50,7 +50,7 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 108 | [View](#windows-customization) |
+| Windows Customization | 110 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
@@ -1208,6 +1208,8 @@ Software that requires a paid license or subscription for its intended use.
 | [wingetix](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingetix.json) | 1.3.1 | 74.7 MiB | 2026-12-13 | Windows GUI for managing software updates and system utilities through WinGet. | [Homepage](https://github.com/joselyky/Wingetix) |
 | [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json) | 0.5.5 | 15.8 MiB | 2026-12-10 | Fast, GPU-accelerated, open-source Windows app store built in Rust with GPUI. | [Homepage](https://github.com/dcryptoniun/AltairAppStore) |
 | [WinGetCatalogue](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinGetCatalogue.json) | 0.1.6 | 64bit: 40.9 MiB | 2026-12-03 | Desktop catalogue for exploring WinGet packages, categories, and installed software. | [Homepage](https://github.com/patricks77/WinGetCatalogue) |
+| [Wintainium](https://github.com/kiro5678/kirobucket/blob/master/bucket/Wintainium.json) | 0.5.0 | — | 2026-12-25 | Track and update manually installed Windows applications from their release sources. | [Homepage](https://github.com/Ay1man2/Wintainium) |
+
 
 ## PDF & Documents
 
@@ -1255,6 +1257,8 @@ Software that requires a paid license or subscription for its intended use.
 | [docuview](https://github.com/kiro5678/kirobucket/blob/master/bucket/docuview.json) | 1.6.0 | 88.7 MiB | 2026-12-12 | Portable document viewer for Windows and Linux. | [Homepage](https://github.com/Tombytee/DocuView) |
 | [RustPDF](https://github.com/kiro5678/kirobucket/blob/master/bucket/RustPDF.json) | 0.1.0 | 6.8 MiB | 2026-12-22 | Offline PDF studio for organizing, converting, securing and optimizing PDFs. | [Homepage](https://github.com/badgujarkunal93-blip/rustpdf) |
 | [NoteComplete](https://github.com/kiro5678/kirobucket/blob/master/bucket/NoteComplete.json) | 2.1.94 | 133.5 MiB | 2026-12-22 | Cross-platform document reader and editor. | [Homepage](https://github.com/Emefedez/NoteComplete) |
+| [NAPS2](https://github.com/kiro5678/kirobucket/blob/master/bucket/NAPS2.json) | 8.6.1 | — | 2026-11-19 | Scan documents and save to PDF or image formats. | [Homepage](https://www.naps2.com/) |
+
 
 ## Productivity & Launchers
 
@@ -1542,6 +1546,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [devicecleanuptool](https://github.com/kiro5678/kirobucket/blob/master/bucket/devicecleanuptool.json) | 1.5.1 | 64bit: 48.2 KiB / 32bit: 44.1 KiB | 2025-09-08 | Removes non-present devices from Windows Device Manager. | [Homepage](https://www.uwe-sieber.de/misc_tools_e.html#devicecleanup) |
 | [msi-mode-utility](https://github.com/kiro5678/kirobucket/blob/master/bucket/msi-mode-utility.json) | 1.4.0 | 15.8 KiB | 2026-11-12 | PowerShell utility for checking and changing MSI mode on PCI devices, with registry rollback snapshots. | [Homepage](https://github.com/vadyaravadim/msi-mode-utility) |
 | [RadeonSoftwareSlimmer](https://github.com/kiro5678/kirobucket/blob/master/bucket/RadeonSoftwareSlimmer.json) | 1.13.0 | 3.6 MiB | 2026-10-14 | Utility for trimming optional components from AMD Radeon Software installations. | [Homepage](https://github.com/GSDragoon/RadeonSoftwareSlimmer) |
+| [Monitorian](https://github.com/kiro5678/kirobucket/blob/master/bucket/Monitorian.json) | 4.16.17 | — | 2026-12-14 | Adjust brightness of multiple monitors, including external displays via DDC/CI. | [Homepage](https://github.com/emoacht/Monitorian) |
+
 
 ## Taskbar Groups
 
@@ -1739,6 +1745,10 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [smooth](https://github.com/kiro5678/kirobucket/blob/master/bucket/smooth.json) | 0.5.0 | — | 2026-12-25 | Windows 11 taskbar, Start menu, and window switcher. | [Homepage](https://github.com/fursonek/smooth) |
 
 | [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/DualZoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
+| [WinSetView](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinSetView.json) | 3.3.0 | — | 2026-12-03 | Configure Windows File Explorer folder views globally. | [Homepage](https://github.com/LesFerch/WinSetView) |
+| [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
+
+
 ## Windows Privacy & Tweaks
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
