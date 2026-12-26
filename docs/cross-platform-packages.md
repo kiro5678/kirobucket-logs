@@ -43,6 +43,15 @@ These projects were part of the 2026-12-26 review request but do not provide a s
 - **Project type:** independent 64-bit x86-64 operating system built from scratch, not a Windows application.
 - **Decision:** outside the scope of the Windows Scoop bucket.
 
+
+## Vuoom
+
+- **Upstream:** [Razee4315/Vuoom](https://github.com/Razee4315/Vuoom)
+- **Reviewed release:** [v2.9.0](https://github.com/Razee4315/Vuoom/releases/tag/v2.9.0), published 2026-12-23.
+- **Windows Scoop package:** [Windows x64 MSI](https://github.com/Razee4315/Vuoom/releases/download/v2.9.0/Vuoom_2.9.0_x64_en-US.msi), SHA-256 `b358733662027e06776410ed13dd1dcdfb85f55122f3bb679f1549725cfa6027`. The extracted application executable is `PFiles/Vuoom/vuoom.exe`.
+- **macOS packages:** [Apple Silicon DMG](https://github.com/Razee4315/Vuoom/releases/download/v2.9.0/Vuoom_2.9.0_aarch64.dmg), SHA-256 `b26ac48b2da407ca57fb2fd51062e3fe3f434f8409b1888dcfaf4d616e604aa1`; [Apple Silicon updater archive](https://github.com/Razee4315/Vuoom/releases/download/v2.9.0/Vuoom_2.9.0_aarch64.app.tar.gz), SHA-256 `bf9bea7a8f1ee4f4b0043a2839f739d56fa9710157ea8cef4fe562742b91ce7c`. Upstream lists macOS 14 or later on Apple Silicon.
+- **Decision:** Scoop uses the Windows x64 MSI payload only. macOS users should use the upstream DMG or updater archive; Scoop does not manage those files.
+
 ## Scope
 
 This page documents upstream platform availability and package selection only. It does not imply that non-Windows packages were installed or runtime-tested by the Windows Scoop workflows.

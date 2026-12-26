@@ -27,7 +27,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 68 | [View](#media-audio-video) |
+| Media & Audio/Video | 69 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 52 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -42,7 +42,7 @@
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 85 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 88 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1494**
+**Total unique categorized manifests: 1498**
 
 ## Android & Device Tools
 
@@ -848,6 +848,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [MiniMaxH3-Studio](https://github.com/kiro5678/kirobucket/blob/master/bucket/MiniMaxH3-Studio.json) | 1.4.1 | 9.4 MiB | 2026-12-21 | Local desktop studio for MiniMax H3 video and audio generation using ComfyUI. | [Homepage](https://github.com/marcoand75/MinimaxH3-Studio) |
 
 | [PhaseEQ](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhaseEQ.json) | 0.7.4 | 64bit: 228.0 KiB / arm64: 220.0 KiB | 2026-12-22 | Native Windows equalizer for shaping audio output by device. | [Homepage](https://github.com/zero-entropy-dev/phase-eq) |
+| [Vuoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/Vuoom.json) | 2.9.0 | 64bit: 11.6 MiB | 2026-12-23 | Windows screen recorder with automatic click zoom, timeline editing, audio and webcam recording, captions, and video export. | [Homepage](https://github.com/Razee4315/Vuoom) |
+
 ## Network & DNS
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1537,6 +1539,10 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [KTaskManager](https://github.com/kiro5678/kirobucket/blob/master/bucket/KTaskManager.json) | 0.7.0 | — | 2026-12-25 | Native Windows Task Manager with process diagnostics and a built-in CLI. | [Homepage](https://github.com/Laster-dev/KTaskManager) |
 
 | [LocalTelemetry](https://github.com/kiro5678/kirobucket/blob/master/bucket/LocalTelemetry.json) | 1.3.0 | 9.4 MiB | 2026-12-02 | Windows hardware telemetry and monitoring app with PawnIO sensor support. | [Homepage](https://github.com/Nicconike/LocalTelemetry) |
+| [devicecleanuptool](https://github.com/kiro5678/kirobucket/blob/master/bucket/devicecleanuptool.json) | 1.5.1 | 64bit: 48.2 KiB / 32bit: 44.1 KiB | 2025-09-08 | Removes non-present devices from Windows Device Manager. | [Homepage](https://www.uwe-sieber.de/misc_tools_e.html#devicecleanup) |
+| [msi-mode-utility](https://github.com/kiro5678/kirobucket/blob/master/bucket/msi-mode-utility.json) | 1.4.0 | 15.8 KiB | 2026-11-12 | PowerShell utility for checking and changing MSI mode on PCI devices, with registry rollback snapshots. | [Homepage](https://github.com/vadyaravadim/msi-mode-utility) |
+| [RadeonSoftwareSlimmer](https://github.com/kiro5678/kirobucket/blob/master/bucket/RadeonSoftwareSlimmer.json) | 1.13.0 | 3.6 MiB | 2026-10-14 | Utility for trimming optional components from AMD Radeon Software installations. | [Homepage](https://github.com/GSDragoon/RadeonSoftwareSlimmer) |
+
 ## Taskbar Groups
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
