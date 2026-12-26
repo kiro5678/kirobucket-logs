@@ -8,12 +8,12 @@
 | Browsers & Communication | 23 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration || Cross-Device Integration | 16 | | [View](#cross-device-integration) |
+| Cross-Device Integration | 16 | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools || Developer & Technical Tools | 66 | | [View](#developer-technical-tools) |
-| Disk Monitor || Translation & OCR | 11 | | [View](#disk-monitor) |
+| Developer & Technical Tools | 66 | [View](#developer-technical-tools) |
+| Disk Monitor | 10 | [View](#disk-monitor) |
 | Download Managers | 30 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
@@ -26,12 +26,12 @@
 | Games & Game Utilities | 10 | [View](#games-game-utilities) |
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
-| Keyboard & Language || Keyboard & Language | 23 | | [View](#keyboard-language) |
+| Keyboard & Language | 23 | [View](#keyboard-language) |
 | Media & Audio/Video | 68 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 52 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
-| Notch || Notch | 59 | | [View](#notch) |
+| Notch | 59 | [View](#notch) |
 | Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
@@ -42,15 +42,15 @@
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware || System Monitoring & Hardware | 85 | | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 85 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
 | Text Utilities | 14 | [View](#text-utilities) |
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
-| Translation & OCR | 10 | [View](#translation-ocr) |
+| Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization || Windows Customization | 108 | | [View](#windows-customization) |
+| Windows Customization | 108 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
