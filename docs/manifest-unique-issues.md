@@ -274,3 +274,12 @@ The Sukut 0.6.0 Windows ZIP passed its SHA-256 check, but the manifest's extract
 **Verification:** [manifest archive/path validation passed](https://github.com/kiro5678/kirobucket/actions/runs/51591724186).
 
 **Maintenance note:** the archive currently uses the literal `r3` package-directory suffix. The checkver script discovers the version, release tag and ZIP filename, not the ZIP's internal directory name. Reinspect the next release archive and update the suffix in both `extract_dir` and `autoupdate.extract_dir` if the publisher changes it.
+
+
+## 2026-12-26 — Add four requested desktop apps with explicit lifecycle handling
+
+- **DocPipe 0.4.4:** use the official Tauri NSIS setup with `/S` and `/D=$dir`, declare the Rust package executable, and run the generated Tauri uninstaller with the Scoop directory override. Classify Nonportable because WebView2 is a system runtime that the official setup may download and install.
+- **Ghost Proxifier Pro 1.3.1:** use the official MSI rather than its ZIP because the product's Watchdog credential broker is a Windows service. Keep the MSI in the Scoop version directory for both `/i` and `/x`, stop the exact `GhostProxifier` service before removal, and check/remove a residual registration after MSI uninstall. Do not guess the main executable path.
+- **Stillvale 0.10.0:** use the official Tauri NSIS setup and uninstaller. The application stores its wallpaper library under Tauri's app-local data directory, `%LOCALAPPDATA%\\studio.stillvale.desktop\\library`; migrate that directory into Scoop persist only when the destination is empty, reject conflicting data, and remove only a junction that still points to the expected persist directory. Keep the built-in updater enabled.
+- **PUW Notch 1.0.64:** its custom installer has an auto-run CLI but keeps a completion window open until it receives `WM_CLOSE`. The manifest disables startup-task and vendor shortcut creation, waits for the payload and its HKCU uninstall entry, then closes the completed setup window. Do not invoke the vendor uninstaller: it always requests elevation, deletes its recorded registry entry, and schedules deletion of the entire supplied installation directory. The Scoop hook instead removes only its own registry/task entries that point inside the Scoop app root.
+- **Verification boundary:** manifest JSON parsing and GitHub workflow syntax are separate from a successful Windows Scoop install/update/uninstall cycle. Do not mark any app lifecycle as passed until its dedicated GitHub Actions job completes successfully.
