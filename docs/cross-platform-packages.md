@@ -1,6 +1,6 @@
 # Cross-platform apps and release packages
 
-**Reviewed:** 2026-12-24
+**Reviewed:** 2026-12-26
 
 This note records the official non-Windows packages for projects that also have Windows Scoop manifests. The Scoop manifests in `kirobucket` install only the Windows packages listed below; they do not install or manage Linux/macOS packages.
 
