@@ -21,6 +21,24 @@ This note records the official non-Windows packages for projects that also have 
 - **Linux packages:** [Debian/Ubuntu DEB](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer_1.0.13_amd64.deb), [Fedora RPM](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer-1.0.13-1.x86_64.rpm), and [Flatpak package](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers_image_viewer-1.0.13.flatpak).
 - **Decision:** the Windows manifest uses the upstream standalone Windows ZIP. The Linux DEB/RPM/Flatpak files are separate distributions and are not consumed by Scoop.
 
+## Biscuit
+
+- **Upstream:** [agata/dl.biscuit](https://github.com/agata/dl.biscuit)
+- **Reviewed release:** [2.2.15](https://github.com/agata/dl.biscuit/releases/tag/2.2.15), published 2026-12-17.
+- **Windows Scoop package:** `Biscuit-2.2.15-setup.exe` — [download](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15-setup.exe), SHA-256 `11bb8edddb63b4ee8b57fc1e18137cf9b652f0ee747ae87368d3c1afe7823f56`.
+- **Linux package:** [AppImage](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15.AppImage).
+- **macOS packages:** [Intel DMG](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15.dmg), [Apple Silicon DMG](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15-arm64.dmg), [Intel ZIP](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15-mac.zip), and [Apple Silicon ZIP](https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15-arm64-mac.zip).
+- **Decision:** the existing Windows manifest uses the Windows setup payload; Linux and macOS packages remain upstream-managed.
+
+## NAPS2
+
+- **Upstream:** [cyanfish/naps2](https://github.com/cyanfish/naps2)
+- **Reviewed release:** [v8.6.1](https://github.com/cyanfish/naps2/releases/tag/v8.6.1), published 2026-11-19.
+- **Windows Scoop package:** `naps2-8.6.1-win-x64.zip` — [download](https://github.com/cyanfish/naps2/releases/download/v8.6.1/naps2-8.6.1-win-x64.zip), SHA-256 `62edd2b2a833dc097a0c8395de37757702ed19be2ade95921749a804a68927ae`.
+- **Linux packages:** x64 and ARM64 DEB, RPM, and Flatpak assets are published on the same release.
+- **macOS packages:** x64, ARM64, and universal PKG installers are published on the same release.
+- **Decision:** the Windows manifest uses only the portable Windows x64 ZIP. Linux and macOS packages are separate distributions and remain upstream-managed.
+
 ## Projects without a Windows Scoop package
 
 These projects were part of the 2026-12-26 review request but do not provide a supported Windows desktop package.
