@@ -72,3 +72,20 @@ The following submissions were checked against their upstream repositories, rele
 | [APK Installer](https://github.com/Paving-Base/APK-Installer) | The project builds an unsigned MSIX package and generates a temporary signing certificate. Its documented manual installation flow requires importing that certificate into a Windows trust store. | Do not automate certificate trust changes from a Scoop manifest. Reassess if upstream publishes a signed package or a documented install path that does not require trusting a generated certificate. |
 | [MeowBrowser](https://github.com/daniladev13/meow-browser) | Windows distribution is a custom setup wizard; no supported portable package or documented unattended install/uninstall switches were found. | Defer rather than run an opaque setup from Scoop. Reassess when upstream documents switches or publishes a portable build. |
 
+
+
+## 2026-12-26 desktop software review
+
+The following Windows projects have official releases, but their current packaging or required system components do not meet the bucket's portable-first acceptance rules. No manifest was created; revisit only after a reviewed Nonportable decision or a verified portable distribution is available.
+
+| Project | Current package status | Outstanding blocker / decision |
+| --- | --- | --- |
+| [Auradesktop](https://github.com/ziroumobile/Auradesktop) | v0.2.7 uses an Inno Setup installer that extracts the app executable. | The official installer bootstraps the system WebView2 Runtime. A Scoop extraction-only manifest would not supply that system dependency; requires explicit Nonportable approval. |
+| [DocPipe](https://github.com/ahmedxgouda/DocPipe) | v0.4.4 publishes Windows x64 MSI and NSIS setup packages. | Tauri uses the system WebView2 Runtime. Extracting the MSI does not bundle or install that runtime; requires explicit Nonportable approval. |
+| [Lume Desktop](https://github.com/HLoongDev/Lumedesktop) | v1.1.7 publishes an Inno Setup package; manifests also exist in other Scoop buckets. | Requires the system WebView2 Runtime. External manifests are not copied until the Nonportable dependency and persistence behavior are accepted for this bucket. |
+| [Breeze Browser](https://github.com/Iq0om/Breeze-Browser) | v0.9.11 publishes a portable ZIP. | The application depends on the Evergreen WebView2 Runtime installed outside the app folder. The ZIP alone is not a self-contained portable app; requires explicit Nonportable approval. |
+| [Ghost Proxifier Pro](https://github.com/liliBestCoder/ghost-proxifier-pro) | v1.3.1 publishes a Windows portable ZIP. | Upstream documents a Windows security service/Watchdog from v1.3.0 onward. Verify whether the service is required for the core app and review service lifecycle before any manifest is added. |
+| [Stillvale](https://github.com/stillvale/stillvale) | v0.10.0 publishes a Windows setup EXE; no standalone portable archive was confirmed. | Upstream's installation script stages the installer in the Windows temporary directory and runs it. The executable's setup payload and WebView2 requirements have not been proven extractable into the Scoop app directory. |
+| [puw_notch](https://github.com/erikpuw/puw_notch) | v1.0.64 is a custom setup executable containing a compressed payload. | The setup writes to Program Files, registers an uninstall entry, creates shortcuts, and can create a scheduled task. This is not a portable archive; requires explicit Nonportable approval. |
+
+The projects below were reviewed but are not Windows applications and are documented in [Cross-platform apps and release packages](cross-platform-packages.md#projects-without-a-windows-scoop-package): Scrollio and Tachyhand are macOS-focused; impossible-os is a standalone operating-system project.
