@@ -8,12 +8,12 @@
 | Browsers & Communication | 23 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 14 | [View](#cross-device-integration) |
+| Cross-Device Integration || Cross-Device Integration | 16 | | [View](#cross-device-integration) |
 | Desktop Docks | 17 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 64 | [View](#developer-technical-tools) |
-| Disk Monitor | 10 | [View](#disk-monitor) |
+| Developer & Technical Tools || Developer & Technical Tools | 66 | | [View](#developer-technical-tools) |
+| Disk Monitor || Translation & OCR | 11 | | [View](#disk-monitor) |
 | Download Managers | 30 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
@@ -26,12 +26,12 @@
 | Games & Game Utilities | 10 | [View](#games-game-utilities) |
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
-| Keyboard & Language | 22 | [View](#keyboard-language) |
+| Keyboard & Language || Keyboard & Language | 23 | | [View](#keyboard-language) |
 | Media & Audio/Video | 68 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 52 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
-| Notch | 58 | [View](#notch) |
+| Notch || Notch | 59 | | [View](#notch) |
 | Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
@@ -42,7 +42,7 @@
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 84 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware || System Monitoring & Hardware | 85 | | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 10 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 107 | [View](#windows-customization) |
+| Windows Customization || Windows Customization | 108 | | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 11 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1485**
+**Total unique categorized manifests: 1494**
 
 ## Android & Device Tools
 
@@ -183,6 +183,9 @@
 | [Solinear](https://github.com/kiro5678/kirobucket/blob/master/bucket/Solinear.json) | 0.3.0 | 64bit: 83.7 MiB | 2026-12-17 | Combines Moonlight, Apollo/Sunshine, and Tailscale for private-network remote desktop and game streaming. | [Homepage](https://github.com/v7ren/solinear) |
 | [duodesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/duodesk.json) | 2.5.0 | 64bit: 96.9 MiB / arm64: 99.0 MiB | 2026-10-31 | Cross-device workspace for sharing screens, files, clipboard, and input. | [Homepage](https://github.com/0xCodez/DuoDesk) |
 
+| [deskreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/deskreen.json) | 3.2.16 | — | — | Turns phones, tablets, and browsers into a secondary screen for a computer. | [Homepage](https://deskreen.com/) |
+| [fluxdesk-fluxdeskk](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluxdesk-fluxdeskk.json) | 1.0.1 | 78.6 MiB / 61.2 MiB | 2026-12-25 | End-to-end encrypted remote desktop for Windows, macOS, and Linux. | [Homepage](https://github.com/Fluxdeskk/FluxDesk) |
+
 | [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhonyScreen.json) | 0.8.3 | 64bit: 93.4 MiB / arm64: 83.6 MiB | 2026-12-22 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
 ## Desktop Docks
 
@@ -308,6 +311,9 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [rustgrid](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustgrid.json) | 0.1.24 | 64bit: 9.9 MiB / arm64: 8.3 MiB | 2026-12-13 | Native SQL, Redis and MongoDB database management tool built in Rust. | [Homepage](https://github.com/yisier/rustgrid) |
 | [shob](https://github.com/kiro5678/kirobucket/blob/master/bucket/shob.json) | 0.0.12 | — | 2026-12-15 | GPU-accelerated native workspace for coding agents and terminals. | [Homepage](https://github.com/olovalabs/shob) |
 | [intelligent-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/intelligent-terminal.json) | 0.3.3301.0 | 64bit: 79.0 MiB | 2026-12-01 | Windows Terminal fork with native AI agent integration. | [Homepage](https://github.com/microsoft/intelligent-terminal) |
+| [elio](https://github.com/kiro5678/kirobucket/blob/master/bucket/elio.json) | 0.5.0 | — | 2026-12-25 | Native terminal and SSH client for desktop and mobile platforms. | [Homepage](https://elio.sh) |
+| [winc](https://github.com/kiro5678/kirobucket/blob/master/bucket/winc.json) | 0.3.1030 | — | — | Lightweight desktop text editor built in Rust. | [Homepage](https://winc.si) |
+
 
 ## Disk Monitor
 
@@ -760,6 +766,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [vovsoft-keyboard-soundboard](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-keyboard-soundboard.json) | 2.1 | 5.4 MiB | 2026-10-25 | Portable edition of Vovsoft Keyboard Soundboard. | [Homepage](https://vovsoft.com/software/keyboard-soundboard/) |
 | [vovsoft-keystroke-visualizer](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-keystroke-visualizer.json) | 3.4 | 2.9 MiB | 2026-08-13 | Portable edition of Vovsoft Keystroke Visualizer. | [Homepage](https://vovsoft.com/software/keystroke-visualizer/) |
 
+| [Baddel](https://github.com/kiro5678/kirobucket/blob/master/bucket/Baddel.json) | 2.1 | 444 KiB | 2026-12-24 | Temporarily types in a second keyboard layout while a shortcut is held. | [Homepage](https://github.com/ABDELRHMAN-MOHAMED2/Baddel) |
+
 | [AutoCorrect-for-Windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/AutoCorrect-for-Windows.json) | 1.1.1 | 122.7 KiB | 2026-12-16 | System-wide AutoCorrect script for Windows programs, powered by AutoHotkey v2. | [Homepage](https://github.com/DavidOfMA/Autocorrect-for-Windows) |
 ## Media & Audio/Video
 
@@ -979,6 +987,8 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [wnotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/wnotch.json) | 0.23.0 | 64bit: 82.3 MiB | 2026-11-23 | Windows Dynamic Notch with media controls, system HUDs, file shelf, terminal, agent integrations, widgets, and plugins. | [Homepage](https://github.com/Brick-Bread/WNotch) |
 | [wowisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/wowisland.json) | 0.1.4 | 64bit: 10.8 MiB | 2026-11-16 | Dynamic Island overlay for Windows with music controls, synced lyrics, notifications, downloads, and phone sharing. | [Homepage](https://github.com/Belius303/wowisland) |
 | [yata](https://github.com/kiro5678/kirobucket/blob/master/bucket/yata.json) | 0.8.0 | 64bit: 2.6 MiB | 2026-11-05 | Windows Dynamic Notch with synchronized lyrics, calendar, reminders, tasks, Pomodoro timer, and animated Raven companion. | [Homepage](https://getyata.app/) |
+| [pixo](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixo.json) | 3.6.1 | 6.8 MiB / 6.6 MiB | 2026-12-25 | Windows notch and productivity panel with media, file search, microphone, and phone tools. | [Homepage](https://github.com/Prism99-collab/Pixo) |
+
 
 ## Notes & Knowledge
 
@@ -1524,6 +1534,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [pchwmonitor](https://github.com/kiro5678/kirobucket/blob/master/bucket/pchwmonitor.json) | 1.6.4 | 64bit: 48.8 MiB | 2026-11-24 | Streams PC hardware and performance statistics to Android devices over local Wi-Fi. | [Homepage](https://github.com/Xeakaes/PcHWmonitor) |
 
 
+| [KTaskManager](https://github.com/kiro5678/kirobucket/blob/master/bucket/KTaskManager.json) | 0.7.0 | — | 2026-12-25 | Native Windows Task Manager with process diagnostics and a built-in CLI. | [Homepage](https://github.com/Laster-dev/KTaskManager) |
+
 | [LocalTelemetry](https://github.com/kiro5678/kirobucket/blob/master/bucket/LocalTelemetry.json) | 1.3.0 | 9.4 MiB | 2026-12-02 | Windows hardware telemetry and monitoring app with PawnIO sensor support. | [Homepage](https://github.com/Nicconike/LocalTelemetry) |
 ## Taskbar Groups
 
@@ -1596,6 +1608,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [vovsoft-ocr-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-ocr-reader.json) | 4.3 | 44.3 MiB | 2026-09-09 | Portable edition of Vovsoft OCR Reader. | [Homepage](https://vovsoft.com/software/ocr-reader/) |
 | [vovsoft-subtitle-translator](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-subtitle-translator.json) | 3.0 | 2.7 MiB | 2026-08-13 | Portable edition of Vovsoft Subtitle Translator. | [Homepage](https://vovsoft.com/software/subtitle-translator/) |
 | [whispra](https://github.com/kiro5678/kirobucket/blob/master/bucket/whispra.json) | 2.5.0 | 64bit: 193.8 MiB | 2026-11-10 | Real-time voice, text, and screen translation for Windows. | [Homepage](https://whispra.xyz/) |
+| [translatebookswithllms](https://github.com/kiro5678/kirobucket/blob/master/bucket/translatebookswithllms.json) | 1.8.6 | — | 2026-12-23 | Translate books and documents with local or hosted large language models. | [Homepage](https://github.com/hydropix/TranslateBooksWithLLMs) |
+
 
 ## Weather & Information
 
@@ -1715,6 +1729,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [GlassShell](https://github.com/kiro5678/kirobucket/blob/master/bucket/GlassShell.json) | 1.0.2 | 3.5 MiB | 2026-12-19 | Portable native Windows desktop shell with widgets, dock, taskbar tools and utilities. | [Homepage](https://github.com/leqsiii/GlassShell) |
 | [still](https://github.com/kiro5678/kirobucket/blob/master/bucket/still.json) | 0.1.5 | 21.4 MiB | 2026-12-09 | Cross-platform wallpaper engine with multi-source image feeds and local folders. | [Homepage](https://still.numolen.com/download/) |
 | [taskbariconoverlay](https://github.com/kiro5678/kirobucket/blob/master/bucket/taskbariconoverlay.json) | 2.0.0 | 77.3 KiB | 2026-02-12 | Apply custom overlay icons to Windows taskbar buttons by process or window title. | [Homepage](https://github.com/jlahijani/TaskbarIconOverlay) |
+
+| [smooth](https://github.com/kiro5678/kirobucket/blob/master/bucket/smooth.json) | 0.5.0 | — | 2026-12-25 | Windows 11 taskbar, Start menu, and window switcher. | [Homepage](https://github.com/fursonek/smooth) |
 
 | [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/DualZoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
 ## Windows Privacy & Tweaks

@@ -21,6 +21,28 @@ This note records the official non-Windows packages for projects that also have 
 - **Linux packages:** [Debian/Ubuntu DEB](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer_1.0.13_amd64.deb), [Fedora RPM](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer-1.0.13-1.x86_64.rpm), and [Flatpak package](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers_image_viewer-1.0.13.flatpak).
 - **Decision:** the Windows manifest uses the upstream standalone Windows ZIP. The Linux DEB/RPM/Flatpak files are separate distributions and are not consumed by Scoop.
 
+## Projects without a Windows Scoop package
+
+These projects were part of the 2026-12-26 review request but do not provide a supported Windows desktop package.
+
+### Scrollio
+
+- **Upstream:** [Scorpio3310/scrollio](https://github.com/Scorpio3310/scrollio)
+- **Latest release checked:** [v1.2.2](https://github.com/Scorpio3310/scrollio/releases/tag/v1.2.2), published 2026-12-24; the release contains a macOS DMG only.
+- **Decision:** macOS-only mouse scrolling utility. No Windows Scoop manifest.
+
+### Tachyhand
+
+- **Upstream:** [garv-seth/tachyhand](https://github.com/garv-seth/tachyhand)
+- **Latest release checked:** [v0.6.0](https://github.com/garv-seth/tachyhand/releases/tag/v0.6.0), published 2026-12-17; release assets are a Python wheel, source archive, and demo video, with no Windows desktop executable.
+- **Decision:** macOS-focused, local voice-control project. No Windows Scoop manifest.
+
+### impossible-os
+
+- **Upstream:** [rizonesoft/impossible-os](https://github.com/rizonesoft/impossible-os)
+- **Project type:** independent 64-bit x86-64 operating system built from scratch, not a Windows application.
+- **Decision:** outside the scope of the Windows Scoop bucket.
+
 ## Scope
 
 This page documents upstream platform availability and package selection only. It does not imply that non-Windows packages were installed or runtime-tested by the Windows Scoop workflows.
