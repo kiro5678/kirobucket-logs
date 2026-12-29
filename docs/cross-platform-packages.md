@@ -87,10 +87,10 @@ This page documents upstream platform availability and package selection only. I
 ### Odysync
 
 - **Upstream:** [SenseiIssei/Odysync](https://github.com/SenseiIssei/Odysync)
-- **Reviewed release:** [v3.6.0](https://github.com/SenseiIssei/Odysync/releases/tag/v3.6.0), published 2026-12-29.
+- **Reviewed release:** [v3.7.0](https://github.com/SenseiIssei/Odysync/releases/tag/v3.7.0), published 2026-12-29.
 - **Windows Scoop package:** CLI-only `odysync-windows-x86_64.zip`. The desktop NSIS installer is a separate per-machine package with a WebView2 bootstrapper, so it is not used by the Scoop manifest.
-- **Linux packages:** [tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/odysync-linux-x86_64.tar.gz), [DEB](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/Odysync_3.6.0_amd64.deb), [RPM](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/Odysync-3.6.0-1.x86_64.rpm), and [AppImage](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/Odysync_3.6.0_amd64.AppImage).
-- **macOS packages:** [Apple Silicon DMG](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/Odysync_3.6.0_aarch64.dmg), [ARM64 tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/odysync-macos-arm64.tar.gz), and [Intel tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.6.0/odysync-macos-x86_64.tar.gz).
+- **Linux packages:** [tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-linux-x86_64.tar.gz), [DEB](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_amd64.deb), [RPM](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync-3.7.0-1.x86_64.rpm), and [AppImage](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_amd64.AppImage).
+- **macOS packages:** [Apple Silicon DMG](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_aarch64.dmg), [ARM64 tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-macos-arm64.tar.gz), and [Intel tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-macos-x86_64.tar.gz).
 
 ### RustRemote
 
