@@ -998,7 +998,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [wowisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/wowisland.json) | 0.1.4 | 64bit: 10.8 MiB | 2026-11-16 | Dynamic Island overlay for Windows with music controls, synced lyrics, notifications, downloads, and phone sharing. | [Homepage](https://github.com/Belius303/wowisland) |
 | [yata](https://github.com/kiro5678/kirobucket/blob/master/bucket/yata.json) | 0.8.0 | 64bit: 2.6 MiB | 2026-11-05 | Windows Dynamic Notch with synchronized lyrics, calendar, reminders, tasks, Pomodoro timer, and animated Raven companion. | [Homepage](https://getyata.app/) |
 | [pixo](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixo.json) | 3.6.1 | 6.8 MiB / 6.6 MiB | 2026-12-25 | Windows notch and productivity panel with media, file search, microphone, and phone tools. | [Homepage](https://github.com/Prism99-collab/Pixo) |
-| [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.1.0 | — | 2026-12-29 | Liquid-glass notch for Windows 11 with system, media, and notification panels. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
+| [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.1.1 | — | 2026-12-29 | Liquid-glass notch for Windows 11 with system, media, and notification panels. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
 
 ## Notes & Knowledge
 
@@ -1217,7 +1217,7 @@ Software that requires a paid license or subscription for its intended use.
 | [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json) | 0.5.5 | 15.8 MiB | 2026-12-10 | Fast, GPU-accelerated, open-source Windows app store built in Rust with GPUI. | [Homepage](https://github.com/dcryptoniun/AltairAppStore) |
 | [WinGetCatalogue](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinGetCatalogue.json) | 0.1.6 | 64bit: 40.9 MiB | 2026-12-03 | Desktop catalogue for exploring WinGet packages, categories, and installed software. | [Homepage](https://github.com/patricks77/WinGetCatalogue) |
 | [Wintainium](https://github.com/kiro5678/kirobucket/blob/master/bucket/Wintainium.json) | 0.5.0 | — | 2026-12-25 | Track and update manually installed Windows applications from their release sources. | [Homepage](https://github.com/Ay1man2/Wintainium) |
-| [Odysync CLI](https://github.com/kiro5678/kirobucket/blob/master/bucket/odysync.json) | 3.6.0 | — | 2026-12-29 | Command-line software and driver update checker for Windows. | [Homepage](https://github.com/SenseiIssei/Odysync) |
+| [Odysync CLI](https://github.com/kiro5678/kirobucket/blob/master/bucket/odysync.json) | 3.7.0 | — | 2026-12-29 | Command-line software and driver update checker for Windows. | [Homepage](https://github.com/SenseiIssei/Odysync) |
 
 ## PDF & Documents
 
