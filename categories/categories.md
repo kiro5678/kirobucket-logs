@@ -9,15 +9,15 @@
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 16 | [View](#cross-device-integration) |
-| Desktop Docks | 17 | [View](#desktop-docks) |
+| Desktop Docks | 18 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 66 | [View](#developer-technical-tools) |
+| Developer & Technical Tools | 67 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
-| Download Managers | 30 | [View](#download-managers) |
+| Download Managers | 31 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
-| File Management | 80 | [View](#file-management) |
+| File Management | 81 | [View](#file-management) |
 | File Managers & Explorers | 19 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 21 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
@@ -27,22 +27,22 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 69 | [View](#media-audio-video) |
+| Media & Audio/Video | 71 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
-| Network & DNS | 52 | [View](#network-dns) |
+| Network & DNS | 53 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
-| Notch | 59 | [View](#notch) |
+| Notch | 60 | [View](#notch) |
 | Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
-| Package Management | 16 | [View](#package-management) |
-| PDF & Documents | 41 | [View](#pdf-documents) |
+| Package Management | 17 | [View](#package-management) |
+| PDF & Documents | 43 | [View](#pdf-documents) |
 | Productivity & Launchers | 39 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 89 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 90 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 110 | [View](#windows-customization) |
+| Windows Customization | 111 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
-| Windows Update & Management | 11 | [View](#windows-update-management) |
+| Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1498**
+**Total unique categorized manifests: 1512**
 
 ## Android & Device Tools
 
@@ -210,6 +210,7 @@
 | [stack-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/stack-dock.json) | 0.2.0-beta | 64bit: 2.3 MiB | 2026-11-18 | Customizable Windows dock for apps, games, files, folders, and links. | [Homepage](https://github.com/TNVR-HSN/stack-dock) |
 | [winmac-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/winmac-dock.json) | 1.1.0 | 64bit: 83.8 MiB / arm64: 79.9 MiB | 2026-12-06 | Standalone WinUI 3 dock for Windows 11 with macOS-style magnification and native Windows visuals. | [Homepage](https://github.com/Asteski/WinMac-Dock) |
 | [wisp-sumir](https://github.com/kiro5678/kirobucket/blob/master/bucket/wisp-sumir.json) | 0.9.1 | 64bit: 2.4 MiB | 2026-11-30 | Windows 11 dock and keyboard launcher that replaces the taskbar. | [Homepage](https://github.com/SumirSeth/wisp) |
+| [GoliDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/golideck.json) | 0.2.1 | — | 2026-12-26 | Lightweight application dock for Windows 10 and 11. | [Homepage](https://github.com/enegoli/GoliDeck) |
 
 ## Desktop Organizers & Fences
 
@@ -313,7 +314,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [intelligent-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/intelligent-terminal.json) | 0.3.3301.0 | 64bit: 79.0 MiB | 2026-12-01 | Windows Terminal fork with native AI agent integration. | [Homepage](https://github.com/microsoft/intelligent-terminal) |
 | [elio](https://github.com/kiro5678/kirobucket/blob/master/bucket/elio.json) | 0.5.0 | — | 2026-12-25 | Native terminal and SSH client for desktop and mobile platforms. | [Homepage](https://elio.sh) |
 | [winc](https://github.com/kiro5678/kirobucket/blob/master/bucket/winc.json) | 0.3.1030 | — | — | Lightweight desktop text editor built in Rust. | [Homepage](https://winc.si) |
-
+| [Wingmode](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingmode.json) | 0.2.0 | — | 2026-12-25 | Open-source Windows desktop agent with voice and vision computer use. | [Homepage](https://github.com/fursonek/wingmode) |
 
 ## Disk Monitor
 
@@ -369,6 +370,8 @@ Tools focused on HDD/SSD health, SMART telemetry, drive activity and endurance, 
 
 | [GetVideosLocally](https://github.com/kiro5678/kirobucket/blob/master/bucket/GetVideosLocally.json) | 3.3.2 | 281.8 MiB | 2026-12-18 | Portable Windows video and audio downloader and converter for more than 1,000 supported sites. | [Homepage](https://github.com/FCGLITCHES/GetVideosLocally) |
 | [ytdownloader](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytdownloader.json) | 2.6.3 | 58.0 MiB | 2026-08-25 | YouTube video and music downloader written in C# and WinUI 3. | [Homepage](https://github.com/TXG0Fk3/YTDownloader) |
+| [BloodLust](https://github.com/kiro5678/kirobucket/blob/master/bucket/bloodlust.json) | 1.0.0 | — | 2026-12-28 | Native download manager with segmented transfers, queues, and browser extensions. | [Homepage](https://github.com/yappologistic/BloodLust) |
+
 ## Education & Learning
 
 Software for structured learning, tutoring, study planning, language practice, classroom work, reference dictionaries, and subject practice.
@@ -497,6 +500,7 @@ Software for structured learning, tutoring, study planning, language practice, c
 | [vovsoft-vcf-merger](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-vcf-merger.json) | 1.0 | 2.7 MiB | 2026-08-13 | Portable edition of Vovsoft VCF Merger. | [Homepage](https://vovsoft.com/software/vcf-merger/) |
 | [vovsoft-vcf-splitter](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-vcf-splitter.json) | 1.0 | 2.8 MiB | 2026-08-13 | Portable edition of Vovsoft VCF Splitter. | [Homepage](https://vovsoft.com/software/vcf-splitter/) |
 | [softwareok-winbin2iso](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-winbin2iso.json) | 6.79 | 64bit: 157.6 KiB | 2026-10-19 | Convert BIN CD images to ISO images. | [Homepage](https://www.softwareok.com/?Download=WinBin2Iso) |
+| [RID Uninstaller](https://github.com/kiro5678/kirobucket/blob/master/bucket/rid-uninstaller.json) | 0.3.9 | — | 2026-12-29 | Windows uninstaller with leftover review, quarantine, and restore support. | [Homepage](https://github.com/Buggo404/RID-Uninstaller) |
 
 ## File Managers & Explorers
 
@@ -849,6 +853,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | [PhaseEQ](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhaseEQ.json) | 0.7.4 | 64bit: 228.0 KiB / arm64: 220.0 KiB | 2026-12-22 | Native Windows equalizer for shaping audio output by device. | [Homepage](https://github.com/zero-entropy-dev/phase-eq) |
 | [Vuoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/Vuoom.json) | 2.9.0 | 64bit: 11.6 MiB | 2026-12-23 | Windows screen recorder with automatic click zoom, timeline editing, audio and webcam recording, captions, and video export. | [Homepage](https://github.com/Razee4315/Vuoom) |
+| [Flowy](https://github.com/kiro5678/kirobucket/blob/master/bucket/flowy.json) | 0.5.11 | — | 2026-12-28 | Native music player for Windows and Android with local libraries and LAN sync. | [Homepage](https://github.com/alperensu/flowy) |
+| [Puw Player](https://github.com/kiro5678/kirobucket/blob/master/bucket/puw-player.json) | 1.0.7 | — | 2026-12-25 | Offline music player for Windows with local libraries and playlists. | [Homepage](https://github.com/erikpuw/puw-player) |
 
 ## Network & DNS
 
@@ -908,6 +914,8 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [bettbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/bettbox.json) | 1.20.4 | 64bit: 48.3 MiB | 2026-12-09 | Cross-platform Mihomo proxy client with network diagnostics and traffic rules. | [Homepage](https://github.com/appshubcc/Bettbox) |
 
 | [larp](https://github.com/kiro5678/kirobucket/blob/master/bucket/larp.json) | 1.0.0 | 1.7 MiB | 2026-12-20 | Windows VPN and Cloudflare WARP routing panel with optional WireGuard and OpenVPN support. | [Homepage](https://github.com/akm2006/larp) |
+| [RustRemote](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustremote.json) | 0.3.5 | — | 2026-12-27 | Remote connection manager for SSH, SFTP, RDP, VNC, serial, and web sessions. | [Homepage](https://github.com/ahmtozdmr/rustremote) |
+
 ## Network Security
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -990,7 +998,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [wowisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/wowisland.json) | 0.1.4 | 64bit: 10.8 MiB | 2026-11-16 | Dynamic Island overlay for Windows with music controls, synced lyrics, notifications, downloads, and phone sharing. | [Homepage](https://github.com/Belius303/wowisland) |
 | [yata](https://github.com/kiro5678/kirobucket/blob/master/bucket/yata.json) | 0.8.0 | 64bit: 2.6 MiB | 2026-11-05 | Windows Dynamic Notch with synchronized lyrics, calendar, reminders, tasks, Pomodoro timer, and animated Raven companion. | [Homepage](https://getyata.app/) |
 | [pixo](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixo.json) | 3.6.1 | 6.8 MiB / 6.6 MiB | 2026-12-25 | Windows notch and productivity panel with media, file search, microphone, and phone tools. | [Homepage](https://github.com/Prism99-collab/Pixo) |
-
+| [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.1.1 | — | 2026-12-29 | Liquid-glass notch for Windows 11 with system, media, and notification panels. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
 
 ## Notes & Knowledge
 
@@ -1209,7 +1217,7 @@ Software that requires a paid license or subscription for its intended use.
 | [AltairAppStore](https://github.com/kiro5678/kirobucket/blob/master/bucket/AltairAppStore.json) | 0.5.5 | 15.8 MiB | 2026-12-10 | Fast, GPU-accelerated, open-source Windows app store built in Rust with GPUI. | [Homepage](https://github.com/dcryptoniun/AltairAppStore) |
 | [WinGetCatalogue](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinGetCatalogue.json) | 0.1.6 | 64bit: 40.9 MiB | 2026-12-03 | Desktop catalogue for exploring WinGet packages, categories, and installed software. | [Homepage](https://github.com/patricks77/WinGetCatalogue) |
 | [Wintainium](https://github.com/kiro5678/kirobucket/blob/master/bucket/Wintainium.json) | 0.5.0 | — | 2026-12-25 | Track and update manually installed Windows applications from their release sources. | [Homepage](https://github.com/Ay1man2/Wintainium) |
-
+| [Odysync CLI](https://github.com/kiro5678/kirobucket/blob/master/bucket/odysync.json) | 3.7.0 | — | 2026-12-29 | Command-line software and driver update checker for Windows. | [Homepage](https://github.com/SenseiIssei/Odysync) |
 
 ## PDF & Documents
 
@@ -1258,7 +1266,8 @@ Software that requires a paid license or subscription for its intended use.
 | [RustPDF](https://github.com/kiro5678/kirobucket/blob/master/bucket/RustPDF.json) | 0.1.0 | 6.8 MiB | 2026-12-22 | Offline PDF studio for organizing, converting, securing and optimizing PDFs. | [Homepage](https://github.com/badgujarkunal93-blip/rustpdf) |
 | [NoteComplete](https://github.com/kiro5678/kirobucket/blob/master/bucket/NoteComplete.json) | 2.1.94 | 133.5 MiB | 2026-12-22 | Cross-platform document reader and editor. | [Homepage](https://github.com/Emefedez/NoteComplete) |
 | [NAPS2](https://github.com/kiro5678/kirobucket/blob/master/bucket/NAPS2.json) | 8.6.1 | — | 2026-11-19 | Scan documents and save to PDF or image formats. | [Homepage](https://www.naps2.com/) |
-
+| [Paperbat](https://github.com/kiro5678/kirobucket/blob/master/bucket/paperbat.json) | 1.1.7 | — | 2026-12-28 | Offline PDF editor with desktop, CLI, and MCP tools. | [Homepage](https://github.com/TargetZero1/paperbat) |
+| [Torto](https://github.com/kiro5678/kirobucket/blob/master/bucket/torto.json) | 0.12.0 | — | 2026-12-26 | Local-first ebook and PDF reader for Windows, macOS, Linux, Android, and iOS. | [Homepage](https://github.com/TortoTech/torto) |
 
 ## Productivity & Launchers
 
@@ -1547,7 +1556,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [msi-mode-utility](https://github.com/kiro5678/kirobucket/blob/master/bucket/msi-mode-utility.json) | 1.4.0 | 15.8 KiB | 2026-11-12 | PowerShell utility for checking and changing MSI mode on PCI devices, with registry rollback snapshots. | [Homepage](https://github.com/vadyaravadim/msi-mode-utility) |
 | [RadeonSoftwareSlimmer](https://github.com/kiro5678/kirobucket/blob/master/bucket/RadeonSoftwareSlimmer.json) | 1.13.0 | 3.6 MiB | 2026-10-14 | Utility for trimming optional components from AMD Radeon Software installations. | [Homepage](https://github.com/GSDragoon/RadeonSoftwareSlimmer) |
 | [Monitorian](https://github.com/kiro5678/kirobucket/blob/master/bucket/Monitorian.json) | 4.16.17 | — | 2026-12-14 | Adjust brightness of multiple monitors, including external displays via DDC/CI. | [Homepage](https://github.com/emoacht/Monitorian) |
-
+| [Painel Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/paineldesktop.json) | 1.1.1 | — | 2026-12-29 | Customizable Windows 11 panels for CPU, GPU, memory, disk, network, and media controls. | [Homepage](https://github.com/Candidon7/PainelDesktop) |
 
 ## Taskbar Groups
 
@@ -1747,7 +1756,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/DualZoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
 | [WinSetView](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinSetView.json) | 3.3.0 | — | 2026-12-03 | Configure Windows File Explorer folder views globally. | [Homepage](https://github.com/LesFerch/WinSetView) |
 | [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
-
+| [puwdesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwdesk.json) | 1.0.7 | — | 2026-12-29 | Live wallpapers for Windows with built-in themes and video or picture backgrounds. | [Homepage](https://github.com/erikpuw/puwdesk) |
 
 ## Windows Privacy & Tweaks
 
@@ -1832,6 +1841,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [fluenttaskscheduler](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluenttaskscheduler.json) | 2.0.0 | 64bit: 71.6 MiB / arm64: 69.3 MiB | 2026-12-22 | WinUI 3 interface for viewing, creating, running, snoozing and managing Windows scheduled tasks. | [Homepage](https://github.com/TRGamer-tech/FluentTaskScheduler) |
 
 | [ZeroBuilder](https://github.com/kiro5678/kirobucket/blob/master/bucket/ZeroBuilder.json) | 1.4.7 | 82.2 MiB | 2026-12-21 | Windows 11 ISO builder with a custom WinPE installer and driver injection. | [Homepage](https://github.com/SoimulAuriu2/project-zero) |
+| [WinAppMigrator](https://github.com/kiro5678/kirobucket/blob/master/bucket/winappmigrator.json) | 0.7.7 | — | 2026-12-27 | Packages installed Windows applications for migration to another PC. | [Homepage](https://github.com/RandyNorthrup/WinAppMigrator) |
+
 ## Workspace
 
 Applications that organize dedicated workspaces for web apps, desktop projects, notes, commands, documents, or cross-device work.

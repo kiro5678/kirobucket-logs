@@ -1,6 +1,6 @@
 # Cross-platform apps and release packages
 
-**Reviewed:** 2026-12-26
+**Reviewed:** 2026-12-30
 
 This note records the official non-Windows packages for projects that also have Windows Scoop manifests. The Scoop manifests in `kirobucket` install only the Windows packages listed below; they do not install or manage Linux/macOS packages.
 
@@ -73,3 +73,63 @@ These projects were part of the 2026-12-26 review request but do not provide a s
 ## Scope
 
 This page documents upstream platform availability and package selection only. It does not imply that non-Windows packages were installed or runtime-tested by the Windows Scoop workflows.
+
+
+## Requested projects reviewed on 2026-12-30
+
+### Paperbat
+
+- **Upstream:** [TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)
+- **Reviewed release:** [v1.1.7](https://github.com/TargetZero1/paperbat/releases/tag/v1.1.7), published 2026-12-28.
+- **Windows Scoop package:** the upstream bucket manifest uses `Paperbat-Portable.exe` and `paperbat-cli.exe`; the copied manifest keeps both.
+- **Linux packages:** [AppImage](https://github.com/TargetZero1/paperbat/releases/download/v1.1.7/Paperbat_1.1.7_amd64.AppImage) and [DEB](https://github.com/TargetZero1/paperbat/releases/download/v1.1.7/Paperbat_1.1.7_amd64.deb).
+
+### Odysync
+
+- **Upstream:** [SenseiIssei/Odysync](https://github.com/SenseiIssei/Odysync)
+- **Reviewed release:** [v3.7.0](https://github.com/SenseiIssei/Odysync/releases/tag/v3.7.0), published 2026-12-29.
+- **Windows Scoop package:** CLI-only `odysync-windows-x86_64.zip`. The desktop NSIS installer is a separate per-machine package with a WebView2 bootstrapper, so it is not used by the Scoop manifest.
+- **Linux packages:** [tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-linux-x86_64.tar.gz), [DEB](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_amd64.deb), [RPM](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync-3.7.0-1.x86_64.rpm), and [AppImage](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_amd64.AppImage).
+- **macOS packages:** [Apple Silicon DMG](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/Odysync_3.7.0_aarch64.dmg), [ARM64 tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-macos-arm64.tar.gz), and [Intel tar.gz](https://github.com/SenseiIssei/Odysync/releases/download/v3.7.0/odysync-macos-x86_64.tar.gz).
+
+### RustRemote
+
+- **Upstream:** [ahmtozdmr/rustremote](https://github.com/ahmtozdmr/rustremote)
+- **Reviewed release:** [0.3.5](https://github.com/ahmtozdmr/rustremote/releases/tag/0.3.5), published 2026-12-27.
+- **Windows Scoop package:** [portable ZIP](https://github.com/ahmtozdmr/rustremote/releases/download/0.3.5/RustRemote-Portable-0.3.5-x64.zip).
+- **Linux package:** Ubuntu beta `RustRemote_0.3.5_amd64.deb`; upstream README limits the beta to Ubuntu 22.04 and 24.04.
+
+### Torto
+
+- **Upstream:** [TortoTech/torto](https://github.com/TortoTech/torto)
+- **Reviewed release:** [v0.12.0](https://github.com/TortoTech/torto/releases/tag/v0.12.0), published 2026-12-26.
+- **Windows Scoop package:** [portable ZIP](https://github.com/TortoTech/torto/releases/download/v0.12.0/Torto-0.12.0-windows-x86_64-portable.zip); the portable profile and reading data remain in its `Data` directory.
+- **Linux packages:** amd64 and ARM64 [AppImage](https://github.com/TortoTech/torto/releases/download/v0.12.0/Torto-0.12.0-linux-amd64.AppImage), DEB, Flatpak, RPM, and tar.gz.
+- **macOS packages:** Intel and Apple Silicon DMG and ZIP.
+- **Android packages:** [ARM64 APK](https://github.com/TortoTech/torto/releases/download/v0.12.0/Torto-0.12.0-android-arm64-v8a.apk) and x86_64 APK. The project also documents iOS/iPadOS distribution through App Store and TestFlight.
+
+### BloodLust
+
+- **Upstream:** [yappologistic/BloodLust](https://github.com/yappologistic/BloodLust)
+- **Reviewed release:** [v1.0.0](https://github.com/yappologistic/BloodLust/releases/tag/v1.0.0), published 2026-12-28.
+- **Windows Scoop package:** [portable ZIP](https://github.com/yappologistic/BloodLust/releases/download/v1.0.0/BloodLust_1.0.0_x64-portable.zip).
+- **Linux packages:** amd64 and ARM64 DEB/RPM/tar.gz, plus [amd64 AppImage](https://github.com/yappologistic/BloodLust/releases/download/v1.0.0/BloodLust_1.0.0_amd64.AppImage).
+- **macOS package:** [Apple Silicon DMG](https://github.com/yappologistic/BloodLust/releases/download/v1.0.0/BloodLust_1.0.0_aarch64.dmg).
+
+### Flowy
+
+- **Upstream:** [alperensu/flowy](https://github.com/alperensu/flowy)
+- **Reviewed release:** [v0.5.11](https://github.com/alperensu/flowy/releases/tag/v0.5.11), published 2026-12-28.
+- **Windows Scoop package:** [portable ZIP](https://github.com/alperensu/flowy/releases/download/v0.5.11/Flowy_0.5.11_x64-portable.zip).
+- **Android packages:** [ARM64 APK](https://github.com/alperensu/flowy/releases/download/v0.5.11/flowy-0.5.11-arm64-v8a.apk) and [x86_64 APK](https://github.com/alperensu/flowy/releases/download/v0.5.11/flowy-0.5.11-x86_64.apk).
+
+### GleamOS
+
+- **Upstream:** [Spidermonkey1234/gleam-os](https://github.com/Spidermonkey1234/gleam-os)
+- **Reviewed release:** [v1.2.7](https://github.com/Spidermonkey1234/gleam-os/releases/tag/v1.2.7), published 2026-12-29.
+- **Package:** Linux installation ISO only; this is an operating-system image rather than a Windows application, so it is not a Scoop candidate.
+
+### monochrome-cli
+
+- **Upstream:** [boldbug1/monochrome-cli](https://github.com/boldbug1/monochrome-cli)
+- **Reviewed source:** the repository README documents Windows, macOS and Linux and requires Go 1.26+. It has no published Windows release asset. Its Windows setup script installs Go, mpv.net and FFmpeg through winget before building the CLI, so a reproducible standalone Scoop package was not established in this review.
