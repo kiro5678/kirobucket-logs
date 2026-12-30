@@ -133,3 +133,43 @@ This page documents upstream platform availability and package selection only. I
 
 - **Upstream:** [boldbug1/monochrome-cli](https://github.com/boldbug1/monochrome-cli)
 - **Reviewed source:** the repository README documents Windows, macOS and Linux and requires Go 1.26+. It has no published Windows release asset. Its Windows setup script installs Go, mpv.net and FFmpeg through winget before building the CLI, so a reproducible standalone Scoop package was not established in this review.
+
+## Cajonera
+
+- **Upstream:** [javicordero/cajonera](https://github.com/javicordero/cajonera)
+- **Reviewed release:** [v0.8.0](https://github.com/javicordero/cajonera/releases/tag/v0.8.0), published 2026-12-29.
+- **Windows Scoop package:** [portable ZIP](https://github.com/javicordero/cajonera/releases/download/v0.8.0/Cajonera-0.8.0-x64-portable.zip), SHA-256 `3b36a60dc891e016d061b767d4d40e634b8531a28172bc390a6bd6f6a1c599f6`. The archive contains `cajonera.exe` and a `portable.txt` marker; its `data/` directory is persisted by Scoop.
+- **Linux packages:** [x86_64 AppImage](https://github.com/javicordero/cajonera/releases/download/v0.8.0/Cajonera-0.8.0-x86_64.AppImage), [DEB](https://github.com/javicordero/cajonera/releases/download/v0.8.0/cajonera_0.8.0-1_amd64.deb), [RPM](https://github.com/javicordero/cajonera/releases/download/v0.8.0/cajonera-0.8.0-1.x86_64.rpm), and [tar.gz](https://github.com/javicordero/cajonera/releases/download/v0.8.0/Cajonera-0.8.0-x86_64.tar.gz).
+- **macOS packages:** [Apple Silicon ZIP](https://github.com/javicordero/cajonera/releases/download/v0.8.0/Cajonera-0.8.0-macos-arm64.zip) and [Intel ZIP](https://github.com/javicordero/cajonera/releases/download/v0.8.0/Cajonera-0.8.0-macos-x86_64.zip).
+
+## Constly
+
+- **Upstream:** [RunTheWall/constly-app](https://github.com/RunTheWall/constly-app)
+- **Reviewed release:** [v4.23.1](https://github.com/RunTheWall/constly-app/releases/tag/v4.23.1), published 2026-12-29.
+- **Windows Scoop package:** [NSIS setup](https://github.com/RunTheWall/constly-app/releases/download/v4.23.1/Constly_4.23.1_x64-setup.exe), SHA-256 `9ed516674591085e813954cb6be88b6ee3cf8aa188778fd1eeb02604e5e168d7`. Microsoft's WinGet manifest identifies the package as a Nullsoft installer in user scope.
+- **Linux and macOS packages:** the official [download page](https://constly.com/download) provides Windows, Linux DEB/RPM/tarball and macOS DMG distributions.
+
+## Tabletist
+
+- **Upstream:** [igor-alexandrov/tabletist](https://github.com/igor-alexandrov/tabletist)
+- **Reviewed release:** [v0.11.2](https://github.com/igor-alexandrov/tabletist/releases/tag/v0.11.2), published 2026-12-27.
+- **Windows Scoop packages:** [x64 portable ZIP](https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.2/tabletist-v0.11.2-x86_64-pc-windows-msvc.zip), SHA-256 `9bea265c663429d3da42507c7ac620681590d3aef00d8ceb3d387c0ca189aeb4`; [ARM64 portable ZIP](https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.2/tabletist-v0.11.2-aarch64-pc-windows-msvc.zip), SHA-256 `e0eda0caaaa27e536b85feed63b4835b73c5d1b234adc8f6df12b5b287634861`.
+- **Linux packages:** [x86_64 AppImage](https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.2/tabletist-0.11.2-x86_64.AppImage), [ARM64 AppImage](https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.2/tabletist-0.11.2-aarch64.AppImage), and architecture-specific tarballs.
+- **macOS package:** [universal DMG](https://github.com/igor-alexandrov/tabletist/releases/download/v0.11.2/tabletist-v0.11.2-macos-universal.dmg).
+
+## VeinExplorer
+
+- **Upstream:** [davidsmorais/vein](https://github.com/davidsmorais/vein)
+- **Reviewed release:** [0.4.1](https://github.com/davidsmorais/vein/releases/tag/0.4.1), published 2026-12-29.
+- **Windows Scoop package:** [standalone VeinExplorer.exe](https://github.com/davidsmorais/vein/releases/download/0.4.1/VeinExplorer.exe), SHA-256 `bd6df215b5927a970bef281651dca98b30aeed74f8d24b692b94417282da2b75`.
+- **Linux packages:** published under the name **Omavein**: [x86_64 AppImage](https://github.com/davidsmorais/vein/releases/download/0.4.1/Omavein-0.4.1-x86_64.AppImage), [tar.gz](https://github.com/davidsmorais/vein/releases/download/0.4.1/omavein-0.4.1-linux-x86_64.tar.gz), standalone binary, and the `vein-bin` AUR package.
+
+## BridgerDroid
+
+- **Upstream:** [SenseGamein1/BridgerDroid](https://github.com/SenseGamein1/BridgerDroid)
+- **Reviewed release:** [v3.7.0](https://github.com/SenseGamein1/BridgerDroid/releases/tag/v3.7.0), published 2026-12-29.
+- **Windows Scoop package:** [NSIS setup](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_x64-setup.exe), SHA-256 `0b691fefa7373437eeb572336d89ad08a942f6b56981e13a929e5c35f6551fed`.
+- **Android packages:** [full APK](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid-v3.7.0-full.apk) and [standard APK](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid-v3.7.0-standard.apk).
+- **Linux packages:** [amd64 AppImage](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_amd64.AppImage) and [amd64 DEB](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_amd64.deb).
+- **macOS package:** [Apple Silicon DMG](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_aarch64.dmg).
+
