@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 113 | [View](#windows-customization) |
+| Windows Customization | 114 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1520**
+**Total unique categorized manifests: 1521**
 
 ## Android & Device Tools
 
@@ -1765,6 +1765,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/DualZoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
 | [WinSetView](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinSetView.json) | 3.3.0 | — | 2026-12-03 | Configure Windows File Explorer folder views globally. | [Homepage](https://github.com/LesFerch/WinSetView) |
 | [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
+| [PuwBar](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwbar.json) | 1.0.36 | — | 2026-12-29 | Glass taskbar for Windows 11 with matching glass menus, Quick Settings, and widgets. | [Homepage](https://github.com/erikpuw/puwbar) |
 | [puwdesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwdesk.json) | 1.0.7 | — | 2026-12-29 | Live wallpapers for Windows with built-in themes and video or picture backgrounds. | [Homepage](https://github.com/erikpuw/puwdesk) |
 | [lumbak](https://github.com/kiro5678/kirobucket/blob/master/bucket/lumbak.json) | 2.3.0 | 7.8 MiB | 2026-12-29 | Native Windows taskbar, dock, Start menu, tray and notification shell replacement. | [Homepage](https://github.com/Joansitoh/lumbak) |
 | [silken](https://github.com/kiro5678/kirobucket/blob/master/bucket/silken.json) | 1.3.2 | 4.1 MiB | 2026-12-29 | Native Windows desktop shell with dock, top bar, Start, launcher and Control Center. | [Homepage](https://github.com/An1ketGupta/Silken) |
