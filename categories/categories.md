@@ -8,17 +8,17 @@
 | Browsers & Communication | 23 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
-| Cross-Device Integration | 16 | [View](#cross-device-integration) |
-| Desktop Docks | 18 | [View](#desktop-docks) |
+| Cross-Device Integration | 17 | [View](#cross-device-integration) |
+| Desktop Docks | 19 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 67 | [View](#developer-technical-tools) |
+| Developer & Technical Tools | 68 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
 | Download Managers | 31 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
 | File Management | 81 | [View](#file-management) |
-| File Managers & Explorers | 19 | [View](#file-managers-explorers) |
+| File Managers & Explorers | 21 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 21 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
 | Forensics & Diagnostics | 40 | [View](#forensics-diagnostics) |
@@ -32,7 +32,7 @@
 | Network & DNS | 53 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 60 | [View](#notch) |
-| Notes & Knowledge | 29 | [View](#notes-knowledge) |
+| Notes & Knowledge | 30 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 111 | [View](#windows-customization) |
+| Windows Customization | 113 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1512**
+**Total unique categorized manifests: 1520**
 
 ## Android & Device Tools
 
@@ -187,6 +187,8 @@
 | [fluxdesk-fluxdeskk](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluxdesk-fluxdeskk.json) | 1.0.1 | 78.6 MiB / 61.2 MiB | 2026-12-25 | End-to-end encrypted remote desktop for Windows, macOS, and Linux. | [Homepage](https://github.com/Fluxdeskk/FluxDesk) |
 
 | [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhonyScreen.json) | 0.8.3 | 64bit: 93.4 MiB / arm64: 83.6 MiB | 2026-12-22 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
+| [BridgerDroid](https://github.com/kiro5678/kirobucket/blob/master/bucket/bridgerdroid.json) | 3.7.0 | 5.6 MiB | 2026-12-29 | Windows and Android companion suite for local file sharing, calls, notifications, camera and device control. | [Homepage](https://github.com/SenseGamein1/BridgerDroid) |
+
 ## Desktop Docks
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -211,6 +213,7 @@
 | [winmac-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/winmac-dock.json) | 1.1.0 | 64bit: 83.8 MiB / arm64: 79.9 MiB | 2026-12-06 | Standalone WinUI 3 dock for Windows 11 with macOS-style magnification and native Windows visuals. | [Homepage](https://github.com/Asteski/WinMac-Dock) |
 | [wisp-sumir](https://github.com/kiro5678/kirobucket/blob/master/bucket/wisp-sumir.json) | 0.9.1 | 64bit: 2.4 MiB | 2026-11-30 | Windows 11 dock and keyboard launcher that replaces the taskbar. | [Homepage](https://github.com/SumirSeth/wisp) |
 | [GoliDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/golideck.json) | 0.2.1 | — | 2026-12-26 | Lightweight application dock for Windows 10 and 11. | [Homepage](https://github.com/enegoli/GoliDeck) |
+| [solis](https://github.com/kiro5678/kirobucket/blob/master/bucket/solis.json) | 1.3.1 | 31.3 MiB | 2026-12-29 | Customizable native Windows 11 taskbar with widgets, themes and multiple languages. | [Homepage](https://github.com/canraenn9/solis) |
 
 ## Desktop Organizers & Fences
 
@@ -315,6 +318,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [elio](https://github.com/kiro5678/kirobucket/blob/master/bucket/elio.json) | 0.5.0 | — | 2026-12-25 | Native terminal and SSH client for desktop and mobile platforms. | [Homepage](https://elio.sh) |
 | [winc](https://github.com/kiro5678/kirobucket/blob/master/bucket/winc.json) | 0.3.1030 | — | — | Lightweight desktop text editor built in Rust. | [Homepage](https://winc.si) |
 | [Wingmode](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingmode.json) | 0.2.0 | — | 2026-12-25 | Open-source Windows desktop agent with voice and vision computer use. | [Homepage](https://github.com/fursonek/wingmode) |
+| [tabletist](https://github.com/kiro5678/kirobucket/blob/master/bucket/tabletist.json) | 0.11.2 | 64bit: 31.4 MiB / arm64: 30.6 MiB | 2026-12-27 | Native database GUI for querying databases and files together with DuckDB. | [Homepage](https://github.com/igor-alexandrov/tabletist) |
 
 ## Disk Monitor
 
@@ -532,7 +536,9 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 | [rclone-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json) | 5.5.1 | 64bit: 44.0 MiB | 2026-12-16 | Portable GUI for browsing, transferring, and syncing cloud storage through rclone. | [Homepage](https://jackpison.github.io/RcloneExplorer/) |
 | [swift-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/swift-explorer.json) | 0.10.0 | 64bit: 9.7 MiB | 2026-11-18 | Rust-based file manager designed to resemble Windows 11 File Explorer. | [Homepage](https://github.com/misutesu-desu/swift-explorer) |
 | [rust-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rust-explorer.json) | 0.1.0-preview.1 | 399.5 KiB | 2026-12-20 | Native Windows 11 file manager with tabs, previews, and search. | [Homepage](https://github.com/Kubixpro1/rust-xplorer) |
-| [Glint-shadijhade](https://github.com/kiro5678/kirobucket/blob/master/bucket/Glint-shadijhade.json) | 0.27.0 | 22.5 MiB | 2026-12-22 | Fast native Windows file explorer with folder sizes, instant search, tabs and dual panes. | [Homepage](https://github.com/shadijhade/glint) |
+| [glint-shadijhade](https://github.com/kiro5678/kirobucket/blob/master/bucket/glint-shadijhade.json) | 1.1.0 | 30.8 MiB | 2026-12-28 | Native Windows file explorer with instant search, folder sizes, tabs, dual panes and archive browsing. | [Homepage](https://github.com/shadijhade/glint) |
+| [cajonera](https://github.com/kiro5678/kirobucket/blob/master/bucket/cajonera.json) | 0.8.0 | 33.8 MiB | 2026-12-29 | Native Rust file manager with tabs, dual panels, archive browsing and a portable data directory. | [Homepage](https://github.com/javicordero/cajonera) |
+| [VeinExplorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/veinexplorer.json) | 0.4.1 | 4.1 MiB | 2026-12-29 | Standalone Windows file explorer with fast browsing, tabs and file operations. | [Homepage](https://github.com/davidsmorais/vein) |
 
 ## Folder & Icon Customization
 
@@ -1000,7 +1006,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [wowisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/wowisland.json) | 0.1.4 | 64bit: 10.8 MiB | 2026-11-16 | Dynamic Island overlay for Windows with music controls, synced lyrics, notifications, downloads, and phone sharing. | [Homepage](https://github.com/Belius303/wowisland) |
 | [yata](https://github.com/kiro5678/kirobucket/blob/master/bucket/yata.json) | 0.8.0 | 64bit: 2.6 MiB | 2026-11-05 | Windows Dynamic Notch with synchronized lyrics, calendar, reminders, tasks, Pomodoro timer, and animated Raven companion. | [Homepage](https://getyata.app/) |
 | [pixo](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixo.json) | 3.6.1 | 6.8 MiB / 6.6 MiB | 2026-12-25 | Windows notch and productivity panel with media, file search, microphone, and phone tools. | [Homepage](https://github.com/Prism99-collab/Pixo) |
-| [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.1.1 | — | 2026-12-29 | Liquid-glass notch for Windows 11 with system, media, and notification panels. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
+| [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.2.1 | 2.8 MiB | 2026-12-29 | Liquid-glass notch for Windows 11 with system metrics, media controls and notifications. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
 
 ## Notes & Knowledge
 
@@ -1040,6 +1046,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [stiki](https://github.com/kiro5678/kirobucket/blob/master/bucket/stiki.json) | 0.1.34 | 1.9 MiB | 2026-12-08 | Local sticky notes that appear from the edges of the desktop and can be pinned while working. | [Homepage](https://github.com/frypan05/Stiki-Releases) |
 | [BlocNote](https://github.com/kiro5678/kirobucket/blob/master/bucket/BlocNote.json) | 1.0.0 | 64bit: 92.2 MiB | 2026-12-03 | Windows text and Markdown editor with side-by-side preview and saved annotations. | [Homepage](https://github.com/patricks77/BlocNote) |
 | [Anvil-Space](https://github.com/kiro5678/kirobucket/blob/master/bucket/Anvil-Space.json) | 0.7.3 | 4.8 MiB | 2026-12-20 | Local-first infinite canvas for notes and ideas. | [Homepage](https://github.com/Astrojorn/anvil-space-public) |
+| [Constly](https://github.com/kiro5678/kirobucket/blob/master/bucket/constly.json) | 4.23.1 | 19.7 MiB | 2026-12-29 | Local-first WYSIWYG Markdown editor that renders formatting as you type. | [Homepage](https://constly.com) |
 
 ## Other Utilities
 
@@ -1759,6 +1766,8 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [WinSetView](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinSetView.json) | 3.3.0 | — | 2026-12-03 | Configure Windows File Explorer folder views globally. | [Homepage](https://github.com/LesFerch/WinSetView) |
 | [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
 | [puwdesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwdesk.json) | 1.0.7 | — | 2026-12-29 | Live wallpapers for Windows with built-in themes and video or picture backgrounds. | [Homepage](https://github.com/erikpuw/puwdesk) |
+| [lumbak](https://github.com/kiro5678/kirobucket/blob/master/bucket/lumbak.json) | 2.3.0 | 7.8 MiB | 2026-12-29 | Native Windows taskbar, dock, Start menu, tray and notification shell replacement. | [Homepage](https://github.com/Joansitoh/lumbak) |
+| [silken](https://github.com/kiro5678/kirobucket/blob/master/bucket/silken.json) | 1.3.2 | 4.1 MiB | 2026-12-29 | Native Windows desktop shell with dock, top bar, Start, launcher and Control Center. | [Homepage](https://github.com/An1ketGupta/Silken) |
 
 ## Windows Privacy & Tweaks
 
