@@ -508,6 +508,7 @@ Software for structured learning, tutoring, study planning, language practice, c
 | [softwareok-winbin2iso](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-winbin2iso.json) | 6.79 | 64bit: 157.6 KiB | 2026-10-19 | Convert BIN CD images to ISO images. | [Homepage](https://www.softwareok.com/?Download=WinBin2Iso) |
 | [RID Uninstaller](https://github.com/kiro5678/kirobucket/blob/master/bucket/rid-uninstaller.json) | 0.3.9 | — | 2026-12-29 | Windows uninstaller with leftover review, quarantine, and restore support. | [Homepage](https://github.com/Buggo404/RID-Uninstaller) |
 
+| [rustyrar](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustyrar.json) | 0.3.19 | 5.2 MiB | 2026-12-30 | Fast, memory-safe, multi-threaded desktop archive manager. | [Homepage](https://github.com/Sujalx77/Rustyrar) |
 ## File Managers & Explorers
 
 Desktop file managers and file explorers that provide a graphical way to browse, copy, move, search, preview, and organize files and folders as alternatives to Windows File Explorer.
