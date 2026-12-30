@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 114 | [View](#windows-customization) |
+| Windows Customization | 115 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1521**
+**Total unique categorized manifests: 1522**
 
 ## Android & Device Tools
 
@@ -532,7 +532,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 | [vovsoft-hierarchical-file-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-hierarchical-file-manager.json) | 1.3 | 2.1 MiB | 2026-08-26 | Portable edition of Vovsoft Hierarchical File Manager. | [Homepage](https://vovsoft.com/software/hierarchical-file-manager/) |
 | [xyplorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/xyplorer.json) | 28.40.0600 | — | — | Portable file manager for Windows with tabbed browsing, powerful search, preview, and customization. | [Homepage](https://www.xyplorer.com/) |
 | [zexor](https://github.com/kiro5678/kirobucket/blob/master/bucket/zexor.json) | 1.16.0 | 63.9 MiB | 2026-10-04 | Visual Windows file manager with instant previews and the proprietary .zex container format. | [Homepage](https://github.com/metalbug/Zexor) |
-| [velofiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/velofiles.json) | 0.4.2 | 35.7 MiB | 2026-12-12 | Native Windows file explorer with tabs, dual panes, File Shelf, Git overlays, and search. | [Homepage](https://github.com/shixiaozhong/VeloFiles) |
+| [velofiles](https://github.com/kiro5678/kirobucket/blob/master/bucket/velofiles.json) | 0.7.0 | 64bit: 50.9 MiB / arm64: 49.7 MiB | 2026-12-27 | Native Windows file explorer with tabs, dual panes, File Shelf, Git overlays, Quick Look, virtual archives, and DiskTree. | [Homepage](https://github.com/shixiaozhong/VeloFiles) |
 | [rclone-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rclone-explorer.json) | 5.5.1 | 64bit: 44.0 MiB | 2026-12-16 | Portable GUI for browsing, transferring, and syncing cloud storage through rclone. | [Homepage](https://jackpison.github.io/RcloneExplorer/) |
 | [swift-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/swift-explorer.json) | 0.10.0 | 64bit: 9.7 MiB | 2026-11-18 | Rust-based file manager designed to resemble Windows 11 File Explorer. | [Homepage](https://github.com/misutesu-desu/swift-explorer) |
 | [rust-explorer](https://github.com/kiro5678/kirobucket/blob/master/bucket/rust-explorer.json) | 0.1.0-preview.1 | 399.5 KiB | 2026-12-20 | Native Windows 11 file manager with tabs, previews, and search. | [Homepage](https://github.com/Kubixpro1/rust-xplorer) |
@@ -1658,6 +1658,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [win-11-folder-colors](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-11-folder-colors.json) | c36e37b | 0.9 MiB | 2026-10-01 | Recolors Windows 11 folder resources while preserving Explorer content thumbnails. | [Homepage](https://github.com/TriptoAfsin/win-11-folder-colors) |
 | [font-wizard](https://github.com/kiro5678/kirobucket/blob/master/bucket/font-wizard.json) | 6.0 | 42.6 MiB | 2026-11-20 | Windows 10 and 11 system UI font customization and restoration utility. | [Homepage](https://github.com/karnyadavdev/FontWizard) |
 | [meridian-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/meridian-shell.json) | 1.0-beta-1 | 3.5 MiB | 2026-11-16 | Windows 11 shell replacement with an alternative taskbar, Start menu, and file manager. | [Homepage](https://github.com/meridiandrive/Meridian-Shell) |
+| [pilune](https://github.com/kiro5678/kirobucket/blob/master/bucket/pilune.json) | 0.1.6 | 37.2 MiB | 2026-12-29 | Native Rust taskbar replacement for Windows 11 with launcher, widgets, and system controls. | [Homepage](https://github.com/JunnDung/pilune) |
 | [vantel](https://github.com/kiro5678/kirobucket/blob/master/bucket/vantel.json) | 2.1.2 | 12.1 MiB | 2026-12-19 | Windows bar, dock, launcher, file tools, PDF, media, and productivity apps in one program. | [Homepage](https://github.com/vastadev/vantel) |
 | [stellaria](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellaria.json) | 1.1.0 | 23.4 MiB | 2026-11-18 | Material You desktop shell for Windows 11 with a taskbar, widgets, launcher, and system panels. | [Homepage](https://github.com/SMIDR76/stellaria-windows) |
 | [winrust-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/winrust-np.json) | 0.8.1 | 64bit: 12.1 MiB | 2026-12-08 | Administrator-level Windows shell replacement with a native taskbar, file manager, search, and system utilities. | [Homepage](https://github.com/Lemxy/WinRust) |
