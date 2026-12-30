@@ -1556,6 +1556,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [oo-deskinfo](https://github.com/kiro5678/kirobucket/blob/master/bucket/oo-deskinfo.json) | 2.0.1033 | 64bit: 76.3 MiB | 2026-01-28 | Portable desktop system information overlay and resource monitor. | [Homepage](https://www.oo-software.com/en/oodeskinfo) |
 | [win-compositor-guard](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-compositor-guard.json) | 1.1.2 | 511.0 KiB | 2026-12-08 | Windows compositor and input stability daemon that manages DWM scheduling, CPU affinity, and runaway threads. | [Homepage](https://github.com/LoreanXavier/WinCompositorGuard) |
 | [pchwmonitor](https://github.com/kiro5678/kirobucket/blob/master/bucket/pchwmonitor.json) | 1.6.4 | 64bit: 48.8 MiB | 2026-11-24 | Streams PC hardware and performance statistics to Android devices over local Wi-Fi. | [Homepage](https://github.com/Xeakaes/PcHWmonitor) |
+| [puwvga](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwvga.json) | 1.0.8 | 2.4 MiB | 2026-12-25 | One control panel for Intel, NVIDIA and AMD. | [Homepage](https://github.com/erikpuw/puwvga) |
 
 
 | [KTaskManager](https://github.com/kiro5678/kirobucket/blob/master/bucket/KTaskManager.json) | 0.7.0 | — | 2026-12-25 | Native Windows Task Manager with process diagnostics and a built-in CLI. | [Homepage](https://github.com/Laster-dev/KTaskManager) |
