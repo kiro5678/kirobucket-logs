@@ -214,3 +214,21 @@ This page documents upstream platform availability and package selection only. I
 - **Upstream:** [fuzionix/muse-os](https://github.com/fuzionix/muse-os)
 - **Project type:** a specification/build guide for a desktop-style Muse Space rendered as a web page inside a Muse environment. The README explicitly states that it is not a real operating system and is built once per Muse rather than distributed as a conventional desktop installer.
 - **Decision:** no Windows Scoop manifest or Windows application package.
+
+
+## Kiro Taskbar
+
+- **Upstream:** [fruyorsan/Kiro](https://github.com/fruyorsan/Kiro)
+- **Reviewed release:** [v1.20.49](https://github.com/fruyorsan/Kiro/releases/tag/v1.20.49), published 2026-12-30.
+- **Windows Scoop package:** [portable ZIP](https://github.com/fruyorsan/Kiro/releases/download/v1.20.49/kiro-1.20.49-portable-windows-x64.zip), SHA-256 `d7e22325fe9dd1fdf371fa9bd2b469b961361dd04ef265b9ee2648883d30d16c`.
+- **Linux packages:** [AppImage](https://github.com/fruyorsan/Kiro/releases/download/v1.20.49/Kiro_1.20.49_amd64.AppImage) and [DEB](https://github.com/fruyorsan/Kiro/releases/download/v1.20.49/Kiro_1.20.49_amd64.deb).
+- **Decision:** the Scoop manifest uses only the official Windows portable ZIP and manages updates through Scoop. Linux users should use the matching upstream AppImage or DEB.
+
+## txtCaster
+
+- **Upstream:** [torkiv-labs/txtcaster-releases](https://github.com/torkiv-labs/txtcaster-releases)
+- **Reviewed release:** [v1.0.5](https://github.com/torkiv-labs/txtcaster-releases/releases/tag/v1.0.5), published 2026-12-11. The releases repository contains no source code; upstream describes txtCaster as proprietary.
+- **Windows Scoop package:** [NSIS setup](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-setup-x64.exe), SHA-256 `5a48755a9beedd5434db4951d806723a67ce45fc1e2a8e8819db54edf46c544f`. The Scoop manifest is Nonportable and supplies silent installation and uninstallation arguments.
+- **Linux packages:** [AppImage](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.AppImage), [DEB](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.deb), and [RPM](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.rpm).
+- **macOS package:** [Apple Silicon DMG](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-macos-arm64.dmg).
+- **Decision:** Scoop manages only the Windows installer. The app's first-run processing-engine download and signed in-app update mechanism remain upstream-managed.
