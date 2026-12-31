@@ -778,7 +778,7 @@ All seven manifest files include a release-pinned SHA-256, `checkver`, `autoupda
 KiroBucket PR [#561](https://github.com/kiro5678/kirobucket/pull/561) was merged on 2026-12-31 (squash commit [`f656a5f`](https://github.com/kiro5678/kirobucket/commit/f656a5fd13a8d030ecadae666ad64b2060a10497)). All pre-merge checks passed: [Pull Requests](https://github.com/kiro5678/kirobucket/actions/runs/52969777836), [archive validation](https://github.com/kiro5678/kirobucket/actions/runs/52969777794), [Scoop autoupdate validation](https://github.com/kiro5678/kirobucket/actions/runs/52969777718), [GitHub Actions workflow lint](https://github.com/kiro5678/kirobucket/actions/runs/52969777835), [manifest filename policy](https://github.com/kiro5678/kirobucket/actions/runs/52969777719), and [PR title lint](https://github.com/kiro5678/kirobucket/actions/runs/52969777731). The post-merge Manifest Pipeline and manifest documentation refresh were triggered on `master` and were still running when this record was updated.
 
 
-## Follow-up: four previously deferred Windows projects (2026-12-31)
+## Follow-up: four previously deferred Windows projects — three manifests created (2026-12-31)
 
 These entries supersede the earlier deferrals above. The live candidate queue and review queue have been updated accordingly.
 
@@ -813,6 +813,6 @@ These entries supersede the earlier deferrals above. The live candidate queue an
 ### Validation and PR tracking
 
 - **Scoop PR:** [kirobucket PR #563](https://github.com/kiro5678/kirobucket/pull/563).
-- **Initial full Windows installation pass:** [workflow run 53018509119](https://github.com/kiro5678/kirobucket/actions/runs/53018509119), on commit `79cec3219dbebf7228915fa75b023bfabdcb3ae3`. The run installed all four manifests, created their executables/shims/shortcuts, checked the Kiro and Meow profile junctions, verified the PyWall Python 3.13 virtual environment, and removed txtCaster through its NSIS uninstaller. The Kiro and Meow uninstall checks also confirmed that their user-data junctions were removed while persisted data remained.
+- **Initial Windows lifecycle run:** [workflow run 53018509119](https://github.com/kiro5678/kirobucket/actions/runs/53018509119), on commit `79cec3219dbebf7228915fa75b023bfabdcb3ae3`, passed the draft four-candidate installation suite. It proved the Kiro and Meow payloads, shortcuts, profile junctions and uninstall cleanup; PyWall's Python 3.13 environment; and txtCaster's NSIS install/uninstall. **PyWall was subsequently removed from the package set:** its release file's SHA-256 matches the v4.1.0 tag source, but that source identifies itself as HostsGuard v2.1.0, not PyWall.
 - **Application runtime behavior:** applications were not launched during this install/uninstall CI. The test verifies Scoop packaging and lifecycle behavior, not interactive app functionality.
-- A final CI rerun on the latest PR commit is being used to recheck the Kiro update-setting enforcement and the final manifest notes before merge.
+- The latest three-manifest branch removes the mismatched PyWall package and its Python dependency/test setup. Its final full Windows CI rerun must pass before the Scoop PR is merged.
