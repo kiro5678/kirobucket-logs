@@ -133,7 +133,7 @@
 | [nimbra](https://github.com/kiro5678/kirobucket/blob/master/bucket/nimbra.json) | 0.1.82 | 29.3 MiB | 2026-12-22 | Native email client supporting Gmail, Outlook, IMAP and JMAP. | [Homepage](https://nimbra.me) |
 | [rustcord](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustcord.json) | 0.4.53 | 64bit: 74.1 MiB / arm64: 61.2 MiB | 2026-12-22 | Unofficial native Discord client written in Rust. | [Homepage](https://github.com/VRonGitHub/RustCord) |
 
-| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.7.2 | 41.7 MiB | 2026-12-23 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) |
+| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.8.2 | 46.6 MiB | 2026-12-30 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) |
 ## Clipboard Tools
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -186,7 +186,7 @@
 | [deskreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/deskreen.json) | 3.2.16 | — | — | Turns phones, tablets, and browsers into a secondary screen for a computer. | [Homepage](https://deskreen.com/) |
 | [fluxdesk-fluxdeskk](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluxdesk-fluxdeskk.json) | 1.0.1 | 78.6 MiB / 61.2 MiB | 2026-12-25 | End-to-end encrypted remote desktop for Windows, macOS, and Linux. | [Homepage](https://github.com/Fluxdeskk/FluxDesk) |
 
-| [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhonyScreen.json) | 0.8.3 | 64bit: 93.4 MiB / arm64: 83.6 MiB | 2026-12-22 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
+| [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/phonyscreen.json) | 0.9.1 | 93.5 MiB / arm64: 83.7 MiB | 2026-12-28 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
 | [BridgerDroid](https://github.com/kiro5678/kirobucket/blob/master/bucket/bridgerdroid.json) | 3.7.0 | 5.6 MiB | 2026-12-29 | Windows and Android companion suite for local file sharing, calls, notifications, camera and device control. | [Homepage](https://github.com/SenseGamein1/BridgerDroid) |
 
 ## Desktop Docks
@@ -372,7 +372,7 @@ Tools focused on HDD/SSD health, SMART telemetry, drive activity and endurance, 
 | [lanepull](https://github.com/kiro5678/kirobucket/blob/master/bucket/lanepull.json) | 1.1.0 | 3.9 MiB | 2026-12-11 | Lightweight Windows download manager. | [Homepage](https://github.com/lanepull/lanepull) |
 | [ClipDock](https://github.com/kiro5678/kirobucket/blob/master/bucket/ClipDock.json) | 0.5.3 | 47.2 MiB | 2026-11-15 | Windows desktop downloader for video, audio, thumbnails and captions. | [Homepage](https://github.com/Abdalllah10Ahmed/ClipDock) |
 
-| [GetVideosLocally](https://github.com/kiro5678/kirobucket/blob/master/bucket/GetVideosLocally.json) | 3.3.2 | 281.8 MiB | 2026-12-18 | Portable Windows video and audio downloader and converter for more than 1,000 supported sites. | [Homepage](https://github.com/FCGLITCHES/GetVideosLocally) |
+| [GetVideosLocally](https://github.com/kiro5678/kirobucket/blob/master/bucket/getvideoslocally.json) | 3.3.3 | 287.3 MiB | 2026-12-26 | Portable Windows video and audio downloader and converter for more than 1,000 supported sites. | [Homepage](https://github.com/FCGLITCHES/GetVideosLocally) |
 | [ytdownloader](https://github.com/kiro5678/kirobucket/blob/master/bucket/ytdownloader.json) | 2.6.3 | 58.0 MiB | 2026-08-25 | YouTube video and music downloader written in C# and WinUI 3. | [Homepage](https://github.com/TXG0Fk3/YTDownloader) |
 | [BloodLust](https://github.com/kiro5678/kirobucket/blob/master/bucket/bloodlust.json) | 1.0.0 | — | 2026-12-28 | Native download manager with segmented transfers, queues, and browser extensions. | [Homepage](https://github.com/yappologistic/BloodLust) |
 
@@ -622,7 +622,7 @@ Tools for creating, applying, colouring, and managing Windows folder and file ic
 | [sediment](https://github.com/kiro5678/kirobucket/blob/master/bucket/sediment.json) | 0.1.1 | 14.9 MiB | 2026-10-13 | Rust-based Windows forensic artifact explorer for NTFS $MFT, USN Journal, Prefetch and detections. | [Homepage](https://nyanites.github.io/sediment/) |
 | [triagesuite](https://github.com/kiro5678/kirobucket/blob/master/bucket/triagesuite.json) | 0.3.0 | 64bit: 56.5 MiB / arm64: 34.9 MiB | 2026-09-20 | Rust-based forensic parsers and orchestrator for offline Velociraptor Windows triage captures. | [Homepage](https://github.com/darkoperator/TriageSuite) |
 | [frst](https://github.com/kiro5678/kirobucket/blob/master/bucket/frst.json) | 20.11.2026.1 | 32bit: 2.0 MiB / 64bit: 2.3 MiB | 2026-11-20 | Portable Windows malware-diagnosis and recovery scan tool from Farbar. | [Homepage](https://www.bleepingcomputer.com/download/farbar-recovery-scan-tool/) |
-| [PocketDiag](https://github.com/kiro5678/kirobucket/blob/master/bucket/PocketDiag.json) | 1.0.0 | 4.9 MiB | 2026-12-20 | Portable Windows hardware, storage, and system-health diagnostic utility. | [Homepage](https://github.com/4up0kabrik/PocketDiag) |
+| [PocketDiag](https://github.com/kiro5678/kirobucket/blob/master/bucket/pocketdiag.json) | 1.0.0 | 4.9 MiB | 2026-12-20 | Portable Windows hardware, storage, and system-health diagnostic utility. | [Homepage](https://github.com/4up0kabrik/PocketDiag) |
 ## Game-Specific Tools
 
 Utilities and launchers designed for a particular game or game series. General-purpose gaming utilities remain under Games Tools.
@@ -654,7 +654,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [sunshine](https://github.com/kiro5678/kirobucket/blob/master/bucket/sunshine.json) | 2026.914.233613 | 36.3 MiB | 2026-09-15 | Self-hosted GameStream host for Moonlight. | [Homepage](https://github.com/SunshineStream/Sunshine) |
 | [sunshine-pre](https://github.com/kiro5678/kirobucket/blob/master/bucket/sunshine-pre.json) | 2026.1212.170405 | 45.7 MiB | 2026-12-12 | Pre-release build of the self-hosted GameStream host for Moonlight. | [Homepage](https://github.com/SunshineStream/Sunshine) |
 
-| [Yorii-Launcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/Yorii-Launcher.json) | 1.0.0 | 64bit: 58.0 MiB / arm64: 56.4 MiB | 2026-12-19 | Minecraft launcher with mod, modpack, and resource-pack management. | [Homepage](https://github.com/yoriichi111012/Yorii-Launcher) |
+| [Yorii-Launcher](https://github.com/kiro5678/kirobucket/blob/master/bucket/yorii-launcher.json) | 1.0.0 | 64bit: 58.0 MiB / arm64: 56.4 MiB | 2026-12-19 | Minecraft launcher with mod, modpack, and resource-pack management. | [Homepage](https://github.com/yoriichi111012/Yorii-Launcher) |
 ## Games Tools
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -781,7 +781,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | [Baddel](https://github.com/kiro5678/kirobucket/blob/master/bucket/Baddel.json) | 2.1 | 444 KiB | 2026-12-24 | Temporarily types in a second keyboard layout while a shortcut is held. | [Homepage](https://github.com/ABDELRHMAN-MOHAMED2/Baddel) |
 
-| [AutoCorrect-for-Windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/AutoCorrect-for-Windows.json) | 1.1.1 | 122.7 KiB | 2026-12-16 | System-wide AutoCorrect script for Windows programs, powered by AutoHotkey v2. | [Homepage](https://github.com/DavidOfMA/Autocorrect-for-Windows) |
+| [AutoCorrect-for-Windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/autocorrect-for-windows.json) | 1.1.1 | 122.7 KiB | 2026-12-16 | System-wide AutoCorrect script for Windows programs, powered by AutoHotkey v2. | [Homepage](https://github.com/DavidOfMA/Autocorrect-for-Windows) |
 ## Media & Audio/Video
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -860,7 +860,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [audiofork](https://github.com/kiro5678/kirobucket/blob/master/bucket/audiofork.json) | 0.1.1 | 2.1 MiB | 2026-12-10 | Per-application audio routing utility for Windows. | [Homepage](https://github.com/VimukthiPramudantha/AudioFork) |
 | [MiniMaxH3-Studio](https://github.com/kiro5678/kirobucket/blob/master/bucket/MiniMaxH3-Studio.json) | 1.4.1 | 9.4 MiB | 2026-12-21 | Local desktop studio for MiniMax H3 video and audio generation using ComfyUI. | [Homepage](https://github.com/marcoand75/MinimaxH3-Studio) |
 
-| [PhaseEQ](https://github.com/kiro5678/kirobucket/blob/master/bucket/PhaseEQ.json) | 0.7.4 | 64bit: 228.0 KiB / arm64: 220.0 KiB | 2026-12-22 | Native Windows equalizer for shaping audio output by device. | [Homepage](https://github.com/zero-entropy-dev/phase-eq) |
+| [PhaseEQ](https://github.com/kiro5678/kirobucket/blob/master/bucket/phaseeq.json) | 0.8.0 | 64bit: 228.0 KiB / arm64: 220.0 KiB | 2026-12-25 | Native Windows equalizer for shaping audio output by device. | [Homepage](https://github.com/zero-entropy-dev/phase-eq) |
 | [Vuoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/Vuoom.json) | 2.9.0 | 64bit: 11.6 MiB | 2026-12-23 | Windows screen recorder with automatic click zoom, timeline editing, audio and webcam recording, captions, and video export. | [Homepage](https://github.com/Razee4315/Vuoom) |
 | [Flowy](https://github.com/kiro5678/kirobucket/blob/master/bucket/flowy.json) | 0.5.11 | — | 2026-12-28 | Native music player for Windows and Android with local libraries and LAN sync. | [Homepage](https://github.com/alperensu/flowy) |
 | [Puw Player](https://github.com/kiro5678/kirobucket/blob/master/bucket/puw-player.json) | 1.0.7 | — | 2026-12-25 | Offline music player for Windows with local libraries and playlists. | [Homepage](https://github.com/erikpuw/puw-player) |
@@ -992,7 +992,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [venu](https://github.com/kiro5678/kirobucket/blob/master/bucket/venu.json) | 0.7.0 | 64bit: 10.9 MiB | 2026-11-28 | Native Windows Dynamic Notch with media controls, desktop notifications, reminders, system information, and AI coding usage panels. | [Homepage](https://venu.nakulsrivastava.com) |
 | [windotra](https://github.com/kiro5678/kirobucket/blob/master/bucket/windotra.json) | 0.21 | 64bit: 2.0 MiB | 2026-11-06 | Windows customization toolkit with desktop widgets, Dynamic Island, Dock and live wallpapers. | [Homepage](https://github.com/Realdoy/windotra) |
 | [windows-dynamic-island](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-dynamic-island.json) | 0.8.0 | 64bit: 61.1 MiB | 2026-10-05 | macOS-style Windows Dynamic Island with media controls, notifications, microphone indicators, window shelf, virtual-desktop support, and per-monitor islands. | [Homepage](https://github.com/nazimferragh/windows-dynamic-island) |
-| [windows-dynamic-island-heyyczer](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-dynamic-island-heyyczer.json) | 0.8.0 | 7.4 MiB | 2026-12-22 | Windows Dynamic Island overlay with media controls, notifications, widgets, and agent integrations. | [Homepage](https://github.com/HeyyCzer/windows-island) |
+| [windows-dynamic-island-heyyczer](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-dynamic-island-heyyczer.json) | 0.9.0 | 7.4 MiB | 2026-12-30 | Windows Dynamic Island overlay with media controls, notifications, widgets, and agent integrations. | [Homepage](https://github.com/HeyyCzer/windows-island) |
 | [windows-dynamic-island-paraxyoz](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-dynamic-island-paraxyoz.json) | 1.0.0-beta | 1.7 MiB | 2026-11-03 | Native Windows Dynamic Island with media and system notifications, clipboard, file shelf, and quick notes. | [Homepage](https://github.com/paraxyoz/windows-dynamic-island) |
 | [windows-notch-overlay](https://github.com/kiro5678/kirobucket/blob/master/bucket/windows-notch-overlay.json) | 0.4.0 | 64bit: 99.9 MiB | 2026-10-24 | Customizable Windows notch control center with quick settings, media controls, notifications, productivity tools, and system telemetry. | [Homepage](https://github.com/Taxperia/windows-notch-overlay) |
 | [windynamicisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/windynamicisland.json) | 1.0.0 | 64bit: 61.6 MiB | 2026-09-25 | macOS-style Dynamic Island for Windows with media controls, dashboard, calendar, timer, file shelf, system information, and quick actions. | [Homepage](https://github.com/uponatime2019/WinDynamicIsland) |
@@ -1324,7 +1324,7 @@ Software that requires a paid license or subscription for its intended use.
 | [Flick-akshit-bansal11](https://github.com/kiro5678/kirobucket/blob/master/bucket/Flick-akshit-bansal11.json) | 1.0.2 | 28.7 MiB | 2026-12-22 | Free, open-source, keyboard-first launcher for Windows, macOS and Linux. | [Homepage](https://flicksearch.app) |
 | [Marllers-Shake-n-Launch](https://github.com/kiro5678/kirobucket/blob/master/bucket/Marllers-Shake-n-Launch.json) | 1.4.0 | 72.8 MiB | 2026-12-19 | Lightweight Windows launcher opened by shaking the mouse pointer along the screen edge. | [Homepage](https://github.com/Marller364/Marllers-Shake-n-Launch) |
 
-| [FORVM](https://github.com/kiro5678/kirobucket/blob/master/bucket/FORVM.json) | 1.6.0-beta | 117.9 KiB | 2026-12-22 | Portable Windows 11 launcher for apps, files, folders, and games. | [Homepage](https://github.com/garciagonzaleznel-lang/FORVM) |
+| [FORVM](https://github.com/kiro5678/kirobucket/blob/master/bucket/forvm.json) | 1.6.0-beta | 117.9 KiB | 2026-12-22 | Portable Windows 11 launcher for apps, files, folders, and games. | [Homepage](https://github.com/garciagonzaleznel-lang/FORVM) |
 ## Numpad & Macro Controllers
 
 Utilities that turn numeric keypads, keyboards, or dedicated macro pads into programmable shortcut and action controllers.
@@ -1405,7 +1405,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [scribe](https://github.com/kiro5678/kirobucket/blob/master/bucket/scribe.json) | 0.2.0 | 64bit: 12.6 MiB | 2026-11-21 | Local, offline, CPU-only speech-to-text terminal application powered by whisper.cpp. | [Homepage](https://github.com/programmersd21/scribe) |
 | [whisperlivekit](https://github.com/kiro5678/kirobucket/blob/master/bucket/whisperlivekit.json) | 0.2.28 | — | — | Self-hosted real-time speech-to-text server and transcription CLI with CPU inference support. | [Homepage](https://github.com/QuentinFuxa/WhisperLiveKit) |
 
-| [CaretVoice](https://github.com/kiro5678/kirobucket/blob/master/bucket/CaretVoice.json) | 0.8.5 | 1480.3 MiB | 2026-12-21 | Offline voice typing for Windows 11 using local Parakeet speech-recognition models. | [Homepage](https://github.com/broimnothim/CaretVoice) |
+| [CaretVoice](https://github.com/kiro5678/kirobucket/blob/master/bucket/caretvoice.json) | 0.8.5 | 1480.3 MiB | 2026-12-21 | Offline voice typing for Windows 11 using local Parakeet speech-recognition models. | [Homepage](https://github.com/broimnothim/CaretVoice) |
 ## Storage & Disk Tools
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1562,7 +1562,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | [KTaskManager](https://github.com/kiro5678/kirobucket/blob/master/bucket/KTaskManager.json) | 0.7.0 | — | 2026-12-25 | Native Windows Task Manager with process diagnostics and a built-in CLI. | [Homepage](https://github.com/Laster-dev/KTaskManager) |
 
-| [LocalTelemetry](https://github.com/kiro5678/kirobucket/blob/master/bucket/LocalTelemetry.json) | 1.3.0 | 9.4 MiB | 2026-12-02 | Windows hardware telemetry and monitoring app with PawnIO sensor support. | [Homepage](https://github.com/Nicconike/LocalTelemetry) |
+| [LocalTelemetry](https://github.com/kiro5678/kirobucket/blob/master/bucket/localtelemetry.json) | 1.3.0 | 9.4 MiB | 2026-12-02 | Windows hardware telemetry and monitoring app with PawnIO sensor support. | [Homepage](https://github.com/Nicconike/LocalTelemetry) |
 | [devicecleanuptool](https://github.com/kiro5678/kirobucket/blob/master/bucket/devicecleanuptool.json) | 1.5.1 | 64bit: 48.2 KiB / 32bit: 44.1 KiB | 2025-09-08 | Removes non-present devices from Windows Device Manager. | [Homepage](https://www.uwe-sieber.de/misc_tools_e.html#devicecleanup) |
 | [msi-mode-utility](https://github.com/kiro5678/kirobucket/blob/master/bucket/msi-mode-utility.json) | 1.4.0 | 15.8 KiB | 2026-11-12 | PowerShell utility for checking and changing MSI mode on PCI devices, with registry rollback snapshots. | [Homepage](https://github.com/vadyaravadim/msi-mode-utility) |
 | [RadeonSoftwareSlimmer](https://github.com/kiro5678/kirobucket/blob/master/bucket/RadeonSoftwareSlimmer.json) | 1.13.0 | 3.6 MiB | 2026-10-14 | Utility for trimming optional components from AMD Radeon Software installations. | [Homepage](https://github.com/GSDragoon/RadeonSoftwareSlimmer) |
@@ -1625,7 +1625,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [vovsoft-time-sync](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-time-sync.json) | 3.2 | 2.9 MiB | 2026-08-13 | A lightweight utility for synchronizing the Windows clock with NTP servers. | [Homepage](https://vovsoft.com/software/time-sync/) |
 | [zenbreak](https://github.com/kiro5678/kirobucket/blob/master/bucket/zenbreak.json) | 1.0.3 | 64bit: 54.6 MiB | 2024-09-01 | Desktop break reminder application for reducing screen fatigue and improving well-being. | [Homepage](https://zenbreak.app) |
 
-| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.16.0-build.210 | 5.7 MiB | 2026-12-24 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
+| [gamehours-windows-x64](https://github.com/kiro5678/kirobucket/blob/master/bucket/gamehours-windows-x64.json) | 2.26.0-build.303 | 6.6 MiB | 2026-12-31 | Native Windows tray app that tracks game sessions and play time. | [Homepage](https://github.com/parth-soni-10/Game-Data) |
 ## Translation & OCR
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1765,7 +1765,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | [smooth](https://github.com/kiro5678/kirobucket/blob/master/bucket/smooth.json) | 0.5.0 | — | 2026-12-25 | Windows 11 taskbar, Start menu, and window switcher. | [Homepage](https://github.com/fursonek/smooth) |
 
-| [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/DualZoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
+| [DualZoom](https://github.com/kiro5678/kirobucket/blob/master/bucket/dualzoom.json) | 1.1.0 | 64bit: 226.7 KiB / arm64: 222.2 KiB | 2026-12-24 | Smooth trackpad-style pinch-to-zoom gestures using a conventional mouse wheel. | [Homepage](https://github.com/billorean/DualZoom) |
 | [WinSetView](https://github.com/kiro5678/kirobucket/blob/master/bucket/WinSetView.json) | 3.3.0 | — | 2026-12-03 | Configure Windows File Explorer folder views globally. | [Homepage](https://github.com/LesFerch/WinSetView) |
 | [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
 | [PuwBar](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwbar.json) | 1.0.36 | — | 2026-12-29 | Glass taskbar for Windows 11 with matching glass menus, Quick Settings, and widgets. | [Homepage](https://github.com/erikpuw/puwbar) |
@@ -1855,7 +1855,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [MassDesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/MassDesk.json) | 0.3.0 | 13.7 MiB | 2026-12-03 | Portable Windows frontend for downloading Microsoft products and managing activation through MAS. | [Homepage](https://github.com/jauzin23/MassDesk) |
 | [fluenttaskscheduler](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluenttaskscheduler.json) | 2.0.0 | 64bit: 71.6 MiB / arm64: 69.3 MiB | 2026-12-22 | WinUI 3 interface for viewing, creating, running, snoozing and managing Windows scheduled tasks. | [Homepage](https://github.com/TRGamer-tech/FluentTaskScheduler) |
 
-| [ZeroBuilder](https://github.com/kiro5678/kirobucket/blob/master/bucket/ZeroBuilder.json) | 1.4.7 | 82.2 MiB | 2026-12-21 | Windows 11 ISO builder with a custom WinPE installer and driver injection. | [Homepage](https://github.com/SoimulAuriu2/project-zero) |
+| [ZeroBuilder](https://github.com/kiro5678/kirobucket/blob/master/bucket/zerobuilder.json) | 1.6.3 | 82.4 MiB | 2026-12-28 | Windows 11 ISO builder with a custom WinPE installer and driver injection. | [Homepage](https://github.com/SoimulAuriu2/project-zero) |
 | [WinAppMigrator](https://github.com/kiro5678/kirobucket/blob/master/bucket/winappmigrator.json) | 0.7.7 | — | 2026-12-27 | Packages installed Windows applications for migration to another PC. | [Homepage](https://github.com/RandyNorthrup/WinAppMigrator) |
 
 ## Workspace
