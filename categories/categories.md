@@ -186,7 +186,7 @@
 | [deskreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/deskreen.json) | 3.2.16 | — | — | Turns phones, tablets, and browsers into a secondary screen for a computer. | [Homepage](https://deskreen.com/) |
 | [fluxdesk-fluxdeskk](https://github.com/kiro5678/kirobucket/blob/master/bucket/fluxdesk-fluxdeskk.json) | 1.0.1 | 78.6 MiB / 61.2 MiB | 2026-12-25 | End-to-end encrypted remote desktop for Windows, macOS, and Linux. | [Homepage](https://github.com/Fluxdeskk/FluxDesk) |
 
-| [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/phonyscreen.json) | 0.9.1 | 93.5 MiB / arm64: 83.7 MiB | 2026-12-28 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
+| [PhonyScreen](https://github.com/kiro5678/kirobucket/blob/master/bucket/phonyscreen.json) | 0.9.1 | 64bit: 93.5 MiB / arm64: 83.7 MiB | 2026-12-28 | Portable Windows app for mirroring and controlling an iPhone over USB or Wi-Fi. | [Homepage](https://github.com/froglead-master/PhonyScreen) |
 | [BridgerDroid](https://github.com/kiro5678/kirobucket/blob/master/bucket/bridgerdroid.json) | 3.7.0 | 5.6 MiB | 2026-12-29 | Windows and Android companion suite for local file sharing, calls, notifications, camera and device control. | [Homepage](https://github.com/SenseGamein1/BridgerDroid) |
 
 ## Desktop Docks
