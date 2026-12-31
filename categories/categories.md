@@ -38,7 +38,7 @@
 | Package Management | 17 | [View](#package-management) |
 | PDF & Documents | 45 | [View](#pdf-documents) |
 | Productivity & Launchers | 41 | [View](#productivity-launchers) |
-| Security | 49 | [View](#security) |
+| Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1533**
+**Total unique categorized manifests: 1532**
 
 ## Android & Device Tools
 
@@ -1354,7 +1354,6 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [pywall](https://github.com/kiro5678/kirobucket/blob/master/bucket/pywall.json) | 4.1.0 | 150.7 KiB | 2026-03-10 | Python-based Windows Firewall manager and real-time network monitor; requires administrator privileges when run. | [Homepage](https://github.com/SysAdminDoc/PyWall) |
 | [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating file hashes and verifying checksum files on Windows. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
