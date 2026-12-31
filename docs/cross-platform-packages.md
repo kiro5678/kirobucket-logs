@@ -1,6 +1,6 @@
 # Cross-platform apps and release packages
 
-**Reviewed:** 2026-12-30
+**Reviewed:** 2026-12-31
 
 This note records the official non-Windows packages for projects that also have Windows Scoop manifests. The Scoop manifests in `kirobucket` install only the Windows packages listed below; they do not install or manage Linux/macOS packages.
 
@@ -173,3 +173,44 @@ This page documents upstream platform availability and package selection only. I
 - **Linux packages:** [amd64 AppImage](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_amd64.AppImage) and [amd64 DEB](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_amd64.deb).
 - **macOS package:** [Apple Silicon DMG](https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.7.0/BridgerDroid_3.7.0_aarch64.dmg).
 
+
+
+## Additional projects reviewed on 2026-12-31
+
+### MorphKit
+
+- **Upstream:** [ManuelShevin99/morphkit](https://github.com/ManuelShevin99/morphkit)
+- **Reviewed release:** [v1.5.2](https://github.com/ManuelShevin99/morphkit/releases/tag/v1.5.2), published 2026-12-25.
+- **Windows Scoop package:** `MorphKit-1.5.2-Windows.zip`, selected instead of the NSIS Setup EXE for an extraction-based install.
+- **macOS packages:** [Apple Silicon DMG](https://github.com/ManuelShevin99/morphkit/releases/download/v1.5.2/MorphKit-1.5.2-Mac-arm64.dmg) and [Intel DMG](https://github.com/ManuelShevin99/morphkit/releases/download/v1.5.2/MorphKit-1.5.2-Mac-x64.dmg).
+- **Decision:** Scoop manages only the Windows ZIP. macOS users should use the upstream DMGs.
+
+### Sorta
+
+- **Upstream:** [electr1fy0/sorta](https://github.com/electr1fy0/sorta)
+- **Reviewed release:** [v0.21.0](https://github.com/electr1fy0/sorta/releases/tag/v0.21.0), published 2026-12-26.
+- **Windows Scoop package:** `sorta-app-windows-x86_64.zip`, the desktop application bundle. The separate `sorta_Windows_x86_64.zip` contains the CLI only and is not used as the desktop app package.
+- **Linux packages:** [x86_64 AppImage](https://github.com/electr1fy0/sorta/releases/download/v0.21.0/sorta-app-linux-x86_64.AppImage) and [ARM64 AppImage](https://github.com/electr1fy0/sorta/releases/download/v0.21.0/sorta-app-linux-aarch64.AppImage).
+- **macOS packages:** [Intel DMG](https://github.com/electr1fy0/sorta/releases/download/v0.21.0/sorta-app-macos-x86_64.dmg) and [Apple Silicon DMG](https://github.com/electr1fy0/sorta/releases/download/v0.21.0/sorta-app-macos-aarch64.dmg).
+- **Decision:** the Windows Scoop manifest uses the desktop ZIP and exposes the bundled `sorta.exe` CLI shim. Linux/macOS users should use the matching upstream package.
+
+### Quarkdown
+
+- **Upstream:** [iamgio/quarkdown](https://github.com/iamgio/quarkdown)
+- **Reviewed release:** [v2.8.0](https://github.com/iamgio/quarkdown/releases/tag/v2.8.0), published 2026-11-26.
+- **Windows Scoop package:** `quarkdown-windows-x64.zip`, copied from the upstream [quarkdown-labs/scoop-quarkdown](https://github.com/quarkdown-labs/scoop-quarkdown) bucket and extended with `checkver` and `autoupdate`.
+- **Linux packages:** [x64 ZIP](https://github.com/iamgio/quarkdown/releases/download/v2.8.0/quarkdown-linux-x64.zip) and [ARM64 ZIP](https://github.com/iamgio/quarkdown/releases/download/v2.8.0/quarkdown-linux-aarch64.zip).
+- **macOS packages:** [x64 ZIP](https://github.com/iamgio/quarkdown/releases/download/v2.8.0/quarkdown-macos-x64.zip) and [Apple Silicon ZIP](https://github.com/iamgio/quarkdown/releases/download/v2.8.0/quarkdown-macos-aarch64.zip).
+- **Decision:** Scoop manages only the Windows archive; other platforms use their matching upstream ZIP.
+
+### LaunchNow (macOS)
+
+- **Upstream:** [AndreaKevinGuo/LaunchNow](https://github.com/AndreaKevinGuo/LaunchNow)
+- **Reviewed release:** [v2.0.1](https://github.com/AndreaKevinGuo/LaunchNow/releases/tag/v2.0.1), published 2026-12-29; the project is built for macOS and its release does not provide a Windows application.
+- **Decision:** no Windows Scoop manifest. The separate [LaunchNow for Windows](https://github.com/AndreaKevinGuo/LaunchNow-for-Windows) project has its own Windows manifest.
+
+### Muse OS
+
+- **Upstream:** [fuzionix/muse-os](https://github.com/fuzionix/muse-os)
+- **Project type:** a specification/build guide for a desktop-style Muse Space rendered as a web page inside a Muse environment. The README explicitly states that it is not a real operating system and is built once per Muse rather than distributed as a conventional desktop installer.
+- **Decision:** no Windows Scoop manifest or Windows application package.
