@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-26
+**Last checked:** 2026-12-31
 
 This file contains only candidates that still lack a suitable, version-pinned Windows package for a maintainable Scoop manifest. Dated batches and earlier research snapshots are stored in [Project review history](project-review-history.md). Candidate acceptance and package-inspection requirements are defined in [Manifest authoring](manifest-authoring.md#شروط-قبول-حزمة-مرشحة-إلى-scoop).
 
@@ -67,10 +67,10 @@ The following submissions were checked against their upstream repositories, rele
 | [OpenNotes](https://github.com/mathnotes-app/OpenNotes) | Mobile Ink/local-first notes project; no version-pinned Windows desktop release asset was found. | No standalone Windows package to install or update with Scoop. |
 | [Pigoune](https://github.com/Gor3pig/Pigoune) | Native GNOME application distributed through Linux package formats; no Windows build is published. | Linux-only desktop application; not applicable to the Windows bucket. |
 | [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) | Runs Android in a browser tab using WebAssembly and a real Linux kernel; no Windows desktop installer or standalone executable is published. | Browser-based project, not a Windows desktop package. |
-| [PyWall](https://github.com/SysAdminDoc/PyWall) | Python source application with third-party dependencies and optional Windows service/elevation behavior; no self-contained, versioned Windows release package was found. | Defer until upstream publishes a pinned Windows bundle or documents a reproducible dependency/runtime package and lifecycle. |
-| [txtCaster](https://torkiv.com/txtcaster/) | Windows setup download is exposed through a mutable/non-versioned download endpoint; no matching versioned release URL and independently verifiable SHA-256 were found. | Defer until a stable versioned download and checksum/update source are published. |
+| [PyWall](https://github.com/SysAdminDoc/PyWall) | Latest published release v4.1.0 contains only `PyWall.py` (SHA-256 `f33b378aedd886998ab19514274243c9e19f9467257728d6732cefb1518b6498`); the current source reports v4.2.0 and requires PyQt5, psutil, maxminddb, cryptography and pywin32 on Windows. | The application self-elevates to Administrator and manages Windows Firewall/hosts state; no self-contained, pinned Windows build or Scoop-safe dependency lifecycle is published. Defer until upstream provides a bundled Windows package and documents its system changes and cleanup. |
+| [txtCaster](https://torkiv.com/txtcaster/) | Release v1.0.5 publishes `txtCaster-setup-x64.exe` (NSIS; SHA-256 `5a48755a9beedd5434db4951d806723a67ce45fc1e2a8e8819db54edf46c544f`) from an releases-only repository; no portable ZIP or source code is provided there. | A Scoop package would need a Nonportable NSIS lifecycle. Defer until the install directory, silent switches, upgrade behavior and uninstall cleanup are verified; do not run the setup through a normal portable manifest. |
 | [APK Installer](https://github.com/Paving-Base/APK-Installer) | The project builds an unsigned MSIX package and generates a temporary signing certificate. Its documented manual installation flow requires importing that certificate into a Windows trust store. | Do not automate certificate trust changes from a Scoop manifest. Reassess if upstream publishes a signed package or a documented install path that does not require trusting a generated certificate. |
-| [MeowBrowser](https://github.com/daniladev13/meow-browser) | Windows distribution is a custom setup wizard; no supported portable package or documented unattended install/uninstall switches were found. | Defer rather than run an opaque setup from Scoop. Reassess when upstream documents switches or publishes a portable build. |
+| [MeowBrowser](https://github.com/daniladev13/meow-browser) | Release v0.16.1 (2026-12-22) publishes only a custom Windows `setup.exe` (SHA-256 `f16c9c18d624081301c9584567f60c89248be6b76725938995e87204b630be30`); no portable archive is published. | No documented unattended install/uninstall switches or verified Scoop-contained install path. Defer rather than invoke an opaque setup; reassess when upstream documents a safe install lifecycle or publishes a portable package. |
 
 
 
