@@ -742,3 +742,37 @@ After that merge, [push-triggered archive validation](https://github.com/kiro567
   - [Checkver](https://github.com/kiro5678/kirobucket/actions/runs/51495182641): PASS in Windows PowerShell and PowerShell 7.
   - [Autoupdate validation](https://github.com/kiro5678/kirobucket/actions/runs/51495182501): PASS; forced update verified both architecture URLs and GitHub API digests.
   - [GitHub Actions workflow lint](https://github.com/kiro5678/kirobucket/actions/runs/51495182546), [Pull Request Handler](https://github.com/kiro5678/kirobucket/actions/runs/51495182658), and [PR title lint](https://github.com/kiro5678/kirobucket/actions/runs/51495183892): PASS.
+
+
+## Batch reviewed on 2026-12-31 — desktop utilities and productivity apps
+
+The original request contained 13 unique repositories; the macOS LaunchNow URL appeared twice and was reviewed once. The KiroBucket manifest directory and indexed public GitHub bucket/code results were searched before authoring. No matching manifest was found for the six newly authored Windows packages; Quarkdown already had an official Scoop manifest in the publisher's separate bucket and was copied from there.
+
+### Manifests prepared for KiroBucket
+
+| Project | Version | Official Windows package selected | SHA-256 | Decision |
+| --- | --- | --- | --- | --- |
+| [SidePerch](https://github.com/AndreaKevinGuo/SidePerch) | 1.0.0 | `SidePerch_Portable_1.0.0_x64.zip` | `4a70dd2d1a5d9211ea64ecd11629d6d03a329054a55798eef020d8357a7c59a7` | Portable manifest `bucket/sideperch.json`; app data path `app/Data` is declared persistent. |
+| [LaunchNow for Windows](https://github.com/AndreaKevinGuo/LaunchNow-for-Windows) | 1.0.2 | `LaunchNow_Portable_1.0.2_x64.zip` | `a9ed5e438ce2d955398d01ad708b868830c479b8fe89583a5960b6473b68a28d` | Portable manifest `bucket/launchnow-for-windows.json`; separate from the macOS LaunchNow project. |
+| [LiquidBar](https://github.com/Rkaaayy/LiquidBar) | 1.0.4 | `LiquidBar.exe` standalone executable | `f7e11549f43a3399cafbb3323deb4f42b23d82619e07c162174e27bf0e7838ad` | Direct executable manifest `bucket/liquidbar.json`; not treated as a setup installer. |
+| [MorphKit](https://github.com/ManuelShevin99/morphkit) | 1.5.2 | `MorphKit-1.5.2-Windows.zip` (upstream also publishes NSIS Setup) | `737f3b251f234e8ba75c8df434912447170b1d5cbe9610d721b734ce81ee5a06` | Portable ZIP manifest `bucket/morphkit.json`; selected instead of setup. macOS DMGs are documented in [cross-platform packages](cross-platform-packages.md). |
+| [Sorta](https://github.com/electr1fy0/sorta) | 0.21.0 | `sorta-app-windows-x86_64.zip` desktop app bundle | `38acb7e8c86ad54f1685bdc86987398511dc18b3412851dd7c701fbd371348d` | Portable manifest `bucket/sorta.json`; includes the app shortcut and bundled `bin\\sorta.exe` CLI shim. The separate CLI-only ZIP was not used. |
+| [GlassDrift](https://github.com/Rajsitaula/glassdrift-oss) | 0.4.1 | `GlassDrift-0.4.1-Windows-x64.zip` portable archive | `04dcc7345d7a71ca5eb227d91702188a6db448bde7fe8f1247971f46f85f5650` | Portable manifest `bucket/glassdrift.json`; upstream README explicitly documents extraction and direct launch of `glassdrift.exe`. |
+| [Quarkdown](https://github.com/iamgio/quarkdown) | 2.8.0 | `quarkdown-windows-x64.zip` | `4fc6fde15a58b8f1432bccab38d2159b50c12847a24f30384429e219f952e3ef` | Copied from the official [quarkdown-labs/scoop-quarkdown](https://github.com/quarkdown-labs/scoop-quarkdown) manifest into `bucket/quarkdown.json`; added GitHub `checkver` and versioned `autoupdate`. |
+
+All seven manifest files include a release-pinned SHA-256, `checkver`, `autoupdate`, and an appropriate Start Menu shortcut or CLI shim. Release metadata digests were checked against the publisher's latest GitHub Release assets. Their Scoop install/extraction, shortcuts, checkver and CLI path are pending the KiroBucket PR workflow; no runtime launch is claimed here.
+
+### Projects not added
+
+| Project | Current package or platform status | Decision |
+| --- | --- | --- |
+| [LaunchNow](https://github.com/AndreaKevinGuo/LaunchNow) | macOS application; latest v2.0.1 release is a macOS build and no Windows application is published. | No Windows Scoop manifest. Documented in [cross-platform packages](cross-platform-packages.md). The repeated input URL was deduplicated. |
+| [Muse OS](https://github.com/fuzionix/muse-os) | Build-spec/documentation project for a web-based Muse Space; not a real operating system or a conventional Windows desktop application. | No Windows Scoop manifest. Documented in [cross-platform packages](cross-platform-packages.md). |
+| [MeowBrowser](https://github.com/daniladev13/meow-browser) | v0.16.1 has a custom setup EXE only; no portable ZIP or documented unattended setup/uninstall switches. | Deferred. A safe Scoop-contained lifecycle is not established. The updated release and SHA are recorded in [unavailable candidates](unavailable-manifest-candidates.md). |
+| [txtCaster](https://github.com/torkiv-labs/txtcaster-releases) | v1.0.5 publishes an NSIS setup EXE only; no portable ZIP or application source is provided by the releases repository. | Deferred. Any future manifest would be Nonportable and requires verified silent install, install path, update and uninstall behavior first. No installer was run. |
+| [PyWall](https://github.com/SysAdminDoc/PyWall) | v4.1.0 release provides only Python source; current source reports v4.2.0 and requires several pinned Python dependencies plus Windows Administrator elevation and firewall/hosts changes. | Deferred until a self-contained Windows package and safe lifecycle are published. |
+| [Kiro](https://github.com/fruyorsan/Kiro) | v1.20.49 includes a ZIP with “portable” in its name, but the README documents the NSIS installer; the Tauri configuration enables a built-in updater. | Kept under review. The portable archive and updater interaction with Scoop have not been established, so no manifest was added. |
+
+### Repository validation plan
+
+KiroBucket PR [#561](https://github.com/kiro5678/kirobucket/pull/561) adds the seven manifests and extends `.github/workflows/pull_request.yml` to validate SHA-256 syntax, `checkver`, Scoop extraction/install paths, Start Menu shortcuts, and the Quarkdown CLI shim. PR checks must pass before merge. The master-branch Manifest Pipeline will then provide the repository's post-merge validation.
