@@ -797,12 +797,11 @@ These entries supersede the earlier deferrals above. The live candidate queue an
 - **Runtime prerequisite:** Microsoft Edge WebView2 Evergreen Runtime is external to the package. Upstream lists it as preinstalled on Windows 11 and current Windows 10; this manifest does not install it.
 - **Decision:** extraction-based Scoop install of the official embedded payload.
 
-### PyWall — `bucket/pywall.json`
+### PyWall — deferred after release-source verification
 
-- **Upstream release:** [v4.1.0](https://github.com/SysAdminDoc/PyWall/releases/tag/v4.1.0), published 2026-03-10.
-- **Package:** official `PyWall.py` source asset; SHA-256 `f33b378aedd886998ab19514274243c9e19f9467257728d6732cefb1518b6498`. The current source branch reports v4.2.0, but that newer version is not the published release used by this manifest.
-- **Scoop handling:** depends on Scoop's `python313` from the Versions bucket, creates a dedicated virtual environment under Scoop persist, and installs a command shim. App launch requests Administrator privileges and can change Windows Firewall rules and the hosts file; installation itself does not launch PyWall or modify those settings.
-- **Decision:** source-based, Python-isolated Scoop install pinned to the verifiable published release.
+- **Published release:** [v4.1.0](https://github.com/SysAdminDoc/PyWall/releases/tag/v4.1.0), published 2026-03-10. The release asset is named `PyWall.py` and has SHA-256 `f33b378aedd886998ab19514274243c9e19f9467257728d6732cefb1518b6498`.
+- **Identity check:** that digest exactly matches the UTF-8 source file at the `v4.1.0` tag. The file header identifies **HostsGuard v2.1.0**, not PyWall. The current default branch identifies itself as PyWall v4.2.0, but no v4.2.0 release asset is published.
+- **Decision:** no PyWall manifest is included. A draft manifest for the v4.1.0 asset was removed after this mismatch was discovered; passing an installer test does not make the payload the requested application. Reassess when upstream publishes a correctly versioned PyWall release with a verifiable digest and dependency instructions.
 
 ### txtCaster — `bucket/txtcaster-np.json`
 
