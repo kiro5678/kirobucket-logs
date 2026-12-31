@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 23 | [View](#browsers-communication) |
+| Browsers & Communication | 24 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 17 | [View](#cross-device-integration) |
@@ -27,7 +27,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 71 | [View](#media-audio-video) |
+| Media & Audio/Video | 72 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 53 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -37,8 +37,8 @@
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
 | PDF & Documents | 45 | [View](#pdf-documents) |
-| Productivity & Launchers | 40 | [View](#productivity-launchers) |
-| Security | 48 | [View](#security) |
+| Productivity & Launchers | 41 | [View](#productivity-launchers) |
+| Security | 49 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1529**
+**Total unique categorized manifests: 1533**
 
 ## Android & Device Tools
 
@@ -108,6 +108,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [meow-browser](https://github.com/kiro5678/kirobucket/blob/master/bucket/meow-browser.json) | 0.16.1 | 64bit: 23.2 MiB | 2026-12-22 | Lightweight Rust-based Windows browser using WebView2 with a separate native rendering engine. | [Homepage](https://github.com/daniladev13/meow-browser) |
 | [sidepanel-for-browsers](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidepanel-for-browsers.json) | 1.0.18 | 64bit: 72.4 MiB | 2026-12-17 | Desktop sidebar app for web apps with persistent Microsoft Edge WebView2 sessions. | [Homepage](https://github.com/lucasgiusiano/SidePanel-for-Browsers) |
 | [duskbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/duskbox.json) | 0.6.0 | 64bit: 1.8 MiB | 2026-12-10 | Lightweight Windows desktop messenger for Facebook Messenger. | [Homepage](https://github.com/Kage-forge/DuskBox) |
 | [litechat](https://github.com/kiro5678/kirobucket/blob/master/bucket/litechat.json) | 0.2.0 | 342.3 KiB | 2026-11-19 | Lightweight Windows WhatsApp Web client with a system tray, notifications, and persistent sessions. | [Homepage](https://github.com/Casellus/LiteChat) |
@@ -791,6 +792,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [txtcaster-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/txtcaster-np.json) | 1.0.5 | 64bit: 59.4 MiB | 2026-12-11 | Local-first PDF/EPUB book-to-audio desktop app; downloads its processing engine on first run. | [Homepage](https://torkiv.com/txtcaster/) |
 | [tubehaus](https://github.com/kiro5678/kirobucket/blob/master/bucket/tubehaus.json) | 3.0.0 | 64bit: 116.7 MiB / arm64: 107.1 MiB | 2026-12-19 | Private YouTube client with native desktop apps and an optional self-hosted library server. | [Homepage](https://github.com/biolend83/tubehaus) |
 | [cliprec](https://github.com/kiro5678/kirobucket/blob/master/bucket/cliprec.json) | 0.4.2 | 7.0 MiB | 2026-12-10 | Native Windows screen recorder with direct MP4 capture, clean audio, tutorial pointer and editor. | [Homepage](https://github.com/mmdk11278-hub/cliprec) |
 | [XtraPlus-Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/XtraPlus-Desktop.json) | 0.2.11 | 120.8 MiB | 2026-12-15 | Windows Twitch desktop client with multi-stream playback, VOD enhancements, and a native Rust backend. | [Homepage](https://github.com/razeNFR/XtraPlus-Desktop) |
@@ -1293,6 +1295,7 @@ Software that requires a paid license or subscription for its intended use.
 | [mint](https://github.com/kiro5678/kirobucket/blob/master/bucket/mint.json) | 2.1 | 1.4 MiB | 2026-12-14 | Minimal Windows taskbar launcher with app groups, nested menus, search, favorites, and recent apps. | [Homepage](https://github.com/hellzerg/mint) |
 | [sidewidget](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidewidget.json) | 0.4.25 | 64bit: 389.2 MiB | 2026-12-14 | Portable Windows desktop panel with file search, pinned apps, and quick tools. | [Homepage](https://github.com/Kelltomal/SideWidget) |
 | --- | --- | --- | --- | --- | --- |
+| [kiro-taskbar](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiro-taskbar.json) | 1.20.49 | 64bit: 9.7 MiB | 2026-12-30 | Windows taskbar replacement with a dynamic-island notch, dock and desktop widgets. | [Homepage](https://github.com/fruyorsan/Kiro) |
 | [appgroup](https://github.com/kiro5678/kirobucket/blob/master/bucket/appgroup.json) | 1.6.0 | 64bit: 31.1 MiB | 2026-10-26 | Organize, customize, and launch app groups from the Windows taskbar. | [Homepage](https://github.com/iandiv/AppGroup) |
 | [aurelitec-cinemadrape](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-cinemadrape.json) | 2.2.0 | 53.7 KiB | 2017-09-08 | Portable screen-dimming overlay that blacks out areas outside the active work region to reduce visual distractions. | [Homepage](https://www.aurelitec.com/cinemadrape/) |
 | [biniware-run](https://github.com/kiro5678/kirobucket/blob/master/bucket/biniware-run.json) | 7.9.0.0 | 398.9 KiB | 2026-10-20 | Portable Windows productivity tool for quickly accessing favorite website links, files and folders. | [Homepage](https://biniware.com/brun) |
@@ -1351,6 +1354,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [pywall](https://github.com/kiro5678/kirobucket/blob/master/bucket/pywall.json) | 4.1.0 | 150.7 KiB | 2026-03-10 | Python-based Windows Firewall manager and real-time network monitor; requires administrator privileges when run. | [Homepage](https://github.com/SysAdminDoc/PyWall) |
 | [openhashtab-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/openhashtab-np.json) | 3.2.0 | 64bit: 2.0 MiB / arm64: 1.8 MiB / 32bit: 1.2 MiB | 2026-12-16 | Windows Explorer shell extension for calculating file hashes and verifying checksum files on Windows. | [Homepage](https://github.com/namazso/OpenHashTab) |
 | [malware-patch](https://github.com/kiro5678/kirobucket/blob/master/bucket/malware-patch.json) | 3.0.0 | 64bit: 264 KiB | 2026-05-27 | Windows utility that blocks malicious software from obtaining administrator authorization through UAC. | [Homepage](https://github.com/the1812/Malware-Patch) |
 | [2faguard](https://github.com/kiro5678/kirobucket/blob/master/bucket/2faguard.json) | 1.8.4 | 64bit: 67.1 MiB | 2026-10-10 | A modern and secure Windows app for managing your 2FA authentication codes. | [Homepage](https://2faguard.app/) |
