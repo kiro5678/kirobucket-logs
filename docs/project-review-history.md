@@ -776,3 +776,44 @@ All seven manifest files include a release-pinned SHA-256, `checkver`, `autoupda
 ### Repository validation plan
 
 KiroBucket PR [#561](https://github.com/kiro5678/kirobucket/pull/561) was merged on 2026-12-31 (squash commit [`f656a5f`](https://github.com/kiro5678/kirobucket/commit/f656a5fd13a8d030ecadae666ad64b2060a10497)). All pre-merge checks passed: [Pull Requests](https://github.com/kiro5678/kirobucket/actions/runs/52969777836), [archive validation](https://github.com/kiro5678/kirobucket/actions/runs/52969777794), [Scoop autoupdate validation](https://github.com/kiro5678/kirobucket/actions/runs/52969777718), [GitHub Actions workflow lint](https://github.com/kiro5678/kirobucket/actions/runs/52969777835), [manifest filename policy](https://github.com/kiro5678/kirobucket/actions/runs/52969777719), and [PR title lint](https://github.com/kiro5678/kirobucket/actions/runs/52969777731). The post-merge Manifest Pipeline and manifest documentation refresh were triggered on `master` and were still running when this record was updated.
+
+
+## Follow-up: four previously deferred Windows projects (2026-12-31)
+
+These entries supersede the earlier deferrals above. The live candidate queue and review queue have been updated accordingly.
+
+### Kiro Taskbar — `bucket/kiro-taskbar.json`
+
+- **Upstream release:** [v1.20.49](https://github.com/fruyorsan/Kiro/releases/tag/v1.20.49), published 2026-12-30.
+- **Package:** the official `kiro-1.20.49-portable-windows-x64.zip`; SHA-256 `d7e22325fe9dd1fdf371fa9bd2b469b961361dd04ef265b9ee2648883d30d16c`.
+- **Scoop handling:** named `kiro-taskbar` because the `kiro` manifest name already belongs to the unrelated AWS Kiro IDE in Scoop Extras. User config under `%APPDATA%\com.fruyorsan.kiro` is junctioned to Scoop persist. The Scoop manifest disables the app's built-in updater so Scoop controls package updates.
+- **Decision:** Portable Windows ZIP; no vendor installer is run.
+
+### Meow Browser — `bucket/meow-browser.json`
+
+- **Upstream release:** [v0.16.1](https://github.com/daniladev13/meow-browser/releases/tag/v0.16.1), published 2026-12-22.
+- **Package:** custom .NET setup executable `setup.exe`; SHA-256 `f16c9c18d624081301c9584567f60c89248be6b76725938995e87204b630be30`.
+- **Scoop handling:** the manifest loads the setup executable as a .NET assembly and extracts the exact embedded application resources before Scoop creates the shim and shortcut. It does not run the setup wizard. The browser profile under `%LOCALAPPDATA%\MeowBrowser` is stored under Scoop persist; uninstall removes only the junction and preserves the profile.
+- **Runtime prerequisite:** Microsoft Edge WebView2 Evergreen Runtime is external to the package. Upstream lists it as preinstalled on Windows 11 and current Windows 10; this manifest does not install it.
+- **Decision:** extraction-based Scoop install of the official embedded payload.
+
+### PyWall — `bucket/pywall.json`
+
+- **Upstream release:** [v4.1.0](https://github.com/SysAdminDoc/PyWall/releases/tag/v4.1.0), published 2026-03-10.
+- **Package:** official `PyWall.py` source asset; SHA-256 `f33b378aedd886998ab19514274243c9e19f9467257728d6732cefb1518b6498`. The current source branch reports v4.2.0, but that newer version is not the published release used by this manifest.
+- **Scoop handling:** depends on Scoop's `python313` from the Versions bucket, creates a dedicated virtual environment under Scoop persist, and installs a command shim. App launch requests Administrator privileges and can change Windows Firewall rules and the hosts file; installation itself does not launch PyWall or modify those settings.
+- **Decision:** source-based, Python-isolated Scoop install pinned to the verifiable published release.
+
+### txtCaster — `bucket/txtcaster-np.json`
+
+- **Upstream release:** [v1.0.5](https://github.com/torkiv-labs/txtcaster-releases/releases/tag/v1.0.5), published 2026-12-11.
+- **Package:** proprietary NSIS installer `txtCaster-setup-x64.exe`; SHA-256 `5a48755a9beedd5434db4951d806723a67ce45fc1e2a8e8819db54edf46c544f`.
+- **Scoop handling:** Nonportable manifest with silent installation to the Scoop version directory and a matching silent uninstaller. The first-run processing-engine download is separate from the installer. The application also has its own signed update flow; Scoop should remain the package update authority.
+- **Decision:** Nonportable NSIS lifecycle; no portable ZIP or source code is published in the release repository.
+
+### Validation and PR tracking
+
+- **Scoop PR:** [kirobucket PR #563](https://github.com/kiro5678/kirobucket/pull/563).
+- **Initial full Windows installation pass:** [workflow run 53018509119](https://github.com/kiro5678/kirobucket/actions/runs/53018509119), on commit `79cec3219dbebf7228915fa75b023bfabdcb3ae3`. The run installed all four manifests, created their executables/shims/shortcuts, checked the Kiro and Meow profile junctions, verified the PyWall Python 3.13 virtual environment, and removed txtCaster through its NSIS uninstaller. The Kiro and Meow uninstall checks also confirmed that their user-data junctions were removed while persisted data remained.
+- **Application runtime behavior:** applications were not launched during this install/uninstall CI. The test verifies Scoop packaging and lifecycle behavior, not interactive app functionality.
+- A final CI rerun on the latest PR commit is being used to recheck the Kiro update-setting enforcement and the final manifest notes before merge.
