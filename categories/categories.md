@@ -9,7 +9,7 @@
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 17 | [View](#cross-device-integration) |
-| Desktop Docks | 19 | [View](#desktop-docks) |
+| Desktop Docks | 21 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
 | Developer & Technical Tools | 68 | [View](#developer-technical-tools) |
@@ -17,7 +17,7 @@
 | Download Managers | 31 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
-| File Management | 81 | [View](#file-management) |
+| File Management | 83 | [View](#file-management) |
 | File Managers & Explorers | 21 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 21 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
@@ -36,8 +36,8 @@
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
-| PDF & Documents | 43 | [View](#pdf-documents) |
-| Productivity & Launchers | 39 | [View](#productivity-launchers) |
+| PDF & Documents | 45 | [View](#pdf-documents) |
+| Productivity & Launchers | 40 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1522**
+**Total unique categorized manifests: 1529**
 
 ## Android & Device Tools
 
@@ -214,6 +214,8 @@
 | [wisp-sumir](https://github.com/kiro5678/kirobucket/blob/master/bucket/wisp-sumir.json) | 0.9.1 | 64bit: 2.4 MiB | 2026-11-30 | Windows 11 dock and keyboard launcher that replaces the taskbar. | [Homepage](https://github.com/SumirSeth/wisp) |
 | [GoliDeck](https://github.com/kiro5678/kirobucket/blob/master/bucket/golideck.json) | 0.2.1 | — | 2026-12-26 | Lightweight application dock for Windows 10 and 11. | [Homepage](https://github.com/enegoli/GoliDeck) |
 | [solis](https://github.com/kiro5678/kirobucket/blob/master/bucket/solis.json) | 1.3.1 | 31.3 MiB | 2026-12-29 | Customizable native Windows 11 taskbar with widgets, themes and multiple languages. | [Homepage](https://github.com/canraenn9/solis) |
+| [glassdrift](https://github.com/kiro5678/kirobucket/blob/master/bucket/glassdrift.json) | 0.4.1 | 3.4 MiB | 2026-12-31 | Liquid-glass dock, widget shelf, quick settings and keyboard launcher for Windows. | [Homepage](https://github.com/Rajsitaula/glassdrift-oss) |
+| [liquidbar](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidbar.json) | 1.0.4 | 1005.5 KiB | 2026-12-30 | Lightweight taskbar for Windows. | [Homepage](https://github.com/Rkaaayy/LiquidBar) |
 
 ## Desktop Organizers & Fences
 
@@ -509,6 +511,9 @@ Software for structured learning, tutoring, study planning, language practice, c
 | [RID Uninstaller](https://github.com/kiro5678/kirobucket/blob/master/bucket/rid-uninstaller.json) | 0.3.9 | — | 2026-12-29 | Windows uninstaller with leftover review, quarantine, and restore support. | [Homepage](https://github.com/Buggo404/RID-Uninstaller) |
 
 | [rustyrar](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustyrar.json) | 0.3.19 | 5.2 MiB | 2026-12-30 | Fast, memory-safe, multi-threaded desktop archive manager. | [Homepage](https://github.com/Sujalx77/Rustyrar) |
+| [sideperch](https://github.com/kiro5678/kirobucket/blob/master/bucket/sideperch.json) | 1.0.0 | 23.8 MiB | 2026-12-28 | Portable floating shelf for temporarily holding files, folders and text snippets. | [Homepage](https://github.com/AndreaKevinGuo/SidePerch) |
+| [sorta](https://github.com/kiro5678/kirobucket/blob/master/bucket/sorta.json) | 0.21.0 | 34.6 MiB | 2026-12-26 | Desktop file organizer with rule-based sorting, cleanup and a companion CLI. | [Homepage](https://github.com/electr1fy0/sorta) |
+
 ## File Managers & Explorers
 
 Desktop file managers and file explorers that provide a graphical way to browse, copy, move, search, preview, and organize files and folders as alternatives to Windows File Explorer.
@@ -1278,6 +1283,8 @@ Software that requires a paid license or subscription for its intended use.
 | [NAPS2](https://github.com/kiro5678/kirobucket/blob/master/bucket/NAPS2.json) | 8.6.1 | — | 2026-11-19 | Scan documents and save to PDF or image formats. | [Homepage](https://www.naps2.com/) |
 | [Paperbat](https://github.com/kiro5678/kirobucket/blob/master/bucket/paperbat.json) | 1.1.7 | — | 2026-12-28 | Offline PDF editor with desktop, CLI, and MCP tools. | [Homepage](https://github.com/TargetZero1/paperbat) |
 | [Torto](https://github.com/kiro5678/kirobucket/blob/master/bucket/torto.json) | 0.12.0 | — | 2026-12-26 | Local-first ebook and PDF reader for Windows, macOS, Linux, Android, and iOS. | [Homepage](https://github.com/TortoTech/torto) |
+| [morphkit](https://github.com/kiro5678/kirobucket/blob/master/bucket/morphkit.json) | 1.5.2 | 288.9 MiB | 2026-12-25 | Offline file converter for video, audio, images and PDFs. | [Homepage](https://github.com/ManuelShevin99/morphkit) |
+| [quarkdown](https://github.com/kiro5678/kirobucket/blob/master/bucket/quarkdown.json) | 2.8.0 | 61.3 MiB | 2026-11-26 | Markdown-based typesetting system for papers, books, slides, documents and websites. | [Homepage](https://github.com/iamgio/quarkdown) |
 
 ## Productivity & Launchers
 
@@ -1325,6 +1332,8 @@ Software that requires a paid license or subscription for its intended use.
 | [Marllers-Shake-n-Launch](https://github.com/kiro5678/kirobucket/blob/master/bucket/Marllers-Shake-n-Launch.json) | 1.4.0 | 72.8 MiB | 2026-12-19 | Lightweight Windows launcher opened by shaking the mouse pointer along the screen edge. | [Homepage](https://github.com/Marller364/Marllers-Shake-n-Launch) |
 
 | [FORVM](https://github.com/kiro5678/kirobucket/blob/master/bucket/forvm.json) | 1.6.0-beta | 117.9 KiB | 2026-12-22 | Portable Windows 11 launcher for apps, files, folders, and games. | [Homepage](https://github.com/garciagonzaleznel-lang/FORVM) |
+| [launchnow-for-windows](https://github.com/kiro5678/kirobucket/blob/master/bucket/launchnow-for-windows.json) | 1.0.2 | 29.3 MiB | 2026-12-28 | Native Windows Launchpad-style app organization and launching assistant. | [Homepage](https://github.com/AndreaKevinGuo/LaunchNow-for-Windows) |
+
 ## Numpad & Macro Controllers
 
 Utilities that turn numeric keypads, keyboards, or dedicated macro pads into programmable shortcut and action controllers.
