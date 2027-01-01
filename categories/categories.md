@@ -6,7 +6,7 @@
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
 | Browsers & Communication | 25 | [View](#browsers-communication) |
-| Clipboard Tools | 19 | [View](#clipboard-tools) |
+| Clipboard Tools | 20 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 17 | [View](#cross-device-integration) |
 | Desktop Docks | 21 | [View](#desktop-docks) |
@@ -18,7 +18,7 @@
 | Education & Learning | 10 | [View](#education-learning) |
 | Emulators & Compatibility | 16 | [View](#emulators-compatibility) |
 | File Management | 83 | [View](#file-management) |
-| File Managers & Explorers | 21 | [View](#file-managers-explorers) |
+| File Managers & Explorers | 22 | [View](#file-managers-explorers) |
 | Folder & Icon Customization | 21 | [View](#folder-icon-customization) |
 | Local File Sharing | 2 | [View](#local-file-sharing) |
 | Forensics & Diagnostics | 40 | [View](#forensics-diagnostics) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1534**
+**Total unique categorized manifests: 1536**
 
 ## Android & Device Tools
 
@@ -134,7 +134,8 @@
 | [nimbra](https://github.com/kiro5678/kirobucket/blob/master/bucket/nimbra.json) | 0.1.82 | 29.3 MiB | 2026-12-22 | Native email client supporting Gmail, Outlook, IMAP and JMAP. | [Homepage](https://nimbra.me) |
 | [rustcord](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustcord.json) | 0.4.53 | 64bit: 74.1 MiB / arm64: 61.2 MiB | 2026-12-22 | Unofficial native Discord client written in Rust. | [Homepage](https://github.com/VRonGitHub/RustCord) |
 
-| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.8.2 | 46.6 MiB | 2026-12-30 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) || [madify](https://github.com/kiro5678/kirobucket/blob/master/bucket/madify.json) | 1.3.1 | 4.9 MiB | 2026-12-31 | Native Windows browser with encrypted DNS, ad blocking, and extension support. | [Homepage](https://github.com/madriztra/Madify) |
+| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.8.2 | 46.6 MiB | 2026-12-30 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) |
+| [madify](https://github.com/kiro5678/kirobucket/blob/master/bucket/madify.json) | 1.3.1 | 4.9 MiB | 2026-12-31 | Native Windows browser with encrypted DNS, ad blocking, and extension support. | [Homepage](https://github.com/madriztra/Madify) |
 
 ## Clipboard Tools
 
@@ -144,6 +145,7 @@
 | [clipangel](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipangel.json) | 2.23 | — | — | Clipboard history capture and paste tool. | [Homepage](https://sourceforge.net/projects/clip-angel/) |
 | [clipcascade](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipcascade.json) | 3.3.1 | 50.5 MiB | 2026-10-25 | Cross-platform clipboard sync client for sharing clipboard content between devices with end-to-end encryption. | [Homepage](https://github.com/Sathvik-Rao/ClipCascade) |
 | [clipper](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipper.json) | 0.24.3 | 64bit: 36.8 MiB | 2026-09-29 | Clipboard manager with local and network synchronization. | [Homepage](https://github.com/windoze/clipper) |
+| [clipshare](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipshare.json) | 1.5.5.32 | 20.2 MiB | 2026-11-15 | Cross-platform clipboard history and synchronization for text, images, files, and SMS. | [Homepage](https://github.com/aa2013/ClipShare) |
 | [clipto](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipto.json) | 7.2.17 | 66.3 MiB | 2021-12-07 | Cross-platform clipboard manager and notes app | [Homepage](https://clipto.pro/) |
 | [cliptype](https://github.com/kiro5678/kirobucket/blob/master/bucket/cliptype.json) | 2.0.0 | 64bit: 972.0 KiB | 2026-04-29 | Clipboard injector that types clipboard contents using native keystrokes | [Homepage](https://github.com/ahmedthebest31/ClipType) |
 | [clustercut](https://github.com/kiro5678/kirobucket/blob/master/bucket/clustercut.json) | 0.5.0 | 8.6 MiB | 2026-10-24 | Secure, local clipboard synchronization across Windows, macOS, and Linux. | [Homepage](https://github.com/keithvassallomt/ClusterCut) |
@@ -429,7 +431,7 @@ Software for structured learning, tutoring, study planning, language practice, c
 | --- | --- | --- | --- | --- | --- |
 | [darter](https://github.com/kiro5678/kirobucket/blob/master/bucket/darter.json) | 0.6.4 | 1.1 MiB | 2026-12-18 | Fast parallel file-copy tool with Explorer context-menu integration and xxh3 verification. | [Homepage](https://github.com/Cukkoo12/Darter) |
 | [mesa](https://github.com/kiro5678/kirobucket/blob/master/bucket/mesa.json) | 0.1.3 | 64bit: 74.2 MiB | 2026-11-29 | Local semantic search across documents, images, audio, video, and code. | [Homepage](https://github.com/biantsh/mesa) |
-| [anything](https://github.com/kiro5678/kirobucket/blob/master/bucket/anything.json) | 0.4.2 | 25.8 MiB | 2026-12-09 | Desktop search for file names and file contents. | [Homepage](https://github.com/prash-p/anything) |
+| [anything](https://github.com/kiro5678/kirobucket/blob/master/bucket/anything.json) | 0.13.2 | 26.3 MiB | 2026-12-29 | Desktop search for file names and file contents, with a companion command-line interface. | [Homepage](https://github.com/prash-p/anything) |
 | [winshun](https://github.com/kiro5678/kirobucket/blob/master/bucket/winshun.json) | 0.81.0 | 64bit: 60.2 MiB | 2026-12-10 | File, folder, and content search launcher with clipboard history. | [Homepage](https://github.com/LingCore/WinShun) |
 | [rbu-rust-bulk-uninstaller](https://github.com/kiro5678/kirobucket/blob/master/bucket/rbu-rust-bulk-uninstaller.json) | 0.3.0 | 5.3 MiB | 2026-12-09 | Native bulk software uninstaller with a GUI and CLI. | [Homepage](https://github.com/5wi5wi/RBU-Rust-Bulk-Uninstaller) |
 | [aifilesorter](https://github.com/kiro5678/kirobucket/blob/master/bucket/aifilesorter.json) | 1.9.2 | — | — | Local AI file organization with categorization and rename suggestions. | [Homepage](https://github.com/hyperfield/ai-file-sorter) |
@@ -522,6 +524,7 @@ Desktop file managers and file explorers that provide a graphical way to browse,
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [dio-file-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/dio-file-manager.json) | 0.1.32 | 333.0 KiB | 2026-12-30 | Lightweight native Windows file manager with grid and list views. | [Homepage](https://github.com/omid3098/dio-file-manager) |
 | [qlite](https://github.com/kiro5678/kirobucket/blob/master/bucket/qlite.json) | 0.3.0 | — | — | Lightweight Windows file previewer for documents, spreadsheets, email, images and archives. | [Homepage](https://github.com/DavidMoffatt-web/qlite) |
 | [explorerbookmarks](https://github.com/kiro5678/kirobucket/blob/master/bucket/explorerbookmarks.json) | 1.0.0 | 64bit: 2.9 MiB | 2026-12-03 | Bookmark folders and files from Windows File Explorer. | [Homepage](https://github.com/vasylko668-wq/explorerbookmarks) |
 | [sumatra-file-manager](https://github.com/kiro5678/kirobucket/blob/master/bucket/sumatra-file-manager.json) | 26.12.11.4 | 6.6 MiB | 2026-12-11 | Portable Windows file manager with tabs, split panes, filtering, previews, and a command palette. | [Homepage](https://sumatrafilemanager.com/) |
@@ -1021,7 +1024,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.39.0 | 64bit: 6.1 MiB | 2026-12-09 | Cross-platform RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
+| [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.40.0 | 64bit: 6.1 MiB | 2026-12-22 | A fast, small RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
 | [notes](https://github.com/kiro5678/kirobucket/blob/master/bucket/notes.json) | 2.3.1 | 64bit: 39.1 MiB | 2024-10-01 | Fast, open-source note-taking application for Windows. | [Homepage](https://github.com/nuttyartist/notes) |
 | [kiku](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiku.json) | 1.0.2 | 64bit: 29.1 MiB | 2026-12-09 | Local-first notes app with Markdown, Excalidraw whiteboards, SQLite databases, and AI agent CLI. | [Homepage](https://github.com/iad1tya/Kiku) |
 | [agaric](https://github.com/kiro5678/kirobucket/blob/master/bucket/agaric.json) | 0.21.0 | 16.0 MiB | 2026-10-31 | A local-first, block-based note-taking app for Windows, macOS, Linux, and Android. | [Homepage](https://github.com/jfolcini/agaric) |
