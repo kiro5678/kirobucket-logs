@@ -1,6 +1,6 @@
 # Cross-platform apps and release packages
 
-**Reviewed:** 2026-12-31
+**Reviewed:** 2027-01-01
 
 This note records the official non-Windows packages for projects that also have Windows Scoop manifests. The Scoop manifests in `kirobucket` install only the Windows packages listed below; they do not install or manage Linux/macOS packages.
 
@@ -42,6 +42,14 @@ This note records the official non-Windows packages for projects that also have 
 ## Projects without a Windows Scoop package
 
 These projects were part of the 2026-12-26 review request but do not provide a supported Windows desktop package.
+
+### LunaLingo (formerly Luna Translator)
+
+- **Upstream:** [VUILabsAI/Luna-Translator](https://github.com/VUILabsAI/Luna-Translator)
+- **Latest release checked:** [v0.3.4](https://github.com/VUILabsAI/Luna-Translator/releases/tag/v0.3.4), published 2026-12-16.
+- **Windows source support:** the repository contains a native Windows Rust/Win32/Direct2D client. Its [client-builds workflow](https://github.com/VUILabsAI/Luna-Translator/blob/main/.github/workflows/client-builds.yml) defines a Windows build that packages `Luna-Translator-Community-Windows-v0.3.4-x86_64.zip`.
+- **Release check:** the public v0.3.4 release does not currently include that Windows ZIP. The generic `Luna-Translator-v0.3.4.zip` archive has not been verified as a ready-to-run Windows desktop package.
+- **Decision:** no Scoop manifest yet. Do not treat the generic source archive as a Windows installer. The hosted Web client runs in a Windows browser but is not a local desktop bundle; recheck when the Windows client ZIP is published.
 
 ### Scrollio
 
