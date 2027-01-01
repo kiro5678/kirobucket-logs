@@ -267,3 +267,58 @@ This page documents upstream platform availability and package selection only. I
 - **Linux packages:** [AppImage](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.AppImage), [DEB](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.deb), and [RPM](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-linux-x64.rpm).
 - **macOS package:** [Apple Silicon DMG](https://github.com/torkiv-labs/txtcaster-releases/releases/download/v1.0.5/txtCaster-macos-arm64.dmg).
 - **Decision:** Scoop manages only the Windows installer. The app's first-run processing-engine download and signed in-app update mechanism remain upstream-managed.
+
+## Requested projects reviewed on 2027-01-01
+
+### Captae
+
+- **Upstream:** [sol1560/Captae](https://github.com/sol1560/Captae)
+- **Reviewed release:** [v0.5.0](https://github.com/sol1560/Captae/releases/tag/v0.5.0).
+- **Windows Scoop package:** the official `Captae_0.5.0_x64-setup.exe` NSIS payload is verified with the upstream Windows bundle-check script and extracted with 7-Zip. The manifest persists `data` through `CAPTAE_HOME`. The desktop UI still requires the Microsoft Edge WebView2 Runtime outside Scoop, so the package is classified Nonportable despite using extraction rather than running Setup.
+- **macOS packages:** Apple Silicon and Intel DMGs, `Captae_0.5.0_aarch64.dmg` and `Captae_0.5.0_x64.dmg`.
+- **Linux packages:** x86_64 DEB and AppImage, `Captae_0.5.0_amd64.deb` and `Captae_0.5.0_amd64.AppImage`.
+- **Decision:** Scoop manages only the Windows x64 payload; Linux and macOS packages remain upstream-managed. Phone apps are not yet released.
+
+### Cleanly
+
+- **Upstream:** [0xCodez/cleanly](https://github.com/0xCodez/cleanly)
+- **Reviewed release:** [v0.2.0](https://github.com/0xCodez/cleanly/releases/tag/v0.2.0).
+- **Windows Scoop package:** `Cleanly-setup.exe`, installed through its official Electron Builder NSIS setup. The portable Electron payload is deliberately not used by the Scoop manifest.
+- **macOS packages:** Apple Silicon `Cleanly-mac-arm64.dmg` and Intel `Cleanly-mac-x64.dmg`.
+- **Decision:** Scoop manages the Windows setup only; macOS DMGs remain upstream-managed. No Linux package is published.
+
+### Sculta
+
+- **Upstream:** [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+- **Reviewed release:** [v0.6.0](https://github.com/wrong-nebula/sculta/releases/tag/v0.6.0), published 2026-12-28.
+- **Windows Scoop package:** the npm `sculta-3d@0.6.0` package, with `nodejs-lts` installed as a Scoop dependency (upstream requires Node.js 18+). The v0.6.0 native macOS/Windows release workflow failed, so no native Windows ZIP was published in that release; the manifest does not guess one.
+- **Linux packages:** static musl CLI/MCP tarballs for x86_64 and aarch64: `sculta-linux-x86_64-musl.tar.gz` and `sculta-linux-aarch64-musl.tar.gz`.
+- **macOS packages:** CLI/MCP tarballs for Apple Silicon and Intel: `sculta-macos-aarch64.tar.gz` and `sculta-macos-x86_64.tar.gz`.
+- **Decision:** Scoop uses the cross-platform npm package on Windows; native Linux and macOS binaries remain upstream-managed.
+
+### Turbo Reader
+
+- **Upstream:** [t21dev/turbo-reader](https://github.com/t21dev/turbo-reader)
+- **Reviewed release:** [v0.40.0](https://github.com/t21dev/turbo-reader/releases/tag/v0.40.0).
+- **Windows Scoop package:** the existing portable x64 ZIP. The release includes its `portable` marker, and Scoop persists the `data` directory.
+- **macOS packages:** Apple Silicon and Intel DMGs (`_aarch64.dmg` and `_x64.dmg`).
+- **Linux packages:** AppImage, DEB, RPM and Flatpak.
+- **Decision:** Scoop manages only the Windows portable ZIP; macOS and Linux packages remain upstream-managed.
+
+### Usque
+
+- **Upstream:** [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
+- **Reviewed release:** [v0.4.1](https://github.com/GeorgeXie2333/usque-app/releases/tag/v0.4.1), published 2026-12-25.
+- **Windows package decision:** the official manual installer is the EXE. The two MSI assets are reserved for in-app updates; the existing third-party `usque-app.json` in `kkzzhizhou/scoop-apps` uses those MSI files and is not copied. The official Windows installer requests administrator authorization and installs a privileged background Agent for network operations, so a nonportable Scoop manifest is deferred pending user approval.
+- **macOS packages:** Apple Silicon and Intel DMGs (macOS 13+).
+- **Linux packages:** x86_64 and ARM64 AppImage, DEB and RPM packages.
+- **Android packages:** APKs for arm64-v8a, x86_64 and armeabi-v7a, plus a universal APK; Android TV is supported.
+- **Decision:** non-Windows packages remain upstream-managed. No Windows Scoop manifest is created until the user approves the privileged EXE setup.
+
+### Muelle
+
+- **Upstream:** [crafter-station/Muelle](https://github.com/crafter-station/Muelle)
+- **Reviewed release:** [v0.1.60](https://github.com/crafter-station/Muelle/releases/tag/v0.1.60).
+- **Windows Scoop package:** the existing per-user NSIS setup.
+- **Other platforms:** Linux support is under development; v0.1.60 does not publish a Linux or macOS release package.
+- **Decision:** keep the existing Windows-only Scoop manifest; recheck Linux when upstream publishes a supported release.
