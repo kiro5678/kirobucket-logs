@@ -41,7 +41,7 @@ This note records the official non-Windows packages for projects that also have 
 
 ## Projects without a Windows Scoop package
 
-These projects were part of the 2026-12-26 review request but do not provide a supported Windows desktop package.
+These projects do not currently provide a supported Windows desktop package suitable for a Scoop manifest.
 
 ### LunaLingo (formerly Luna Translator)
 
