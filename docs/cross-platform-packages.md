@@ -21,6 +21,24 @@ This note records the official non-Windows packages for projects that also have 
 - **Linux packages:** [Debian/Ubuntu DEB](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer_1.0.13_amd64.deb), [Fedora RPM](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers-image-viewer-1.0.13-1.x86_64.rpm), and [Flatpak package](https://github.com/Bowserinator/bowsers-image-viewer/releases/download/v1.0.13/bowsers_image_viewer-1.0.13.flatpak).
 - **Decision:** the Windows manifest uses the upstream standalone Windows ZIP. The Linux DEB/RPM/Flatpak files are separate distributions and are not consumed by Scoop.
 
+## Flick
+
+- **Upstream:** [MohtashamMurshid/flick](https://github.com/MohtashamMurshid/flick)
+- **Reviewed release:** [v0.1.4](https://github.com/MohtashamMurshid/flick/releases/tag/v0.1.4), published 2026-12-10.
+- **Windows Scoop package:** [Flick-Windows-x86_64.zip](https://github.com/MohtashamMurshid/flick/releases/download/v0.1.4/Flick-Windows-x86_64.zip), SHA-256 `a7647f07ed15400edadc26b0fb80513833a297c63e183784d3a564d4a2266c94`. The ZIP extracts into a top-level `Flick` directory.
+- **Linux packages:** [Debian/Ubuntu DEB](https://github.com/MohtashamMurshid/flick/releases/download/v0.1.4/Flick-Linux-amd64.deb), [Fedora RPM](https://github.com/MohtashamMurshid/flick/releases/download/v0.1.4/Flick-Linux-x86_64.rpm), and [generic Linux x86_64 tarball](https://github.com/MohtashamMurshid/flick/releases/download/v0.1.4/Flick-Linux-x86_64.tar.gz).
+- **macOS package:** [Apple Silicon DMG](https://github.com/MohtashamMurshid/flick/releases/download/v0.1.4/Flick-macOS-arm64.dmg).
+- **Decision:** Scoop manages only the Windows ZIP; Linux and macOS users should use the matching upstream packages.
+
+## BitChord for PC
+
+- **Upstream:** [TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC)
+- **Reviewed release:** [v1.12](https://github.com/TeamBitChord/BitChord-PC/releases/tag/v1.12), published 2026-12-22.
+- **Windows Scoop package:** [BitChord-1.12.0-win-x64.exe](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-win-x64.exe), SHA-256 `eece2d3b715f490b767e125ccf84530a9b634d1f816d030a09e8009f657082a6`. Scoop extracts the NSIS container and its embedded `app-64.7z` payload into the Scoop application directory.
+- **Linux packages:** [DEB](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-linux-amd64.deb) and [x86_64 AppImage](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-linux-x86_64.AppImage).
+- **macOS packages:** [Apple Silicon DMG](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-mac-arm64.dmg) and [Intel DMG](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-mac-x64.dmg).
+- **Decision:** Scoop manages only the Windows x64 package. Linux and macOS distributions remain upstream-managed.
+
 ## Biscuit
 
 - **Upstream:** [agata/dl.biscuit](https://github.com/agata/dl.biscuit)
