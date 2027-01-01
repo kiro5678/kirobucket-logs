@@ -394,3 +394,11 @@ This page documents upstream platform availability and package selection only. I
 - **Current-version distinction:** the newer v3.0.0 release (published 2026-12-22) was checked separately and currently publishes Windows x64 online/offline EXE assets only; the v2.3.14 Linux/macOS packages are therefore documented as legacy release assets, not as v3.0.0 packages.
 - **Decision:** keep the Windows Scoop manifests separate by release generation. Linux/macOS users should use the v2.3.14 assets only when that older application release is appropriate.
 
+## Stillvale
+
+- **Upstream:** [stillvale/stillvale](https://github.com/stillvale/stillvale)
+- **Reviewed release:** [v0.13.0](https://github.com/stillvale/stillvale/releases/tag/v0.13.0), published 2026-12-28.
+- **Windows Scoop package:** [Stillvale-Windows-x64.exe](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-Windows-x64.exe), SHA-256 `c17b4e94a653627b707ae3a28d421b83e83083c5050c36f9ee04aa3444f35223`. The existing `bucket/stillvale.json` uses the official Tauri NSIS setup and keeps the wallpaper library in Scoop persist.
+- **Linux package:** [Stillvale-Linux-x64.deb](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-Linux-x64.deb), SHA-256 `3b5c55bd41bdfcd4b731c99fda798ca87647d368d86278fac777d6d8fb562270`.
+- **macOS package (Apple Silicon):** [Stillvale-macOS-arm64.app.tar.gz](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-macOS-arm64.app.tar.gz), SHA-256 `ec004ff8ed93edc78b9e197917430a4228c7b1cf64e368522a3397489045a5be`; the release also provides a [ZIP](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-macOS-arm64.zip), SHA-256 `fbad7fc6b587f77bf691dfc04a4f7fa23681eabad0830f29bdf87e84df378696`.
+- **Decision:** Scoop manages the Windows x64 installer only. Linux and macOS users should use the matching upstream package. The Windows manifest remains Nonportable because the setup may install the system WebView2 Runtime when it is missing.
