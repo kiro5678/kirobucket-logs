@@ -275,8 +275,8 @@ This page documents upstream platform availability and package selection only. I
 - **Upstream:** [sol1560/Captae](https://github.com/sol1560/Captae)
 - **Reviewed release:** [v0.5.0](https://github.com/sol1560/Captae/releases/tag/v0.5.0).
 - **Windows Scoop package:** the official `Captae_0.5.0_x64-setup.exe` NSIS payload is verified with the upstream Windows bundle-check script and extracted with 7-Zip. The manifest persists `data` through `CAPTAE_HOME`. The desktop UI still requires the Microsoft Edge WebView2 Runtime outside Scoop, so the package is classified Nonportable despite using extraction rather than running Setup.
-- **macOS packages:** Apple Silicon and Intel DMGs, `Captae_0.5.0_aarch64.dmg` and `Captae_0.5.0_x64.dmg`.
-- **Linux packages:** x86_64 DEB and AppImage, `Captae_0.5.0_amd64.deb` and `Captae_0.5.0_amd64.AppImage`.
+- **macOS packages:** Apple Silicon (`_aarch64.dmg`) and Intel (`_x64.dmg`) DMGs; macOS 12.3+.
+- **Linux packages:** x86_64 `_amd64.deb` for Ubuntu 22.04+/Debian 12+ and `_amd64.AppImage` for other x86_64 distributions.
 - **Decision:** Scoop manages only the Windows x64 payload; Linux and macOS packages remain upstream-managed. Phone apps are not yet released.
 
 ### Cleanly
