@@ -291,7 +291,7 @@ This page documents upstream platform availability and package selection only. I
 
 - **Upstream:** [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 - **Reviewed release:** [v0.6.0](https://github.com/wrong-nebula/sculta/releases/tag/v0.6.0), published 2026-12-28.
-- **Windows Scoop package:** the npm `sculta-3d@0.6.0` package, with `nodejs-lts` installed as a Scoop dependency (upstream requires Node.js 18+). The v0.6.0 native macOS/Windows release workflow failed, so no native Windows ZIP was published in that release; the manifest does not guess one.
+- **Windows Scoop package:** the npm `sculta-3d@0.6.0` package, with `nodejs-lts` installed as a Scoop dependency (upstream requires Node.js 18+). The v0.6.0 Windows x64 build job succeeded, but the release workflow's final asset-attach job was skipped after the Apple Silicon macOS matrix job was cancelled. Consequently, no native Windows ZIP was attached to that release; the Scoop manifest does not guess one.
 - **Linux packages:** static musl CLI/MCP tarballs for x86_64 and aarch64: `sculta-linux-x86_64-musl.tar.gz` and `sculta-linux-aarch64-musl.tar.gz`.
 - **macOS packages:** CLI/MCP tarballs for Apple Silicon and Intel: `sculta-macos-aarch64.tar.gz` and `sculta-macos-x86_64.tar.gz`.
 - **Decision:** Scoop uses the cross-platform npm package on Windows; native Linux and macOS binaries remain upstream-managed.
