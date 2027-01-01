@@ -309,13 +309,14 @@ This page documents upstream platform availability and package selection only. I
 
 - **Upstream:** [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
 - **Reviewed release:** [v0.4.1](https://github.com/GeorgeXie2333/usque-app/releases/tag/v0.4.1), published 2026-12-25.
-- **Windows Scoop package:** [`bucket/usque.json`](https://github.com/kiro5678/kirobucket/blob/master/bucket/usque.json) uses the official x64-v2 and ARM64 MSI assets. The manifest is **Nonportable** and requires an elevated Scoop session. The privileged `UsqueAgent` service and application binaries remain under protected `%ProgramFiles%\Usque`; they are not redirected into the user-writable Scoop directory.
+- **Windows Scoop package:** [`bucket/usque-np.json`](https://github.com/kiro5678/kirobucket/blob/master/bucket/usque-np.json) uses the official x64-v2 and ARM64 MSI assets. The manifest is **Nonportable** and requires an elevated Scoop session. The privileged `UsqueAgent` service and application binaries remain under protected `%ProgramFiles%\Usque`; they are not redirected into the user-writable Scoop directory.
 - **Installer distinction:** the consumer-facing EXE remains an interactive WiX Burn setup with no documented unattended-install switch. The upstream Windows lifecycle guide separately documents MSI-only administrator deployments and explicitly distinguishes their uninstall path from an EXE-bundle installation. The Scoop manifest follows that MSI-only path and uses the registered vendor `QuietUninstallString` for complete cleanup; it refuses to adopt an existing EXE-bundle or externally managed install.
 - **Architecture:** x64 uses the upstream x86-64-v2 build; ARM64 has its own MSI. The x64-v2 CPU requirement applies to the x64 asset.
 - **macOS packages:** Apple Silicon and Intel DMGs (macOS 13+).
 - **Linux packages:** x86_64 and ARM64 AppImage, DEB and RPM packages.
 - **Android packages:** APKs for arm64-v8a, x86_64 and armeabi-v7a, plus a universal APK; Android TV is supported.
 - **Decision:** Scoop manages only the Windows MSI deployment. macOS, Linux and Android packages remain upstream-managed.
+- **Package-name migration:** existing installations managed under the old Scoop name must be removed with `scoop uninstall usque` before installing the renamed package with `scoop install usque-np`.
 ### Muelle
 
 - **Upstream:** [crafter-station/Muelle](https://github.com/crafter-station/Muelle)
