@@ -1492,3 +1492,14 @@ The repository CI remains responsible for validating manifest syntax and schema 
 - **Resolution:** Changed the PR title prefix to lower-case: `comfyui(*): add requested Windows app manifests`.
 - **Verification:** Lint runs [49161545028](https://github.com/kiro5678/kirobucket/actions/runs/49161545028) and [49161780396](https://github.com/kiro5678/kirobucket/actions/runs/49161780396) recorded the earlier title failures. The lowercase title has been set; a subsequent PR synchronization is required to confirm the linter passes.
 - **Prevention / regression check:** Use a lower-case manifest slug in PR titles even when the actual Scoop manifest filename preserves capitalization; verify titles against the repository's case-sensitive naming regex.
+
+### 2027-01-01 — Replace rate-limited PR file lookup and add installer lifecycle coverage
+
+- **Status:** Updated in PR #569; final verification in progress.
+- **Affected files:** `.github/workflows/pull_request.yml`, `.github/workflows/captae-cleanly-scoop-test.yml`, `.github/workflows/captae-nsis-extraction-test.yml`, `.github/workflows/cleanly-nsis-extraction-test.yml`, `.github/workflows/echophrase-sculta-scoop-test.yml`, `.github/workflows/test-winorbit-ghost-tools3000-cleanly.yml`.
+- **Problem:** The PR manifest-detection job queried the GitHub Pull Requests files API for every run. GitHub returned HTTP 403 rate-limit errors, preventing the job from evaluating changed paths.
+- **Root cause:** Changed-file detection depended on an installation-token API request even though both commit SHAs were already available in the pull-request event.
+- **Resolution:** The detection job now checks out the PR head, fetches the base SHA with a shallow Git fetch, and obtains changed paths with `git diff --name-only BASE_SHA HEAD_SHA`. The existing candidate lists and output flags are unchanged.
+- **Additional regression coverage:** Added Windows Scoop install/uninstall tests for Captae, Cleanly, and Muelle; added an upstream Captae NSIS extraction check; updated Sculta's expected version; and changed Cleanly's old NSIS extraction workflow to state explicitly that it is diagnostic only. The Cleanly manifest runs the official Electron NSIS setup rather than extracting the Electron payload.
+- **Verification:** The changed-file detection job passed on PR #569 after the Git-based change. The remaining PR checks are being rerun before merge.
+- **Prevention:** Prefer local Git comparisons for PR changed-file detection when base/head SHAs are available; reserve GitHub API calls for data that is not already in the event payload or repository checkout.
