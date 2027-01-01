@@ -40,7 +40,7 @@
 | Productivity & Launchers | 41 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
-| Storage & Disk Tools | 38 | [View](#storage-disk-tools) |
+| Storage & Disk Tools | 39 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
 | System Monitoring & Hardware | 90 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1540**
+**Total unique categorized manifests: 1541**
 
 ## Android & Device Tools
 
@@ -1430,6 +1430,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [voluma](https://github.com/kiro5678/kirobucket/blob/master/bucket/voluma.json) | 0.1.0 | 64bit: 9.1 MiB | 2026-11-08 | Fast Windows disk-space analyzer that scans NTFS using the raw MFT. | [Homepage](https://github.com/aaditb528-web/voluma) |
 | [diskspire](https://github.com/kiro5678/kirobucket/blob/master/bucket/diskspire.json) | 1.3.2 | 10.0 MiB | 2026-12-17 | Visualizes disk usage as a 3D city and replays folder growth. | [Homepage](https://github.com/ahmtsahin/DiskSpire) |
 | [roomy](https://github.com/kiro5678/kirobucket/blob/master/bucket/roomy.json) | 0.1.8 | — | 2026-12-15 | Windows disk-space analyzer and cleaner for temporary files, caches, large downloads, and unused data. | [Homepage](https://github.com/krezio/roomy) |
 | [installerclean](https://github.com/kiro5678/kirobucket/blob/master/bucket/installerclean.json) | 3.8.0 | 64bit: 5.7 MiB | 2026-11-23 | Safely removes orphaned Windows Installer files to reclaim disk space. | [Homepage](https://github.com/no-faff/InstallerClean) |
