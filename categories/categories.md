@@ -37,7 +37,7 @@
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
 | PDF & Documents | 47 | [View](#pdf-documents) |
-| Productivity & Launchers | 41 | [View](#productivity-launchers) |
+| Productivity & Launchers | 42 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 39 | [View](#storage-disk-tools) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1548**
+**Total unique categorized manifests: 1549**
 
 ## Android & Device Tools
 
@@ -1304,10 +1304,11 @@ Software that requires a paid license or subscription for its intended use.
 ## Productivity & Launchers
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
+| --- | --- | --- | --- | --- | --- |
 | [orbit](https://github.com/kiro5678/kirobucket/blob/master/bucket/orbit.json) | 0.0.18 | 116 MiB | 2026-11-03 | AI text assistant with cursor-based actions and follow-up chat. | [Homepage](https://orbit-sandy-two-36.vercel.app) |
+| [toysrust](https://github.com/kiro5678/kirobucket/blob/master/bucket/toysrust.json) | 0.8.1 | 64bit: 8.7 MiB / arm64: 7.8 MiB | 2027-01-01 | PowerToys-compatible suite of 42 Windows utilities in a single Rust process. | [Homepage](https://github.com/iagoesteevezz/toysRust) |
 | [mint](https://github.com/kiro5678/kirobucket/blob/master/bucket/mint.json) | 2.1 | 1.4 MiB | 2026-12-14 | Minimal Windows taskbar launcher with app groups, nested menus, search, favorites, and recent apps. | [Homepage](https://github.com/hellzerg/mint) |
 | [sidewidget](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidewidget.json) | 0.4.25 | 64bit: 389.2 MiB | 2026-12-14 | Portable Windows desktop panel with file search, pinned apps, and quick tools. | [Homepage](https://github.com/Kelltomal/SideWidget) |
-| --- | --- | --- | --- | --- | --- |
 | [kiro-taskbar](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiro-taskbar.json) | 1.20.49 | 64bit: 9.7 MiB | 2026-12-30 | Windows taskbar replacement with a dynamic-island notch, dock and desktop widgets. | [Homepage](https://github.com/fruyorsan/Kiro) |
 | [appgroup](https://github.com/kiro5678/kirobucket/blob/master/bucket/appgroup.json) | 1.6.0 | 64bit: 31.1 MiB | 2026-10-26 | Organize, customize, and launch app groups from the Windows taskbar. | [Homepage](https://github.com/iandiv/AppGroup) |
 | [aurelitec-cinemadrape](https://github.com/kiro5678/kirobucket/blob/master/bucket/aurelitec-cinemadrape.json) | 2.2.0 | 53.7 KiB | 2017-09-08 | Portable screen-dimming overlay that blacks out areas outside the active work region to reduce visual distractions. | [Homepage](https://www.aurelitec.com/cinemadrape/) |
