@@ -27,12 +27,12 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 74 | [View](#media-audio-video) |
+| Media & Audio/Video | 75 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 53 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 60 | [View](#notch) |
-| Notes & Knowledge | 30 | [View](#notes-knowledge) |
+| Notes & Knowledge | 29 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
@@ -51,10 +51,10 @@
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
 | Windows Customization | 115 | [View](#windows-customization) |
-| Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
+| Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1538**
+**Total unique categorized manifests: 1539**
 
 ## Android & Device Tools
 
@@ -206,7 +206,7 @@
 | [gloof](https://github.com/kiro5678/kirobucket/blob/master/bucket/gloof.json) | 0.1.0-beta.10 | 35.6 MiB | 2026-11-18 | Desktop dock and status bar for Windows 11, with modular widgets and customizable themes. | [Homepage](https://gloof.app/) |
 | [glowz-dock](https://github.com/kiro5678/kirobucket/blob/master/bucket/glowz-dock.json) | 1.2.1 | 122.5 MiB | 2026-09-26 | A glossy dock for launching EXE, LNK, and Steam URLs on Windows 10/11 (portable ZIP release). | [Homepage](https://github.com/Suraween/GlowZ-Dock) |
 | [lucent](https://github.com/kiro5678/kirobucket/blob/master/bucket/lucent.json) | 2.1.5 | 5.4 MiB | 2026-12-05 | Floating smart widget dock and taskbar replacement for Windows 10 and 11. | [Homepage](https://github.com/Ayoub-Yone/Lucent) |
-| [muelle](https://github.com/kiro5678/kirobucket/blob/master/bucket/muelle.json) | 0.1.32 | 64bit: 5.6 MiB | 2026-12-06 | macOS-inspired dock that replaces the Windows taskbar, with an optional menu bar. | [Homepage](https://github.com/crafter-station/Muelle) |
+| [muelle](https://github.com/kiro5678/kirobucket/blob/master/bucket/muelle.json) | 0.1.60 | 64bit: 5.6 MiB | 2026-12-06 | macOS-inspired dock that replaces the Windows taskbar, with an optional menu bar. | [Homepage](https://github.com/crafter-station/Muelle) |
 | [nopbar](https://github.com/kiro5678/kirobucket/blob/master/bucket/nopbar.json) | 0.1.117 | 64bit: 14.8 MiB | 2026-11-29 | Windows dock and top bar with desktop widgets, Quick Settings, and a desktop assistant | [Homepage](https://nopbard.com/nopbar) |
 | [opentaskbar](https://github.com/kiro5678/kirobucket/blob/master/bucket/opentaskbar.json) | 0.3.8 | 64bit: 12.9 MiB / 32bit: 12.2 MiB | 2026-12-24 | A customizable Windows desktop dock. | [Homepage](https://github.com/alztrk/opentaskbar) |
 | [pier](https://github.com/kiro5678/kirobucket/blob/master/bucket/pier.json) | 0.28.0 | — | 2026-12-08 | Cross-platform application dock for Windows, macOS, and Linux, with pinned apps, widgets, and profiles. | [Homepage](https://github.com/pier-dock/pier-dock) |
@@ -288,7 +288,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [powershell-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/powershell-np.json) | 7.6.9 | 64bit: 112.1 MiB / 32bit: 105.3 MiB / arm64: 105.8 MiB | 2026-10-25 | PowerShell Core, the cross-platform task automation and configuration management framework/tool. | [Homepage](https://github.com/PowerShell/PowerShell) |
 | [pyinstxtractor-ng](https://github.com/kiro5678/kirobucket/blob/master/bucket/pyinstxtractor-ng.json) | 2026.07.03 | 7.6 MiB | 2026-07-03 | pyinstxtractor-ng is a tool to extract the contents of a Pyinstaller generated executable file. | [Homepage](https://github.com/pyinstxtractor/pyinstxtractor-ng) |
 | [rnaxray](https://github.com/kiro5678/kirobucket/blob/master/bucket/rnaxray.json) | 0.1.7 | 117.3 MiB | 2026-10-17 | Native desktop workbench for chimeric RNA read analysis and structure prediction. | [Homepage](https://github.com/Vicky-0256/RNAxRAY) |
-| [sculta](https://github.com/kiro5678/kirobucket/blob/master/bucket/sculta.json) | 0.4.6 | 0.6 MiB | 2026-12-07 | Cross-platform CLI and MCP server for 3D model generation using WebAssembly. | [Homepage](https://github.com/wrong-nebula/sculta) |
+| [sculta](https://github.com/kiro5678/kirobucket/blob/master/bucket/sculta.json) | 0.6.0 | 6.9 MiB | 2026-12-28 | Pure-Rust 3D modeling engine with a CLI and MCP server for AI agents. | [Homepage](https://github.com/wrong-nebula/sculta) |
 | [sordum-reg-converter](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-reg-converter.json) | 1.2 | 439.0 KiB | 2021-03-27 | Reg Converter is a portable freeware utility to convert .reg data to .bat, .vbs, or .au3. (RegConverter可以将.reg文件转换为.bat，.vbs或.au3。这对于需要管理员权限才能合并到注册表中的文件或无人参与的自动化安装时特别有用。) | [Homepage](https://www.sordum.org/8478/reg-converter-v1-2/) |
 | [sordum-registry-key-jumper](https://github.com/kiro5678/kirobucket/blob/master/bucket/sordum-registry-key-jumper.json) | 1.3 | 964.8 KiB | 2025-12-01 | A tool that helps the user navigate to a user-defined registry key with minimal effort. | [Homepage](https://www.sordum.org/registry-key-jumper) |
 | [vcredist](https://github.com/kiro5678/kirobucket/blob/master/bucket/vcredist.json) | 14.51.36247.0 | 24.5 MiB | 2026-05-29 | Microsoft Visual C++ Redistributables bundle for all major versions. | [Homepage](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) |
@@ -878,6 +878,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [Flowy](https://github.com/kiro5678/kirobucket/blob/master/bucket/flowy.json) | 0.5.11 | — | 2026-12-28 | Native music player for Windows and Android with local libraries and LAN sync. | [Homepage](https://github.com/alperensu/flowy) |
 | [Puw Player](https://github.com/kiro5678/kirobucket/blob/master/bucket/puw-player.json) | 1.0.7 | — | 2026-12-25 | Offline music player for Windows with local libraries and playlists. | [Homepage](https://github.com/erikpuw/puw-player) |
 
+| [captae](https://github.com/kiro5678/kirobucket/blob/master/bucket/captae.json) | 0.5.0 | 155 MiB | 2026-12-02 | Local media downloader and library with browser integration and an MCP server. | [Homepage](https://github.com/sol1560/Captae) |
 ## Network & DNS
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1435,7 +1436,6 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [Auslogics-disk-defrag-ultimate](https://github.com/kiro5678/kirobucket/blob/master/bucket/Auslogics-disk-defrag-ultimate.json) | 4.13.0.3 | 15.8 MiB | 2025-11-27 | Disk defragmentation and optimization utility | [Homepage](https://www.auslogics.com/en/software/disk-defrag-ultimate/) |
 | [carbon-cd](https://github.com/kiro5678/kirobucket/blob/master/bucket/carbon-cd.json) | 1.0.8 | 1.4 MiB | 2023-09-29 | Portable CD cloning and disc-image utility. | [Homepage](https://rizonesoft.com/downloads/carbon-cd/) |
 | [ccleaner](https://github.com/kiro5678/kirobucket/blob/master/bucket/ccleaner.json) | 6.41.11567 | 77.6 MiB | 2026-06-23 | Portable utility for cleaning temporary files and browser/system junk. | [Homepage](https://www.ccleaner.com/ccleaner) |
-| [cleanly](https://github.com/kiro5678/kirobucket/blob/master/bucket/cleanly.json) | 0.2.0 | 105.9 MiB | 2026-11-03 | Windows cleaner for caches, temporary files, large files, duplicate files, and startup entries. | [Homepage](https://github.com/0xCodez/cleanly) |
 | [compactgui](https://github.com/kiro5678/kirobucket/blob/master/bucket/compactgui.json) | 4.0.0-beta.12 | 64bit: 2.8 MiB | 2025-02-24 | Reduce the space taken up by games and programs on disk by using native Windows APIs. | [Homepage](https://github.com/IridiumIO/CompactGUI) |
 | [diskgeek](https://github.com/kiro5678/kirobucket/blob/master/bucket/diskgeek.json) | 1.1.1 | 32.1 MiB | 2026-09-26 | A free, self-contained disk space analyser for Windows. | [Homepage](https://github.com/techygeekshome/DiskGeek) |
 | [dvd-drive-repair](https://github.com/kiro5678/kirobucket/blob/master/bucket/dvd-drive-repair.json) | 11.2.3.2920 | 2.5 MiB | 2024-02-26 | Portable utility for diagnosing and repairing DVD drive issues. | [Homepage](https://rizonesoft.com/downloads/dvd-drive-repair/) |
@@ -1858,6 +1858,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [Windows-Telemetry-Disabler](https://github.com/kiro5678/kirobucket/blob/master/bucket/Windows-Telemetry-Disabler.json) | 44ef2f4fc4f64d9829c31626aa5ce59c871c080c | 4.1 MiB | 2025-09-30 | PowerShell and batch utility for disabling Windows telemetry and data collection. | [Homepage](https://github.com/EXLOUD/Windows-Telemetry-Disabler) |
 | [WindowsTelemetryBlocker](https://github.com/kiro5678/kirobucket/blob/master/bucket/WindowsTelemetryBlocker.json) | 1.0-prod | 119.8 KiB | 2026-01-25 | Reversible PowerShell utility for auditing and blocking Windows telemetry. | [Homepage](https://github.com/N0tHorizon/WindowsTelemetryBlocker) |
 | [TelemetryGuard](https://github.com/kiro5678/kirobucket/blob/master/bucket/TelemetryGuard.json) | 529107cf671b11a43ea15783cccc2caaaa3aadcd | 48.6 KiB | 2026-07-14 | PowerShell CLI for auditing and applying reversible Windows telemetry privacy settings. | [Homepage](https://github.com/WallabyDesigns/windows-telemetry-guard) |
+| [cleanly](https://github.com/kiro5678/kirobucket/blob/master/bucket/cleanly.json) | 0.2.0 | 105.9 MiB | 2026-11-03 | Windows cleaner for caches, temporary files, large files, duplicate files, and startup entries. | [Homepage](https://github.com/0xCodez/cleanly) |
 ## Windows Update & Management
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
