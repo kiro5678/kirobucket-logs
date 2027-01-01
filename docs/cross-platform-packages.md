@@ -39,6 +39,15 @@ This note records the official non-Windows packages for projects that also have 
 - **macOS packages:** [Apple Silicon DMG](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-mac-arm64.dmg) and [Intel DMG](https://github.com/TeamBitChord/BitChord-PC/releases/download/v1.12/BitChord-1.12.0-mac-x64.dmg).
 - **Decision:** Scoop manages only the Windows x64 package. Linux and macOS distributions remain upstream-managed.
 
+## RustCord
+
+- **Upstream:** [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord)
+- **Reviewed release:** [v0.4.67](https://github.com/VRonGitHub/RustCord/releases/tag/v0.4.67), published 2026-12-31.
+- **Windows Scoop package:** [RustCordSetup-0.4.67.exe](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCordSetup-0.4.67.exe), SHA-256 `7984abb4959de15d52b02e2487d8a896eec501bd9e8197f877ed0ec916b394e0`.
+- **Linux packages:** [x86_64 AppImage](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCord-0.4.67-linux-x86_64.AppImage), [ARM64 AppImage](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCord-0.4.67-linux-aarch64.AppImage), and architecture-specific [x86_64 tarball](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCord-0.4.67-linux-x86_64.tar.gz) and [ARM64 tarball](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCord-0.4.67-linux-aarch64.tar.gz).
+- **macOS package:** [universal DMG](https://github.com/VRonGitHub/RustCord/releases/download/v0.4.67/RustCord-0.4.67-macos-universal.dmg).
+- **Decision:** Scoop manages the Windows installer payload. Linux and macOS users should use their matching upstream packages.
+
 ## Biscuit
 
 - **Upstream:** [agata/dl.biscuit](https://github.com/agata/dl.biscuit)
