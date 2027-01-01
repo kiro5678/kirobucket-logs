@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 115 | [View](#windows-customization) |
+| Windows Customization | 116 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1542**
+**Total unique categorized manifests: 1543**
 
 ## Android & Device Tools
 
@@ -1682,6 +1682,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [win-11-folder-colors](https://github.com/kiro5678/kirobucket/blob/master/bucket/win-11-folder-colors.json) | c36e37b | 0.9 MiB | 2026-10-01 | Recolors Windows 11 folder resources while preserving Explorer content thumbnails. | [Homepage](https://github.com/TriptoAfsin/win-11-folder-colors) |
 | [font-wizard](https://github.com/kiro5678/kirobucket/blob/master/bucket/font-wizard.json) | 6.0 | 42.6 MiB | 2026-11-20 | Windows 10 and 11 system UI font customization and restoration utility. | [Homepage](https://github.com/karnyadavdev/FontWizard) |
 | [meridian-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/meridian-shell.json) | 1.0-beta-1 | 3.5 MiB | 2026-11-16 | Windows 11 shell replacement with an alternative taskbar, Start menu, and file manager. | [Homepage](https://github.com/meridiandrive/Meridian-Shell) |
+| [pebble-shell](https://github.com/kiro5678/kirobucket/blob/master/bucket/pebble-shell.json) | 1.0.4 | 7.5 MiB | 2026-12-29 | Windows 11 desktop shell with a top bar, workspaces, window manager, and unified themes. | [Homepage](https://github.com/anlyetim/pebble-shell) |
 | [pilune](https://github.com/kiro5678/kirobucket/blob/master/bucket/pilune.json) | 0.1.6 | 37.2 MiB | 2026-12-29 | Native Rust taskbar replacement for Windows 11 with launcher, widgets, and system controls. | [Homepage](https://github.com/JunnDung/pilune) |
 | [vantel](https://github.com/kiro5678/kirobucket/blob/master/bucket/vantel.json) | 2.1.2 | 12.1 MiB | 2026-12-19 | Windows bar, dock, launcher, file tools, PDF, media, and productivity apps in one program. | [Homepage](https://github.com/vastadev/vantel) |
 | [stellaria](https://github.com/kiro5678/kirobucket/blob/master/bucket/stellaria.json) | 1.1.0 | 23.4 MiB | 2026-11-18 | Material You desktop shell for Windows 11 with a taskbar, widgets, launcher, and system panels. | [Homepage](https://github.com/SMIDR76/stellaria-windows) |
