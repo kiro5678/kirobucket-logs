@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 116 | [View](#windows-customization) |
+| Windows Customization | 117 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1549**
+**Total unique categorized manifests: 1550**
 
 ## Android & Device Tools
 
@@ -1707,6 +1707,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [softwareok-classic-desktop-clock](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-classic-desktop-clock.json) | 5.33 | 64bit: 455.9 KiB | 2026-08-25 | Display a classic desktop clock. | [Homepage](https://www.softwareok.com/?Download=ClassicDesktopClock) |
 | [overlook](https://github.com/kiro5678/kirobucket/blob/master/bucket/overlook.json) | 0.3.2 | 0.9 MiB | 2026-11-26 | Windows 11 desktop clock displayed behind desktop icons. | [Homepage](https://github.com/wallbangz/Overlook) |
 | [clockwork-orange](https://github.com/kiro5678/kirobucket/blob/master/bucket/clockwork-orange.json) | 4.7.1 | 64bit: 20.4 MiB | 2026-10-19 | Cross-platform wallpaper manager for Windows, Linux, and macOS. | [Homepage](https://github.com/ushineko/clockwork-orange) |
+| [stillvale](https://github.com/kiro5678/kirobucket/blob/master/bucket/stillvale.json) | 0.13.0 | 64bit: 136.0 MiB | 2026-12-28 | Offline wallpaper manager for browsing, previewing, and setting desktop backgrounds. | [Homepage](https://github.com/stillvale/stillvale) |
 | [contextmenumgrplus](https://github.com/kiro5678/kirobucket/blob/master/bucket/contextmenumgrplus.json) | 1.7.10 | 64bit: 78.0 MiB / arm64: 75.5 MiB | 2026-10-24 | Windows right-click context menu manager and protection utility | [Homepage](https://github.com/PLFJY/ContextMenuMgr) |
 | [desk-engine](https://github.com/kiro5678/kirobucket/blob/master/bucket/desk-engine.json) | 5.1.1 | 64bit: 70.9 MiB | 2026-09-25 | Lightweight Windows desktop overlay utility for displaying GIFs, images, and videos directly on the desktop. | [Homepage](https://github.com/RAF-02/Desk-Engine) |
 | [desk-widgets](https://github.com/kiro5678/kirobucket/blob/master/bucket/desk-widgets.json) | 1.8.9 | 289.5 KiB | 2026-11-12 | Lightweight desktop widgets for Windows with a community widget gallery. | [Homepage](https://github.com/whoissaaif/desk-widgets) |
