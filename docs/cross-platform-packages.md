@@ -350,3 +350,47 @@ This page documents upstream platform availability and package selection only. I
 - **Linux packages:** [x86_64 tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-linux-amd64.tar.gz) and [ARM64 tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-linux-arm64.tar.gz).
 - **macOS packages:** [Intel tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-darwin-amd64.tar.gz) and [Apple Silicon tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-darwin-arm64.tar.gz).
 - **Decision:** `endstate-substrate-systems` manages the standalone CLI engine. It is not the Endstate desktop GUI in [Artexis10/endstate-gui](https://github.com/Artexis10/endstate-gui), which remains under the separate `endstate` manifest. Linux/macOS CLI packages remain upstream-managed.
+
+## Orfeo
+
+- **Upstream:** [Squarebow/Orfeo](https://github.com/Squarebow/Orfeo)
+- **Reviewed release:** [v2.1.0](https://github.com/Squarebow/Orfeo/releases/tag/v2.1.0), published 2026-12-30.
+- **Windows Scoop package:** the existing `orfeo` manifest extracts the official NSIS setup payload into the Scoop-managed directory.
+- **Linux packages:** [Debian/Ubuntu DEB](https://github.com/Squarebow/Orfeo/releases/download/v2.1.0/Orfeo-2.1.0-linux-amd64.deb), [x86_64 AppImage](https://github.com/Squarebow/Orfeo/releases/download/v2.1.0/Orfeo-2.1.0-linux-x86_64.AppImage), and [x86_64 RPM](https://github.com/Squarebow/Orfeo/releases/download/v2.1.0/Orfeo-2.1.0-linux-x86_64.rpm).
+- **macOS packages:** [Apple Silicon DMG](https://github.com/Squarebow/Orfeo/releases/download/v2.1.0/Orfeo-2.1.0-mac-arm64.dmg), [Intel DMG](https://github.com/Squarebow/Orfeo/releases/download/v2.1.0/Orfeo-2.1.0-mac-x64.dmg), and architecture-matched ZIP archives.
+- **Decision:** Scoop manages only the Windows package; Linux and macOS users should use the matching upstream assets.
+
+## Spotube
+
+- **Upstream:** [team-spotube/spotube](https://github.com/team-spotube/spotube)
+- **Reviewed release:** [v6.3.0](https://github.com/team-spotube/spotube/releases/tag/v6.3.0), published 2026-12-25.
+- **Windows Scoop package:** the existing `spotube` manifest extracts the official Windows x64 NSIS payload.
+- **Linux packages:** x86_64 and ARM64 [AppImage](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-linux-x86_64.AppImage), [DEB](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-linux-x86_64.deb), [RPM](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-linux-x86_64.rpm), and architecture-specific tar.xz packages.
+- **macOS packages:** [Apple Silicon DMG](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-macos-apple-silicon.dmg) and [Intel DMG](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-macos-intel.dmg).
+- **Mobile packages:** [Android universal APK](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk) and [iOS IPA](https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa).
+- **Decision:** Scoop manages only Windows x64. Use the matching upstream distribution for Linux, macOS, Android, or iOS.
+
+## Purge
+
+- **Upstream:** [stvekoulo/purge](https://github.com/stvekoulo/purge)
+- **Reviewed release:** [v1.0.19](https://github.com/stvekoulo/purge/releases/tag/v1.0.19), published 2026-12-22.
+- **Windows Scoop package:** the existing `purge` manifest uses the official Windows ZIP payloads for x64, ARM64, and x86.
+- **Linux packages:** x86_64 and ARM64 [AppImage](https://github.com/stvekoulo/purge/releases/download/v1.0.19/Purge-0.1.0-preview.5-linux-x64.AppImage), [DEB](https://github.com/stvekoulo/purge/releases/download/v1.0.19/Purge-0.1.0-preview.5-linux-x64.deb), [RPM](https://github.com/stvekoulo/purge/releases/download/v1.0.19/Purge-0.1.0-preview.5-linux-x64.rpm), and architecture-specific tar.gz packages.
+- **Decision:** Linux packages remain upstream-managed; Scoop handles only the Windows ZIP distributions.
+
+## Vidhoist
+
+- **Upstream:** [sagheerys/vidhoist](https://github.com/sagheerys/vidhoist)
+- **Reviewed release:** [v1.3.0](https://github.com/sagheerys/vidhoist/releases/tag/v1.3.0), published 2026-12-08.
+- **Windows Scoop package:** the existing `vidhoist` manifest extracts the official Windows x64 Inno Setup application payload.
+- **Android packages:** [ARM64 APK](https://github.com/sagheerys/vidhoist/releases/download/v1.3.0/Vidhoist-1.3.0-android-arm64-v8a.apk) and [ARMv7 APK](https://github.com/sagheerys/vidhoist/releases/download/v1.3.0/Vidhoist-1.3.0-android-armeabi-v7a.apk).
+- **Decision:** Scoop manages the Windows application; Android users should use the matching upstream APK.
+
+## DNS Changer — legacy cross-platform release assets
+
+- **Upstream:** [DnsChanger/dnsChanger-desktop](https://github.com/DnsChanger/dnsChanger-desktop)
+- **Reviewed Windows Scoop releases:** `dnschanger` tracks v2.3.14; `dnschanger-rust` tracks the newer v3.0.0 Windows preview.
+- **Non-Windows assets checked:** release [v2.3.14](https://github.com/DnsChanger/dnsChanger-desktop/releases/tag/v2.3.14), published 2026-08-25, provides Linux x86_64 DEB, AppImage and RPM packages plus an Apple Silicon macOS DMG and ZIP.
+- **Current-version distinction:** the newer v3.0.0 release (published 2026-12-22) was checked separately and currently publishes Windows x64 online/offline EXE assets only; the v2.3.14 Linux/macOS packages are therefore documented as legacy release assets, not as v3.0.0 packages.
+- **Decision:** keep the Windows Scoop manifests separate by release generation. Linux/macOS users should use the v2.3.14 assets only when that older application release is appropriate.
+
