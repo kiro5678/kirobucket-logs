@@ -27,7 +27,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 67 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 72 | [View](#media-audio-video) |
+| Media & Audio/Video | 74 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 53 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1536**
+**Total unique categorized manifests: 1538**
 
 ## Android & Device Tools
 
@@ -798,7 +798,9 @@ Utilities and launchers designed for a particular game or game series. General-p
 | --- | --- | --- | --- | --- | --- |
 | [txtcaster-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/txtcaster-np.json) | 1.0.5 | 64bit: 59.4 MiB | 2026-12-11 | Local-first PDF/EPUB book-to-audio desktop app; downloads its processing engine on first run. | [Homepage](https://torkiv.com/txtcaster/) |
 | [tubehaus](https://github.com/kiro5678/kirobucket/blob/master/bucket/tubehaus.json) | 3.0.0 | 64bit: 116.7 MiB / arm64: 107.1 MiB | 2026-12-19 | Private YouTube client with native desktop apps and an optional self-hosted library server. | [Homepage](https://github.com/biolend83/tubehaus) |
+| [bitchord-pc](https://github.com/kiro5678/kirobucket/blob/master/bucket/bitchord-pc.json) | 1.12.0 | 64bit: 120.0 MiB | 2026-12-22 | YouTube Music desktop client with native playback, lyrics, downloads and desktop integrations. | [Homepage](https://github.com/TeamBitChord/BitChord-PC) |
 | [cliprec](https://github.com/kiro5678/kirobucket/blob/master/bucket/cliprec.json) | 0.4.2 | 7.0 MiB | 2026-12-10 | Native Windows screen recorder with direct MP4 capture, clean audio, tutorial pointer and editor. | [Homepage](https://github.com/mmdk11278-hub/cliprec) |
+| [flick](https://github.com/kiro5678/kirobucket/blob/master/bucket/flick.json) | 0.1.4 | 64bit: 73.7 MiB | 2026-12-10 | Video player for local libraries, torrents and streaming links, powered by libmpv. | [Homepage](https://github.com/MohtashamMurshid/flick) |
 | [XtraPlus-Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/XtraPlus-Desktop.json) | 0.2.11 | 120.8 MiB | 2026-12-15 | Windows Twitch desktop client with multi-stream playback, VOD enhancements, and a native Rust backend. | [Homepage](https://github.com/razeNFR/XtraPlus-Desktop) |
 | [soranix](https://github.com/kiro5678/kirobucket/blob/master/bucket/soranix.json) | 1.0.348 | — | 2026-12-15 | Classic-style desktop music player for streaming services, internet radio, network libraries, and local music. | [Homepage](https://github.com/mixooo/Soranix) |
 | [lighter](https://github.com/kiro5678/kirobucket/blob/master/bucket/lighter.json) | 1.0.2 | 64bit: 176.2 MiB / arm64: 134.0 MiB | 2026-12-15 | Compresses, converts, resizes, trims, splits, and combines 136 file types locally. | [Homepage](https://github.com/416rehman/Lighter) |
