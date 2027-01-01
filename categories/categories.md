@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 24 | [View](#browsers-communication) |
+| Browsers & Communication | 25 | [View](#browsers-communication) |
 | Clipboard Tools | 19 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 17 | [View](#cross-device-integration) |
@@ -40,7 +40,7 @@
 | Productivity & Launchers | 41 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
-| Storage & Disk Tools | 37 | [View](#storage-disk-tools) |
+| Storage & Disk Tools | 38 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
 | System Monitoring & Hardware | 90 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 62 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1532**
+**Total unique categorized manifests: 1534**
 
 ## Android & Device Tools
 
@@ -134,7 +134,8 @@
 | [nimbra](https://github.com/kiro5678/kirobucket/blob/master/bucket/nimbra.json) | 0.1.82 | 29.3 MiB | 2026-12-22 | Native email client supporting Gmail, Outlook, IMAP and JMAP. | [Homepage](https://nimbra.me) |
 | [rustcord](https://github.com/kiro5678/kirobucket/blob/master/bucket/rustcord.json) | 0.4.53 | 64bit: 74.1 MiB / arm64: 61.2 MiB | 2026-12-22 | Unofficial native Discord client written in Rust. | [Homepage](https://github.com/VRonGitHub/RustCord) |
 
-| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.8.2 | 46.6 MiB | 2026-12-30 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) |
+| [velo](https://github.com/kiro5678/kirobucket/blob/master/bucket/velo.json) | 1.8.2 | 46.6 MiB | 2026-12-30 | Unofficial native WhatsApp desktop client for Windows, Linux, and macOS. | [Homepage](https://github.com/Ruchin-Audichya/velo) || [madify](https://github.com/kiro5678/kirobucket/blob/master/bucket/madify.json) | 1.3.1 | 4.9 MiB | 2026-12-31 | Native Windows browser with encrypted DNS, ad blocking, and extension support. | [Homepage](https://github.com/madriztra/Madify) |
+
 ## Clipboard Tools
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1459,6 +1460,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [oo-diskcommander](https://github.com/kiro5678/kirobucket/blob/master/bucket/oo-diskcommander.json) | 5.1.1020 | — | — | Analyze drives and inspect storage contents. | [Homepage](https://www.oo-software.com/en/oodiskcommander) |
 | [oo-defrag](https://github.com/kiro5678/kirobucket/blob/master/bucket/oo-defrag.json) | 32.1.26138 | — | — | Defragment and optimize Windows storage drives. | [Homepage](https://www.oo-software.com/en/products/oodefrag) |
 | [kostricani-hdd-rescue](https://github.com/kiro5678/kirobucket/blob/master/bucket/kostricani-hdd-rescue.json) | 0.14.0 | 175.3 MiB | — | Windows file-recovery application with read-only source scanning and recovery to another drive. | [Homepage](https://kostricani.com/hdd-rescue/) |
+| [bytescape](https://github.com/kiro5678/kirobucket/blob/master/bucket/bytescape.json) | 2.0.3 | 15.4 MiB | 2026-12-28 | Portable disk-space analyzer with a treemap, duplicate finder, and cleanup suggestions. | [Homepage](https://github.com/flarewaveLTD/bytescape) |
 
 ## Sync & Backup
 
