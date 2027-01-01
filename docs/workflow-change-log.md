@@ -1,5 +1,14 @@
 # Workflow Change Log
 
+### 2027-01-01 — Rename Usque manifest to the Nonportable suffix
+
+- **Status:** Renamed and verified; merged in [KiroBucket PR #574](https://github.com/kiro5678/kirobucket/pull/574) at commit [`af1626bcf0feda11b17e91355158b9f866bf0777`](https://github.com/kiro5678/kirobucket/commit/af1626bcf0feda11b17e91355158b9f866bf0777).
+- **Affected files:** `bucket/usque.json` → `bucket/usque-np.json`; `.github/workflows/usque-msi-scoop-test.yml`; category and cross-platform records.
+- **Problem:** Usque is an administrator-only MSI deployment with a protected Program Files installation and a privileged Windows service, so its manifest should use the repository's `-np` filename suffix.
+- **Resolution:** Renamed the manifest to `usque-np.json`, updated the lifecycle workflow's manifest trigger, Scoop package ID, app-version folder assertion and uninstall command, and updated all category/documentation links. Added a migration guard to reject installing `usque-np` while the old Scoop app folder `apps\\usque\\current` remains. Existing users must run `scoop uninstall usque` before `scoop install usque-np`.
+- **Verification:** PR checks all passed: Windows MSI lifecycle [run 53129273509](https://github.com/kiro5678/kirobucket/actions/runs/53129273509), Scoop autoupdate [run 53129273527](https://github.com/kiro5678/kirobucket/actions/runs/53129273527), filename policy [run 53129273519](https://github.com/kiro5678/kirobucket/actions/runs/53129273519), PR handling [run 53129273543](https://github.com/kiro5678/kirobucket/actions/runs/53129273543), workflow validation [run 53129273534](https://github.com/kiro5678/kirobucket/actions/runs/53129273534), and archive validation [run 53129273761](https://github.com/kiro5678/kirobucket/actions/runs/53129273761).
+- **Prevention:** Apply the `-np` suffix consistently to manifests classified Nonportable, and keep workflow app IDs, app paths, category links and install instructions synchronized whenever a manifest is renamed.
+
 ### 2027-01-01 — Add Usque MSI-only Scoop deployment and lifecycle test
 
 - **Status:** Resolved and verified; merged in [KiroBucket PR #573](https://github.com/kiro5678/kirobucket/pull/573) at commit [`684059c052464cea25f5856b3f5a6f9562605053`](https://github.com/kiro5678/kirobucket/commit/684059c052464cea25f5856b3f5a6f9562605053).
