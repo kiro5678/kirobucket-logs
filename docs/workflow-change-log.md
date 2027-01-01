@@ -1,5 +1,14 @@
 # Workflow Change Log
 
+### 2027-01-01 — Document Sculta's one-time package migration
+
+- **Status:** Resolved and merged in [KiroBucket PR #577](https://github.com/kiro5678/kirobucket/pull/577) at commit [`bfd0307eddaa5f6563b262a2ba2b0b0b76a59bad`](https://github.com/kiro5678/kirobucket/commit/bfd0307eddaa5f6563b262a2ba2b0b0b76a59bad).
+- **Affected files:** `bucket/sculta.json`; `.github/workflows/echophrase-sculta-scoop-test.yml`; `docs/cross-platform-packages.md`.
+- **Problem:** The old and new Sculta manifest payloads both report upstream version `0.6.0`. Scoop therefore does not consider the native ZIP a newer version of an already-installed npm package with the same version. The initial manifest notes also suggested `sculta-mcp --help`, although the MCP executable is a stdio server rather than a help-printing CLI.
+- **Resolution:** Updated manifest notes to explain that `sculta-mcp` is a stdio JSON-RPC server and to instruct existing users to uninstall and reinstall `sculta` once. Added the same migration warning to the cross-platform package record.
+- **Verification:** PR #577 passed the Windows Scoop lifecycle [run 53132493406](https://github.com/kiro5678/kirobucket/actions/runs/53132493406), autoupdate [run 53132493831](https://github.com/kiro5678/kirobucket/actions/runs/53132493831), archive validation [run 53132493396](https://github.com/kiro5678/kirobucket/actions/runs/53132493396), filename policy [run 53132493389](https://github.com/kiro5678/kirobucket/actions/runs/53132493389), workflow validation and PR handling [run 53132493398](https://github.com/kiro5678/kirobucket/actions/runs/53132493398), and title lint [run 53132493393](https://github.com/kiro5678/kirobucket/actions/runs/53132493393).
+- **Prevention:** When replacing an install source without an upstream version increment, document whether Scoop will detect an update and give an explicit one-time migration command. Keep CLI and MCP usage instructions separate.
+
 ### 2027-01-01 — Replace Sculta's npm package with the native Windows release
 
 - **Status:** Resolved and merged in [KiroBucket PR #576](https://github.com/kiro5678/kirobucket/pull/576) at commit [`436042fe2a98bb83d91808673ee0e7cd4eaf29eb`](https://github.com/kiro5678/kirobucket/commit/436042fe2a98bb83d91808673ee0e7cd4eaf29eb).
