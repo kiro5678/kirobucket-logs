@@ -309,11 +309,11 @@ This page documents upstream platform availability and package selection only. I
 
 - **Upstream:** [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app)
 - **Reviewed release:** [v0.4.1](https://github.com/GeorgeXie2333/usque-app/releases/tag/v0.4.1), published 2026-12-25.
-- **Windows package decision:** the official manual installer is the EXE. The two MSI assets are reserved for in-app updates; the existing third-party `usque-app.json` in `kkzzhizhou/scoop-apps` uses those MSI files and is not copied. The official Windows installer requests administrator authorization and installs a privileged background Agent for network operations, so a nonportable Scoop manifest is deferred pending user approval.
+- **Windows package decision:** the official manual installer is the EXE. The two MSI assets are reserved for in-app updates; the third-party `usque-app.json` in `kkzzhizhou/scoop-apps` points at those update-only MSI files and is not copied. The official EXE is a native WiX Burn setup that opens an interactive installer, requests administrator authorization, installs the privileged Usque Agent service, and lets the user choose an installation directory. Its bootstrapper accepts `--preview` only; it has no documented silent-install mode. Scoop therefore cannot reliably control the install destination or reproduce the vendor install lifecycle. **No Windows Scoop manifest is created.** Reconsider only if upstream publishes a supported unattended installation interface or a portable Windows package.
 - **macOS packages:** Apple Silicon and Intel DMGs (macOS 13+).
 - **Linux packages:** x86_64 and ARM64 AppImage, DEB and RPM packages.
 - **Android packages:** APKs for arm64-v8a, x86_64 and armeabi-v7a, plus a universal APK; Android TV is supported.
-- **Decision:** non-Windows packages remain upstream-managed. No Windows Scoop manifest is created until the user approves the privileged EXE setup.
+- **Decision:** non-Windows packages remain upstream-managed. No Windows Scoop manifest is created because the official Windows setup has no documented unattended install mode.
 
 ### Muelle
 
