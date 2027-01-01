@@ -29,7 +29,7 @@
 | Keyboard & Language | 23 | [View](#keyboard-language) |
 | Media & Audio/Video | 75 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
-| Network & DNS | 53 | [View](#network-dns) |
+| Network & DNS | 55 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 60 | [View](#notch) |
 | Notes & Knowledge | 29 | [View](#notes-knowledge) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1541**
+**Total unique categorized manifests: 1542**
 
 ## Android & Device Tools
 
@@ -917,6 +917,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [softwareok-traceroute-ok](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-traceroute-ok.json) | 3.55 | 64bit: 118.9 KiB | 2026-10-30 | Trace network routes to hosts. | [Homepage](https://www.softwareok.com/?Download=TraceRouteOK) |
 | [ubiquiti-wifiman-desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/ubiquiti-wifiman-desktop.json) | 1.2.8 | 64bit: 16.2 MiB / arm64: 15.4 MiB | 2025-12-01 | Desktop application for discovering UniFi devices, Wi-Fi scanning, speed testing, and Teleport VPN | [Homepage](https://ui.com/download/app/wifiman-desktop) |
 | [ubiquiti-wifiman-desktop-installer](https://github.com/kiro5678/kirobucket/blob/master/bucket/ubiquiti-wifiman-desktop-installer.json) | 1.2.8 | 64bit: 16.2 MiB / arm64: 15.4 MiB | 2025-12-01 | Desktop application for discovering UniFi devices, Wi-Fi scanning, speed testing, and Teleport VPN | [Homepage](https://ui.com/download/app/wifiman-desktop) |
+| [usque](https://github.com/kiro5678/kirobucket/blob/master/bucket/usque.json) | 0.4.1 | 64bit: 26.7 MiB / arm64: 24.9 MiB | 2026-12-25 | Cloudflare WARP MASQUE client for system VPN, proxy chaining, and per-app routing; x64 build requires x86-64-v2. | [Homepage](https://github.com/GeorgeXie2333/usque-app) |
 | [vovsoft-broken-link-detector](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-broken-link-detector.json) | 4.3 | 3.0 MiB | 2026-08-13 | Portable edition of Vovsoft Broken Link Detector. | [Homepage](https://vovsoft.com/software/broken-link-detector/) |
 | [vovsoft-bulk-domain-appraisal](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-bulk-domain-appraisal.json) | 4.1 | 8.3 MiB | 2026-08-13 | Portable edition of Vovsoft Bulk Domain Appraisal. | [Homepage](https://vovsoft.com/software/bulk-domain-appraisal/) |
 | [vovsoft-domain-checker](https://github.com/kiro5678/kirobucket/blob/master/bucket/vovsoft-domain-checker.json) | 10.5 | 6.8 MiB | 2026-08-13 | Portable edition of Vovsoft Domain Checker. | [Homepage](https://vovsoft.com/software/domain-checker/) |
