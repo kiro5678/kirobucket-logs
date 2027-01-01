@@ -141,11 +141,11 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [clipshare](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipshare.json) | 1.5.5.32 | 20.2 MiB | 2026-11-15 | Cross-platform clipboard history and synchronization for text, images, files, and SMS. | [Homepage](https://github.com/aa2013/ClipShare) |
 | [beetroot-portable](https://github.com/kiro5678/kirobucket/blob/master/bucket/beetroot-portable.json) | 1.6.7 | 64bit: 10.5 MiB | 2026-09-09 | Clipboard manager for Windows with AI transforms, OCR, and fuzzy search | [Homepage](https://github.com/mnardit/beetroot-releases) |
 | [clipangel](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipangel.json) | 2.23 | — | — | Clipboard history capture and paste tool. | [Homepage](https://sourceforge.net/projects/clip-angel/) |
 | [clipcascade](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipcascade.json) | 3.3.1 | 50.5 MiB | 2026-10-25 | Cross-platform clipboard sync client for sharing clipboard content between devices with end-to-end encryption. | [Homepage](https://github.com/Sathvik-Rao/ClipCascade) |
 | [clipper](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipper.json) | 0.24.3 | 64bit: 36.8 MiB | 2026-09-29 | Clipboard manager with local and network synchronization. | [Homepage](https://github.com/windoze/clipper) |
+| [clipshare](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipshare.json) | 1.5.5.32 | 20.2 MiB | 2026-11-15 | Cross-platform clipboard history and synchronization for text, images, files, and SMS. | [Homepage](https://github.com/aa2013/ClipShare) |
 | [clipto](https://github.com/kiro5678/kirobucket/blob/master/bucket/clipto.json) | 7.2.17 | 66.3 MiB | 2021-12-07 | Cross-platform clipboard manager and notes app | [Homepage](https://clipto.pro/) |
 | [cliptype](https://github.com/kiro5678/kirobucket/blob/master/bucket/cliptype.json) | 2.0.0 | 64bit: 972.0 KiB | 2026-04-29 | Clipboard injector that types clipboard contents using native keystrokes | [Homepage](https://github.com/ahmedthebest31/ClipType) |
 | [clustercut](https://github.com/kiro5678/kirobucket/blob/master/bucket/clustercut.json) | 0.5.0 | 8.6 MiB | 2026-10-24 | Secure, local clipboard synchronization across Windows, macOS, and Linux. | [Homepage](https://github.com/keithvassallomt/ClusterCut) |
