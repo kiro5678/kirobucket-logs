@@ -1,6 +1,6 @@
 # Software candidates without a current Scoop-ready Windows package
 
-**Last checked:** 2026-12-31
+**Last checked:** 2027-01-01
 
 This file contains only candidates that still lack a suitable, version-pinned Windows package for a maintainable Scoop manifest. Dated batches and earlier research snapshots are stored in [Project review history](project-review-history.md). Candidate acceptance and package-inspection requirements are defined in [Manifest authoring](manifest-authoring.md#شروط-قبول-حزمة-مرشحة-إلى-scoop).
 
@@ -74,7 +74,7 @@ The following submissions were checked against their upstream repositories, rele
 
 ## 2026-12-26 desktop software review
 
-The initial review deferred all seven projects pending Nonportable and package-lifecycle decisions. Follow-up on 2026-12-26 added `bucket/auradesktop.json` and `bucket/breeze-browser.json` as Nonportable manifests because both require the system WebView2 Runtime. `bucket/lume-hloongdev.json` was already present. DocPipe, Ghost Proxifier Pro, Stillvale, and puw_notch remain deferred because their installer, updater, or service/uninstaller lifecycle is not sufficiently verified.
+The initial review deferred all seven projects pending Nonportable and package-lifecycle decisions. Follow-up on 2026-12-26 added `bucket/auradesktop.json` and `bucket/breeze-browser.json` as Nonportable manifests because both require the system WebView2 Runtime. `bucket/lume-hloongdev.json` was already present. DocPipe, Ghost Proxifier Pro, Stillvale, and puw_notch were subsequently admitted as Nonportable manifests after their installer and uninstall lifecycles were reviewed; these four projects are no longer unavailable candidates.
 
 | Project | Current package status | Outstanding blocker / decision |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ The initial review deferred all seven projects pending Nonportable and package-l
 | [Lume Desktop](https://github.com/HLoongDev/Lumedesktop) | v1.1.7 publishes an Inno Setup package; `bucket/lume-hloongdev.json` already exists. | Existing manifest remains Nonportable because the app requires the system WebView2 Runtime. No duplicate manifest was added. |
 | [Breeze Browser](https://github.com/Iq0om/Breeze-Browser) | v0.9.11 publishes a Portable ZIP; `bucket/breeze-browser.json` extracts it directly. | Added as Nonportable because the app requires the Evergreen WebView2 Runtime outside Scoop. The browser profile remains under `%LOCALAPPDATA%\\Breeze`. |
 | [Ghost Proxifier Pro](https://github.com/liliBestCoder/ghost-proxifier-pro) | v1.3.1 Windows x64 MSI; `bucket/ghost-proxifier-pro.json` runs the MSI lifecycle and checks the Watchdog service after removal. | Added as Nonportable because the application uses the `GhostProxifier` Windows security service and requires WebView2. Service cleanup is scoped to that exact service name. |
-| [Stillvale](https://github.com/stillvale/stillvale) | v0.10.0 Windows x64 Tauri NSIS setup; `bucket/stillvale.json` installs to the Scoop version directory and persists the app-local library. | Added as Nonportable because the installer can install system WebView2. The `%LOCALAPPDATA%\\studio.stillvale.desktop\\library` directory is linked to Scoop persist and retained on uninstall. |
+| [Stillvale](https://github.com/stillvale/stillvale) | v0.13.0 Windows x64 Tauri NSIS setup; the existing `bucket/stillvale.json` tracks the current release and persists the app-local library. | No longer deferred. The manifest remains Nonportable because setup may install system WebView2; the app-local library is linked to Scoop persist and retained on uninstall. |
 | [puw_notch](https://github.com/erikpuw/puw_notch) | v1.0.64 custom setup executable; `bucket/puw-notch.json` uses the upstream auto-install interface with external shortcuts and startup-task creation disabled. | Added as Nonportable because the custom setup writes the application payload and an HKCU uninstall entry. Scoop cleanup removes only entries/tasks whose paths point inside the Scoop app directory; the vendor uninstaller is not run because it schedules deletion of the full install directory. |
 
 The projects below were reviewed but are not Windows applications and are documented in [Cross-platform apps and release packages](cross-platform-packages.md#projects-without-a-windows-scoop-package): Scrollio and Tachyhand are macOS-focused; impossible-os is a standalone operating-system project.
