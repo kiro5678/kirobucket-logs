@@ -25,7 +25,7 @@
 | Game-Specific Tools | 6 | [View](#game-specific-tools) |
 | Games & Game Utilities | 10 | [View](#games-game-utilities) |
 | Games Tools | 19 | [View](#games-tools) |
-| Images & Photos | 67 | [View](#images-photos) |
+| Images & Photos | 68 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
 | Media & Audio/Video | 75 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1539**
+**Total unique categorized manifests: 1540**
 
 ## Android & Device Tools
 
@@ -720,6 +720,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [neuber-fonttwister](https://github.com/kiro5678/kirobucket/blob/master/bucket/neuber-fonttwister.json) | 1.5 | 2.1 MiB | 2015-12-17 | Font and text-effect editor for creating stylized 2D/3D headings, logos, banners, and video thumbnails. | [Homepage](https://www.neuber.com/twister/) |
 | [nvidia-icat](https://github.com/kiro5678/kirobucket/blob/master/bucket/nvidia-icat.json) | 0.6.17 | 64bit: 108.9 MiB | 2024-02-05 | Image Comparison & Analysis Tool (ICAT) | [Homepage](https://www.nvidia.com/en-us/geforce/technologies/icat/) |
 | [Omoide](https://github.com/kiro5678/kirobucket/blob/master/bucket/Omoide.json) | 0.7.6 | 64bit: 207.5 MiB | 2026-10-21 | Offline-first, self-hosted photo and video library with local AI-powered organization and search. | [Homepage](https://github.com/EinAeffchen/Omoide) |
+| [muninn](https://github.com/kiro5678/kirobucket/blob/master/bucket/muninn.json) | 0.4.0 | 64bit: 17.4 MiB | 2026-11-07 | Offline GPU-powered photo search using natural-language descriptions. | [Homepage](https://github.com/Kryzern/muninn) |
 | [open-photo-ai](https://github.com/kiro5678/kirobucket/blob/master/bucket/open-photo-ai.json) | 26.10.6 | 64bit: 17.0 MiB / arm64: 14.3 MiB | 2026-10-15 | An open source alternative to the popular photo AI editor. | [Homepage](https://github.com/vegidio/open-photo-ai) |
 | [softwareok-paintokay](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-paintokay.json) | 1.11 | 64bit: 341.8 KiB | 2026-04-28 | Lightweight pixel editor and alternative to classic MS Paint XP. | [Homepage](https://www.softwareok.com/?Download=PaintOkay) |
 | [softwareok-photo-resizer-ok](https://github.com/kiro5678/kirobucket/blob/master/bucket/softwareok-photo-resizer-ok.json) | 3.51 | 64bit: 246.6 KiB | 2026-04-13 | Resize photos in batches. | [Homepage](https://www.softwareok.com/?Download=PhotoResizerOK) |
