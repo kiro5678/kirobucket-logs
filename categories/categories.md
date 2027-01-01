@@ -1027,7 +1027,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
-| [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.40.0 | 64bit: 6.1 MiB | 2026-12-22 | A fast, small RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
+| [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.40.0 | 64bit: 6.1 MiB | 2026-12-23 | A fast, small RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
 | [notes](https://github.com/kiro5678/kirobucket/blob/master/bucket/notes.json) | 2.3.1 | 64bit: 39.1 MiB | 2024-10-01 | Fast, open-source note-taking application for Windows. | [Homepage](https://github.com/nuttyartist/notes) |
 | [kiku](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiku.json) | 1.0.2 | 64bit: 29.1 MiB | 2026-12-09 | Local-first notes app with Markdown, Excalidraw whiteboards, SQLite databases, and AI agent CLI. | [Homepage](https://github.com/iad1tya/Kiku) |
 | [agaric](https://github.com/kiro5678/kirobucket/blob/master/bucket/agaric.json) | 0.21.0 | 16.0 MiB | 2026-10-31 | A local-first, block-based note-taking app for Windows, macOS, Linux, and Android. | [Homepage](https://github.com/jfolcini/agaric) |
