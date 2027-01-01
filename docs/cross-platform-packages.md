@@ -324,3 +324,29 @@ This page documents upstream platform availability and package selection only. I
 - **Windows Scoop package:** the existing per-user NSIS setup.
 - **Other platforms:** Linux support is under development; v0.1.60 does not publish a Linux or macOS release package.
 - **Decision:** keep the existing Windows-only Scoop manifest; recheck Linux when upstream publishes a supported release.
+
+
+## BatteryDock
+
+- **Upstream:** [jorjanion/BatteryDock](https://github.com/jorjanion/BatteryDock)
+- **Reviewed release:** [v1.5.4](https://github.com/jorjanion/BatteryDock/releases/tag/v1.5.4), published 2026-12-23.
+- **Windows Scoop package:** [BatteryDock-Windows-Portable.zip](https://github.com/jorjanion/BatteryDock/releases/download/v1.5.4/BatteryDock-Windows-Portable.zip), SHA-256 `77d63b7234ac163c0a34e20ca04d2e708a13972572120e8d35c20aeb54db7a2f`.
+- **macOS package:** [BatteryDock-macOS.dmg](https://github.com/jorjanion/BatteryDock/releases/download/v1.5.4/BatteryDock-macOS.dmg), SHA-256 `b425490b50bf79ecc858076255c8e69da35dd025103d5eae16b2bb4c7a618fe5`.
+- **Decision:** Scoop manages the portable Windows ZIP. The macOS DMG remains upstream-managed.
+
+## Native Screen
+
+- **Upstream:** [maitrungduc1410/NativeScreen](https://github.com/maitrungduc1410/NativeScreen)
+- **Reviewed release:** [v1.0.18](https://github.com/maitrungduc1410/NativeScreen/releases/tag/v1.0.18), published 2026-12-30.
+- **Windows Scoop package:** [NativeScreen-win-Portable.zip](https://github.com/maitrungduc1410/NativeScreen/releases/download/v1.0.18/NativeScreen-win-Portable.zip), SHA-256 `2fd77222ebbe373b8299f9781a90b7d067f286b7c0b925f74dc4493c0a1a7409`.
+- **macOS package:** [NativeScreen.dmg](https://github.com/maitrungduc1410/NativeScreen/releases/download/v1.0.18/NativeScreen.dmg), SHA-256 `5550ddbcf59ec97823a1b3a6202c0b36ea5f23cd9f73e17665eaa97fc4824d5b`.
+- **Decision:** Scoop manages the portable Windows ZIP. The macOS DMG remains upstream-managed.
+
+## Endstate engine CLI (separate from the desktop GUI)
+
+- **Upstream:** [substrate-systems/endstate](https://github.com/substrate-systems/endstate)
+- **Reviewed release:** [v2.45.1](https://github.com/substrate-systems/endstate/releases/tag/v2.45.1), published 2027-01-01.
+- **Windows Scoop package:** [endstate.exe](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate.exe), SHA-256 `67f778f2f9277409683648a8bfe8ea005f826bab86927ae03065b210362fbb28`.
+- **Linux packages:** [x86_64 tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-linux-amd64.tar.gz) and [ARM64 tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-linux-arm64.tar.gz).
+- **macOS packages:** [Intel tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-darwin-amd64.tar.gz) and [Apple Silicon tar.gz](https://github.com/substrate-systems/endstate/releases/download/v2.45.1/endstate-darwin-arm64.tar.gz).
+- **Decision:** `endstate-substrate-systems` manages the standalone CLI engine. It is not the Endstate desktop GUI in [Artexis10/endstate-gui](https://github.com/Artexis10/endstate-gui), which remains under the separate `endstate` manifest. Linux/macOS CLI packages remain upstream-managed.

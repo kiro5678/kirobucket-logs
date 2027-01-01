@@ -12,7 +12,7 @@
 | Desktop Docks | 21 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 68 | [View](#developer-technical-tools) |
+| Developer & Technical Tools | 69 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
 | Download Managers | 31 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
@@ -27,7 +27,7 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 68 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 75 | [View](#media-audio-video) |
+| Media & Audio/Video | 76 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 55 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
@@ -36,13 +36,13 @@
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
-| PDF & Documents | 45 | [View](#pdf-documents) |
+| PDF & Documents | 47 | [View](#pdf-documents) |
 | Productivity & Launchers | 41 | [View](#productivity-launchers) |
 | Security | 48 | [View](#security) |
 | Speech-to-Text (STT) | 10 | [View](#speech-to-text-stt) |
 | Storage & Disk Tools | 39 | [View](#storage-disk-tools) |
 | Sync & Backup | 13 | [View](#sync-backup) |
-| System Monitoring & Hardware | 90 | [View](#system-monitoring-hardware) |
+| System Monitoring & Hardware | 91 | [View](#system-monitoring-hardware) |
 | Sysinternals Utilities | 76 | [View](#sysinternals-utilities) |
 | Taskbar Groups | 1 | [View](#taskbar-groups) |
 | Text-to-Speech (TTS) | 7 | [View](#text-to-speech-tts) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1543**
+**Total unique categorized manifests: 1548**
 
 ## Android & Device Tools
 
@@ -325,6 +325,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [winc](https://github.com/kiro5678/kirobucket/blob/master/bucket/winc.json) | 0.3.1030 | — | — | Lightweight desktop text editor built in Rust. | [Homepage](https://winc.si) |
 | [Wingmode](https://github.com/kiro5678/kirobucket/blob/master/bucket/wingmode.json) | 0.2.0 | — | 2026-12-25 | Open-source Windows desktop agent with voice and vision computer use. | [Homepage](https://github.com/fursonek/wingmode) |
 | [tabletist](https://github.com/kiro5678/kirobucket/blob/master/bucket/tabletist.json) | 0.11.2 | 64bit: 31.4 MiB / arm64: 30.6 MiB | 2026-12-27 | Native database GUI for querying databases and files together with DuckDB. | [Homepage](https://github.com/igor-alexandrov/tabletist) |
+| [endstate-substrate-systems](https://github.com/kiro5678/kirobucket/blob/master/bucket/endstate-substrate-systems.json) | 2.45.1 | 28.5 MiB | 2027-01-01 | CLI engine for capturing and restoring Windows application and settings profiles. | [Homepage](https://github.com/substrate-systems/endstate) |
 
 ## Disk Monitor
 
@@ -880,6 +881,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 | [Puw Player](https://github.com/kiro5678/kirobucket/blob/master/bucket/puw-player.json) | 1.0.7 | — | 2026-12-25 | Offline music player for Windows with local libraries and playlists. | [Homepage](https://github.com/erikpuw/puw-player) |
 
 | [captae](https://github.com/kiro5678/kirobucket/blob/master/bucket/captae.json) | 0.5.0 | 155 MiB | 2026-12-02 | Local media downloader and library with browser integration and an MCP server. | [Homepage](https://github.com/sol1560/Captae) |
+| [native-screen](https://github.com/kiro5678/kirobucket/blob/master/bucket/native-screen.json) | 1.0.18 | 117.3 MiB | 2026-12-30 | Native screen recorder and multi-track product-demo editor for Windows. | [Homepage](https://github.com/maitrungduc1410/NativeScreen) |
 ## Network & DNS
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
@@ -1296,6 +1298,8 @@ Software that requires a paid license or subscription for its intended use.
 | [Torto](https://github.com/kiro5678/kirobucket/blob/master/bucket/torto.json) | 0.12.0 | — | 2026-12-26 | Local-first ebook and PDF reader for Windows, macOS, Linux, Android, and iOS. | [Homepage](https://github.com/TortoTech/torto) |
 | [morphkit](https://github.com/kiro5678/kirobucket/blob/master/bucket/morphkit.json) | 1.5.2 | 288.9 MiB | 2026-12-25 | Offline file converter for video, audio, images and PDFs. | [Homepage](https://github.com/ManuelShevin99/morphkit) |
 | [quarkdown](https://github.com/kiro5678/kirobucket/blob/master/bucket/quarkdown.json) | 2.8.0 | 61.3 MiB | 2026-11-26 | Markdown-based typesetting system for papers, books, slides, documents and websites. | [Homepage](https://github.com/iamgio/quarkdown) |
+| [sumitpdf](https://github.com/kiro5678/kirobucket/blob/master/bucket/sumitpdf.json) | 1.3.3 | 117.9 MiB | 2026-12-29 | Offline PDF reader, organizer, OCR, compression, redaction and signing tool. | [Homepage](https://github.com/SUMESHNANDHA/SumitPDF-Windows) |
+| [pdfpiston](https://github.com/kiro5678/kirobucket/blob/master/bucket/pdfpiston.json) | 1.0.1 | 42.5 MiB | 2026-12-02 | Portable Windows PDF compressor with lossless and image-size optimization. | [Homepage](https://github.com/gvrubio/PdfPiston) |
 
 ## Productivity & Launchers
 
@@ -1590,6 +1594,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [RadeonSoftwareSlimmer](https://github.com/kiro5678/kirobucket/blob/master/bucket/RadeonSoftwareSlimmer.json) | 1.13.0 | 3.6 MiB | 2026-10-14 | Utility for trimming optional components from AMD Radeon Software installations. | [Homepage](https://github.com/GSDragoon/RadeonSoftwareSlimmer) |
 | [Monitorian](https://github.com/kiro5678/kirobucket/blob/master/bucket/Monitorian.json) | 4.16.17 | — | 2026-12-14 | Adjust brightness of multiple monitors, including external displays via DDC/CI. | [Homepage](https://github.com/emoacht/Monitorian) |
 | [Painel Desktop](https://github.com/kiro5678/kirobucket/blob/master/bucket/paineldesktop.json) | 1.1.1 | — | 2026-12-29 | Customizable Windows 11 panels for CPU, GPU, memory, disk, network, and media controls. | [Homepage](https://github.com/Candidon7/PainelDesktop) |
+| [batterydock](https://github.com/kiro5678/kirobucket/blob/master/bucket/batterydock.json) | 1.5.4 | 3.6 MiB | 2026-12-23 | Native dock showing battery levels for wireless peripherals on Windows. | [Homepage](https://github.com/jorjanion/BatteryDock) |
 
 ## Taskbar Groups
 
