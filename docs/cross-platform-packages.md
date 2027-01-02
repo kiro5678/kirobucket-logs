@@ -1,6 +1,6 @@
 # Cross-platform apps and release packages
 
-**Reviewed:** 2027-01-01
+**Reviewed:** 2027-01-02
 
 This note records the official non-Windows packages for projects that also have Windows Scoop manifests. The Scoop manifests in `kirobucket` install only the Windows packages listed below; they do not install or manage Linux/macOS packages.
 
@@ -402,3 +402,23 @@ This page documents upstream platform availability and package selection only. I
 - **Linux package:** [Stillvale-Linux-x64.deb](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-Linux-x64.deb), SHA-256 `3b5c55bd41bdfcd4b731c99fda798ca87647d368d86278fac777d6d8fb562270`.
 - **macOS package (Apple Silicon):** [Stillvale-macOS-arm64.app.tar.gz](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-macOS-arm64.app.tar.gz), SHA-256 `ec004ff8ed93edc78b9e197917430a4228c7b1cf64e368522a3397489045a5be`; the release also provides a [ZIP](https://github.com/stillvale/stillvale/releases/download/v0.13.0/Stillvale-macOS-arm64.zip), SHA-256 `fbad7fc6b587f77bf691dfc04a4f7fa23681eabad0830f29bdf87e84df378696`.
 - **Decision:** Scoop manages the Windows x64 installer only. Linux and macOS users should use the matching upstream package. The Windows manifest remains Nonportable because the setup may install the system WebView2 Runtime when it is missing.
+
+## VLC Redesigned
+
+- **Upstream:** [FCGLITCHES/vlc-redesigned](https://github.com/FCGLITCHES/vlc-redesigned)
+- **Reviewed release:** [v1.2.0](https://github.com/FCGLITCHES/vlc-redesigned/releases/tag/v1.2.0), published 2027-01-02.
+- **Windows Scoop package:** [vlc-redesigned-1.2.0-win64.zip](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned-1.2.0-win64.zip), SHA-256 `ad3a305a23878e70de394b6be6d4a657de2ebb12766b137be1a56b443b507f8b`. This is the publisher's portable Windows ZIP; it launches `VlcRedesign.exe`.
+- **Linux packages:** [x86_64 AppImage](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned-1.2.0-x86_64.AppImage) and [Ubuntu 24.04 x86_64 DEB](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned_1.2.0_amd64.deb).
+- **macOS packages:** [Apple Silicon DMG](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned-1.2.0-macos-arm64.dmg) and [Intel DMG](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned-1.2.0-macos-x86_64.dmg).
+- **Android package:** [Android APK](https://github.com/FCGLITCHES/vlc-redesigned/releases/download/v1.2.0/vlc-redesigned-0.5.0-android.apk), also used for Android TV.
+- **Decision:** Scoop manages the portable Windows ZIP. Linux, macOS, and Android users should use the matching upstream packages. This is an unofficial project and is not made or endorsed by VideoLAN.
+
+## BloodVault
+
+- **Upstream:** [DevModee/BloodVault](https://github.com/DevModee/BloodVault)
+- **Reviewed release:** [v0.9.1](https://github.com/DevModee/BloodVault/releases/tag/v0.9.1), published 2027-01-02.
+- **Windows Scoop package:** [bloodvault.exe](https://github.com/DevModee/BloodVault/releases/download/v0.9.1/bloodvault.exe), SHA-256 `f51031a14d9ee6919a9a7cb92efcc8a8ef6248e13f80a94b6371c242efdd3660`. The publisher documents this as the portable Windows x64 executable.
+- **Linux packages:** [x86_64 AppImage](https://github.com/DevModee/BloodVault/releases/download/v0.9.1/bloodvault-0.9.1-linux-x86_64.AppImage) and [x86_64 tar.gz](https://github.com/DevModee/BloodVault/releases/download/v0.9.1/bloodvault-0.9.1-linux-x86_64.tar.gz).
+- **macOS package:** [Apple Silicon tar.gz](https://github.com/DevModee/BloodVault/releases/download/v0.9.1/bloodvault-0.9.1-macos-arm64.tar.gz).
+- **Decision:** Scoop manages the standalone Windows executable and places the publisher-documented `.no-update` marker beside it to prevent the app's built-in portable updater from replacing Scoop's copy. Linux and macOS builds are documented by upstream as experimental.
+
