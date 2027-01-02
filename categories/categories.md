@@ -12,7 +12,7 @@
 | Desktop Docks | 21 | [View](#desktop-docks) |
 | Desktop Organizers & Fences | 20 | [View](#desktop-organizers-fences) |
 | Paid Software | 1 | [View](#paid-software) |
-| Developer & Technical Tools | 69 | [View](#developer-technical-tools) |
+| Developer & Technical Tools | 70 | [View](#developer-technical-tools) |
 | Disk Monitor | 10 | [View](#disk-monitor) |
 | Download Managers | 31 | [View](#download-managers) |
 | Education & Learning | 10 | [View](#education-learning) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1557**
+**Total unique categorized manifests: 1558**
 
 ## Android & Device Tools
 
@@ -259,6 +259,7 @@ Windows desktop utilities for grouping, sorting, and arranging files, folders, s
 | [aio-proxy-cli](https://github.com/kiro5678/kirobucket/blob/master/bucket/aio-proxy-cli.json) | 0.42.5 | 64bit: 45.6 MiB | 2026-10-12 | Standalone CLI for a local AI gateway with protocol conversion, provider routing, and a web dashboard. | [Homepage](https://aioproxy.dev) |
 | [andesine](https://github.com/kiro5678/kirobucket/blob/master/bucket/andesine.json) | 0.21.0 | — | — | CLI and MCP tools for Andesine content workspaces. | [Homepage](https://github.com/vriteio/andesine) |
 | [atlas-terminal](https://github.com/kiro5678/kirobucket/blob/master/bucket/atlas-terminal.json) | 0.2.47 | 64bit: 10.9 MiB | 2026-11-14 | GPU-accelerated native terminal for Windows with tabs, split panes, themes, and CLI tools. | [Homepage](https://github.com/akrram0/atlas-terminal) |
+| [antipilot](https://github.com/kiro5678/kirobucket/blob/master/bucket/antipilot.json) | 1.1.6 | 64bit: 165.2 MiB | 2026-12-12 | Windows desktop control app and MCP host for Google Antigravity, with .NET native extraction redirected into Scoop. | [Homepage](https://github.com/Realm-OS-Official/AntiPilot) |
 | [axonhub](https://github.com/kiro5678/kirobucket/blob/master/bucket/axonhub.json) | 1.0.0-rc.4 | 64bit: 35.6 MiB / arm64: 30.5 MiB | 2026-11-12 | Native desktop control panel for the AxonHub AI gateway. | [Homepage](https://github.com/looplj/axonhub) |
 | [c2flux](https://github.com/kiro5678/kirobucket/blob/master/bucket/c2flux.json) | 1.4.1 | 3.8 MiB | 2026-10-29 | c2flux | [Homepage](https://github.com/UncleRiot/c2flux) |
 | [cmtrace](https://github.com/kiro5678/kirobucket/blob/master/bucket/cmtrace.json) | 1.6.3 | 64bit: 35.7 MiB / arm64: 29.6 MiB | 2026-10-21 | Free, open-source CMTrace replacement for Windows log files: ConfigMgr/SCCM, Intune IME, and Autopilot ESP diagnostics, DSRegCmd triage, .evtx viewing, real-time log tailing, and Windows error-code lookup. | [Homepage](https://cmtraceopen.com) |
