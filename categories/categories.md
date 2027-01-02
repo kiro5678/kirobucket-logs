@@ -31,7 +31,7 @@
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 55 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
-| Notch | 60 | [View](#notch) |
+| Notch | 61 | [View](#notch) |
 | Notes & Knowledge | 30 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
@@ -50,11 +50,11 @@
 | Time Tracking & Focus | 16 | [View](#time-tracking-focus) |
 | Translation & OCR | 11 | [View](#translation-ocr) |
 | Weather & Information | 1 | [View](#weather-information) |
-| Windows Customization | 117 | [View](#windows-customization) |
+| Windows Customization | 118 | [View](#windows-customization) |
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1552**
+**Total unique categorized manifests: 1554**
 
 ## Android & Device Tools
 
@@ -1026,6 +1026,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 | [wowisland](https://github.com/kiro5678/kirobucket/blob/master/bucket/wowisland.json) | 0.1.4 | 64bit: 10.8 MiB | 2026-11-16 | Dynamic Island overlay for Windows with music controls, synced lyrics, notifications, downloads, and phone sharing. | [Homepage](https://github.com/Belius303/wowisland) |
 | [yata](https://github.com/kiro5678/kirobucket/blob/master/bucket/yata.json) | 0.8.0 | 64bit: 2.6 MiB | 2026-11-05 | Windows Dynamic Notch with synchronized lyrics, calendar, reminders, tasks, Pomodoro timer, and animated Raven companion. | [Homepage](https://getyata.app/) |
 | [pixo](https://github.com/kiro5678/kirobucket/blob/master/bucket/pixo.json) | 3.6.1 | 6.8 MiB / 6.6 MiB | 2026-12-25 | Windows notch and productivity panel with media, file search, microphone, and phone tools. | [Homepage](https://github.com/Prism99-collab/Pixo) |
+| [puw-notch](https://github.com/kiro5678/kirobucket/blob/master/bucket/puw-notch.json) | 1.0.68 | 1.3 MiB | 2027-01-02 | Dynamic Island-style Windows desktop notch for music, tasks, notifications, weather, and system controls. | [Homepage](https://github.com/erikpuw/puw_notch) |
 | [LiquidNotch](https://github.com/kiro5678/kirobucket/blob/master/bucket/liquidnotch.json) | 1.2.1 | 2.8 MiB | 2026-12-29 | Liquid-glass notch for Windows 11 with system metrics, media controls and notifications. | [Homepage](https://github.com/heska99999-ai/LiquidNotch) |
 
 ## Notes & Knowledge
@@ -1802,6 +1803,7 @@ Utilities that turn numeric keypads, keyboards, or dedicated macro pads into pro
 | [XMouseButtonControl](https://github.com/kiro5678/kirobucket/blob/master/bucket/XMouseButtonControl.json) | 2.20.5 | — | — | Remap mouse buttons and configure application-specific actions and macros. | [Homepage](https://www.highrez.co.uk/downloads/XMouseButtonControl.htm) |
 | [PuwBar](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwbar.json) | 1.0.36 | — | 2026-12-29 | Glass taskbar for Windows 11 with matching glass menus, Quick Settings, and widgets. | [Homepage](https://github.com/erikpuw/puwbar) |
 | [puwdesk](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwdesk.json) | 1.0.7 | — | 2026-12-29 | Live wallpapers for Windows with built-in themes and video or picture backgrounds. | [Homepage](https://github.com/erikpuw/puwdesk) |
+| [puwpet](https://github.com/kiro5678/kirobucket/blob/master/bucket/puwpet.json) | 2.0.2 | 1.0 MiB | 2027-01-02 | Small 3D desktop pet that follows the mouse pointer, with four cats and two dogs. | [Homepage](https://github.com/erikpuw/puwpet) |
 | [lumbak](https://github.com/kiro5678/kirobucket/blob/master/bucket/lumbak.json) | 2.3.0 | 7.8 MiB | 2026-12-29 | Native Windows taskbar, dock, Start menu, tray and notification shell replacement. | [Homepage](https://github.com/Joansitoh/lumbak) |
 | [silken](https://github.com/kiro5678/kirobucket/blob/master/bucket/silken.json) | 1.3.2 | 4.1 MiB | 2026-12-29 | Native Windows desktop shell with dock, top bar, Start, launcher and Control Center. | [Homepage](https://github.com/An1ketGupta/Silken) |
 
