@@ -5,7 +5,7 @@
 | Android & Device Tools | 12 | [View](#android-device-tools) |
 | Associations | 13 | [View](#associations) |
 | Browser Launchers | 6 | [View](#browser-launchers) |
-| Browsers & Communication | 25 | [View](#browsers-communication) |
+| Browsers & Communication | 26 | [View](#browsers-communication) |
 | Clipboard Tools | 20 | [View](#clipboard-tools) |
 | Codec Pack | 1 | [View](#codec-pack) |
 | Cross-Device Integration | 17 | [View](#cross-device-integration) |
@@ -27,14 +27,14 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 68 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 77 | [View](#media-audio-video) |
+| Media & Audio/Video | 78 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 55 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 61 | [View](#notch) |
 | Notes & Knowledge | 30 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
-| Other Utilities | 141 | [View](#other-utilities) |
+| Other Utilities | 142 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
 | PDF & Documents | 47 | [View](#pdf-documents) |
 | Productivity & Launchers | 42 | [View](#productivity-launchers) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1554**
+**Total unique categorized manifests: 1557**
 
 ## Android & Device Tools
 
@@ -108,6 +108,7 @@
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [sifttab](https://github.com/kiro5678/kirobucket/blob/master/bucket/sifttab.json) | 0.8.4 | 6.1 MiB | 2027-01-01 | Lightweight Rust browser with sleeping tabs, built-in ad blocking, and a parallel downloader. | [Homepage](https://github.com/Muhamde21/sifttab) |
 | [meow-browser](https://github.com/kiro5678/kirobucket/blob/master/bucket/meow-browser.json) | 0.16.1 | 64bit: 23.2 MiB | 2026-12-22 | Lightweight Rust-based Windows browser using WebView2 with a separate native rendering engine. | [Homepage](https://github.com/daniladev13/meow-browser) |
 | [sidepanel-for-browsers](https://github.com/kiro5678/kirobucket/blob/master/bucket/sidepanel-for-browsers.json) | 1.0.18 | 64bit: 72.4 MiB | 2026-12-17 | Desktop sidebar app for web apps with persistent Microsoft Edge WebView2 sessions. | [Homepage](https://github.com/lucasgiusiano/SidePanel-for-Browsers) |
 | [duskbox](https://github.com/kiro5678/kirobucket/blob/master/bucket/duskbox.json) | 0.6.0 | 64bit: 1.8 MiB | 2026-12-10 | Lightweight Windows desktop messenger for Facebook Messenger. | [Homepage](https://github.com/Kage-forge/DuskBox) |
@@ -798,6 +799,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [clean-recorder](https://github.com/kiro5678/kirobucket/blob/master/bucket/clean-recorder.json) | 2.0.0 | 6.1 MiB | 2026-12-29 | Windows 11 screen recorder that captures selected apps, displays, and wallpaper. | [Homepage](https://github.com/isetthestandard089/clean-recorder) |
 | [vlc-redesigned](https://github.com/kiro5678/kirobucket/blob/master/bucket/vlc-redesigned.json) | 1.2.0 | 64bit: 155.7 MiB | 2027-01-02 | Unofficial VLC redesign with live TV, subtitle controls, lyrics, and customizable themes. | [Homepage](https://github.com/FCGLITCHES/vlc-redesigned) |
 | [txtcaster-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/txtcaster-np.json) | 1.0.5 | 64bit: 59.4 MiB | 2026-12-11 | Local-first PDF/EPUB book-to-audio desktop app; downloads its processing engine on first run. | [Homepage](https://torkiv.com/txtcaster/) |
 | [tubehaus](https://github.com/kiro5678/kirobucket/blob/master/bucket/tubehaus.json) | 3.0.0 | 64bit: 116.7 MiB / arm64: 107.1 MiB | 2026-12-19 | Private YouTube client with native desktop apps and an optional self-hosted library server. | [Homepage](https://github.com/biolend83/tubehaus) |

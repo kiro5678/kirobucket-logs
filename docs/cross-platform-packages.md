@@ -422,3 +422,12 @@ This page documents upstream platform availability and package selection only. I
 - **macOS package:** [Apple Silicon tar.gz](https://github.com/DevModee/BloodVault/releases/download/v0.9.1/bloodvault-0.9.1-macos-arm64.tar.gz).
 - **Decision:** Scoop manages the standalone Windows executable and places the publisher-documented `.no-update` marker beside it to prevent the app's built-in portable updater from replacing Scoop's copy. Linux and macOS builds are documented by upstream as experimental.
 
+
+## SiftTab
+
+- **Upstream:** [Muhamde21/sifttab](https://github.com/Muhamde21/sifttab)
+- **Reviewed release:** [v0.8.4](https://github.com/Muhamde21/sifttab/releases/tag/v0.8.4), published 2027-01-01.
+- **Windows Scoop package:** [sifttab.exe](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab.exe), SHA-256 `236e283fc6bbb979b9d2b7ad16c58740b5743f7a0c9f6b0064ea361350cf3d58`. The standalone Rust executable is kept in Scoop's managed application directory.
+- **Linux packages:** [DEB](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab_0.8.4_amd64.deb), [RPM](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-0.8.4-1.x86_64.rpm), [AppImage](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/SiftTab-0.8.4-x86_64.AppImage), [generic x86_64 binary](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-linux-x86_64), and [tar.gz](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-linux-x86_64.tar.gz).
+- **Linux runtime:** upstream targets WebKitGTK 4.1, but its README states the Linux build has only automated build support and has not yet been tested on a real Linux system.
+- **Decision:** Scoop manages only the standalone Windows executable. Linux users should use the matching upstream package; WebKitGTK features and runtime remain OS-managed.
