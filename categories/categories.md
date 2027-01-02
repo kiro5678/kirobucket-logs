@@ -34,7 +34,7 @@
 | Notch | 61 | [View](#notch) |
 | Notes & Knowledge | 30 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
-| Other Utilities | 141 | [View](#other-utilities) |
+| Other Utilities | 142 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
 | PDF & Documents | 47 | [View](#pdf-documents) |
 | Productivity & Launchers | 42 | [View](#productivity-launchers) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1556**
+**Total unique categorized manifests: 1557**
 
 ## Android & Device Tools
 
