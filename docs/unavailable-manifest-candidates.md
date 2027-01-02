@@ -43,6 +43,12 @@ Projects with no currently published usable standalone Windows application packa
 
 ## Windows candidates pending packaging
 
+### PowerFlyOut
+
+- **Source:** [ayushprasad06/PowerFlyOut](https://github.com/ayushprasad06/PowerFlyOut) · [latest release v1.0.5](https://github.com/ayushprasad06/PowerFlyOut/releases/tag/v1.0.5).
+- **Windows package status:** the release publishes only `PowerFlyOut-Installer.exe` (SHA-256 `927f5d3cc51b6891c865cefb416f6d7c63bd8fc111b78cf278f12db4c9ab5c77`). Upstream describes it as a Microsoft-signed web installer that downloads and installs the latest Microsoft Store version, which may differ from the GitHub release tag. The repository's MSIX packaging script builds from source; no MSIX or standalone app executable is attached to the release.
+- **Decision:** do not create a Scoop manifest from the Store web-bootstrapper. It does not provide a version-pinned application payload or a Scoop-controlled install/uninstall lifecycle. Reassess when upstream publishes a direct MSIX or standalone Windows release asset with a maintainable deployment and removal path.
+
 
 ### ImmerShot
 
