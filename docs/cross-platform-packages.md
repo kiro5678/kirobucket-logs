@@ -431,3 +431,12 @@ This page documents upstream platform availability and package selection only. I
 - **Linux packages:** [DEB](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab_0.8.4_amd64.deb), [RPM](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-0.8.4-1.x86_64.rpm), [AppImage](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/SiftTab-0.8.4-x86_64.AppImage), [generic x86_64 binary](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-linux-x86_64), and [tar.gz](https://github.com/Muhamde21/sifttab/releases/download/v0.8.4/sifttab-linux-x86_64.tar.gz).
 - **Linux runtime:** upstream targets WebKitGTK 4.1, but its README states the Linux build has only automated build support and has not yet been tested on a real Linux system.
 - **Decision:** Scoop manages only the standalone Windows executable. Linux users should use the matching upstream package; WebKitGTK features and runtime remain OS-managed.
+
+
+## AntiPilot
+
+- **Upstream:** [Realm-OS-Official/AntiPilot](https://github.com/Realm-OS-Official/AntiPilot)
+- **Reviewed release:** [v1.1.6](https://github.com/Realm-OS-Official/AntiPilot/releases/tag/v1.1.6), published 2026-12-12.
+- **Windows Scoop package:** [AntiPilot-Portable.exe](https://github.com/Realm-OS-Official/AntiPilot/releases/download/v1.1.6/AntiPilot-Portable.exe), SHA-256 `d3c76e67be3db8f66303119964e62b9808150b833813b0337742e09a3370de46`. The Scoop manifest creates `AntiPilot.cmd`, which sets `DOTNET_BUNDLE_EXTRACT_BASE_DIR` to the app's `.net` folder before launching the executable. This keeps .NET native bundle extraction under Scoop rather than `%TEMP%\.net`.
+- **Linux package:** [Debian/Ubuntu/Zorin OS DEB](https://github.com/Realm-OS-Official/AntiPilot/releases/download/v1.1.6/antipilot_1.1.6_amd64.deb), SHA-256 `9155229f438afdf9563492283d8b54cbc765ad82bce78ecfa68d3323f850264b`. Upstream documents GTK4/Libadwaita support for Wayland and X11, with the same 14 MCP desktop tools.
+- **Decision:** Scoop manages only the Windows portable executable through its generated launcher. Linux users should install the upstream DEB or use the signed APT repository; Linux installation remains upstream-managed. On Windows, use the Scoop launcher for MCP too. The app's built-in MCP linker writes a direct executable path that bypasses the Scoop launcher, and its in-app updater runs the vendor Setup; use Scoop for updates.
