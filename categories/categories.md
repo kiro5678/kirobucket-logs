@@ -27,12 +27,12 @@
 | Games Tools | 19 | [View](#games-tools) |
 | Images & Photos | 68 | [View](#images-photos) |
 | Keyboard & Language | 23 | [View](#keyboard-language) |
-| Media & Audio/Video | 76 | [View](#media-audio-video) |
+| Media & Audio/Video | 77 | [View](#media-audio-video) |
 | Music Education & Piano Learning | 1 | [View](#music-education-piano-learning) |
 | Network & DNS | 55 | [View](#network-dns) |
 | Network Security | 12 | [View](#network-security) |
 | Notch | 60 | [View](#notch) |
-| Notes & Knowledge | 29 | [View](#notes-knowledge) |
+| Notes & Knowledge | 30 | [View](#notes-knowledge) |
 | Numpad & Macro Controllers | 6 | [View](#numpad-macro-controllers) |
 | Other Utilities | 141 | [View](#other-utilities) |
 | Package Management | 17 | [View](#package-management) |
@@ -54,7 +54,7 @@
 | Windows Privacy & Tweaks | 63 | [View](#windows-privacy-tweaks) |
 | Windows Update & Management | 12 | [View](#windows-update-management) |
 | Workspace | 7 | [View](#workspace) |
-**Total unique categorized manifests: 1550**
+**Total unique categorized manifests: 1552**
 
 ## Android & Device Tools
 
@@ -798,6 +798,7 @@ Utilities and launchers designed for a particular game or game series. General-p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [vlc-redesigned](https://github.com/kiro5678/kirobucket/blob/master/bucket/vlc-redesigned.json) | 1.2.0 | 64bit: 155.7 MiB | 2027-01-02 | Unofficial VLC redesign with live TV, subtitle controls, lyrics, and customizable themes. | [Homepage](https://github.com/FCGLITCHES/vlc-redesigned) |
 | [txtcaster-np](https://github.com/kiro5678/kirobucket/blob/master/bucket/txtcaster-np.json) | 1.0.5 | 64bit: 59.4 MiB | 2026-12-11 | Local-first PDF/EPUB book-to-audio desktop app; downloads its processing engine on first run. | [Homepage](https://torkiv.com/txtcaster/) |
 | [tubehaus](https://github.com/kiro5678/kirobucket/blob/master/bucket/tubehaus.json) | 3.0.0 | 64bit: 116.7 MiB / arm64: 107.1 MiB | 2026-12-19 | Private YouTube client with native desktop apps and an optional self-hosted library server. | [Homepage](https://github.com/biolend83/tubehaus) |
 | [bitchord-pc](https://github.com/kiro5678/kirobucket/blob/master/bucket/bitchord-pc.json) | 1.12.0 | 64bit: 120.0 MiB | 2026-12-22 | YouTube Music desktop client with native playback, lyrics, downloads and desktop integrations. | [Homepage](https://github.com/TeamBitChord/BitChord-PC) |
@@ -1031,6 +1032,7 @@ The `winisland-zheuzy2` and `winisland-rheme18` entries are different upstream p
 
 | Manifest | Version | Size | Program Update | Description | Homepage |
 | --- | --- | --- | --- | --- | --- |
+| [bloodvault](https://github.com/kiro5678/kirobucket/blob/master/bucket/bloodvault.json) | 0.9.1 | 64bit: 6.5 MiB | 2027-01-02 | Native Markdown vault editor with Obsidian-compatible links, backlinks, tags, and fast search. | [Homepage](https://github.com/DevModee/BloodVault) |
 | [turbo-reader](https://github.com/kiro5678/kirobucket/blob/master/bucket/turbo-reader.json) | 0.40.0 | 64bit: 6.1 MiB | 2026-12-23 | A fast, small RSS reader for following and organizing feeds. | [Homepage](https://github.com/t21dev/turbo-reader) |
 | [notes](https://github.com/kiro5678/kirobucket/blob/master/bucket/notes.json) | 2.3.1 | 64bit: 39.1 MiB | 2024-10-01 | Fast, open-source note-taking application for Windows. | [Homepage](https://github.com/nuttyartist/notes) |
 | [kiku](https://github.com/kiro5678/kirobucket/blob/master/bucket/kiku.json) | 1.0.2 | 64bit: 29.1 MiB | 2026-12-09 | Local-first notes app with Markdown, Excalidraw whiteboards, SQLite databases, and AI agent CLI. | [Homepage](https://github.com/iad1tya/Kiku) |
